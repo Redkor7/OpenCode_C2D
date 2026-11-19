@@ -1,0 +1,2142 @@
+[
+  {
+    "text": "1. Project overview",
+    "kind": "list",
+    "id": "C001"
+  },
+  {
+    "text": "2. Getting started",
+    "kind": "list",
+    "id": "C002"
+  },
+  {
+    "text": "3. Repository and architecture",
+    "kind": "list",
+    "id": "C003"
+  },
+  {
+    "text": "4. Core utilities",
+    "kind": "list",
+    "id": "C004"
+  },
+  {
+    "text": "5. Processor architecture",
+    "kind": "list",
+    "id": "C005"
+  },
+  {
+    "text": "6. Object builders",
+    "kind": "list",
+    "id": "C006"
+  },
+  {
+    "text": "7. Comparison",
+    "kind": "list",
+    "id": "C007"
+  },
+  {
+    "text": "8. Concurrency",
+    "kind": "list",
+    "id": "C008"
+  },
+  {
+    "text": "9. Lock visitors",
+    "kind": "list",
+    "id": "C009"
+  },
+  {
+    "text": "10. Events",
+    "kind": "list",
+    "id": "C010"
+  },
+  {
+    "text": "11. Exceptions",
+    "kind": "list",
+    "id": "C011"
+  },
+  {
+    "text": "12. Functional interfaces",
+    "kind": "list",
+    "id": "C012"
+  },
+  {
+    "text": "13. Mathematics",
+    "kind": "list",
+    "id": "C013"
+  },
+  {
+    "text": "14. Mutable wrappers",
+    "kind": "list",
+    "id": "C014"
+  },
+  {
+    "text": "15. Reflection and generic types",
+    "kind": "list",
+    "id": "C015"
+  },
+  {
+    "text": "16. Streams",
+    "kind": "list",
+    "id": "C016"
+  },
+  {
+    "text": "17. Legacy text",
+    "kind": "list",
+    "id": "C017"
+  },
+  {
+    "text": "18. Legacy translation",
+    "kind": "list",
+    "id": "C018"
+  },
+  {
+    "text": "19. Dates and durations",
+    "kind": "list",
+    "id": "C019"
+  },
+  {
+    "text": "20. Tuples",
+    "kind": "list",
+    "id": "C020"
+  },
+  {
+    "text": "21. Java util extensions",
+    "kind": "list",
+    "id": "C021"
+  },
+  {
+    "text": "22. Build, tests and quality",
+    "kind": "list",
+    "id": "C022"
+  },
+  {
+    "text": "23. Extension, troubleshooting and reference",
+    "kind": "list",
+    "id": "C023"
+  },
+  {
+    "text": "Apache Commons Lang is a Java utility library for common language and runtime tasks.",
+    "kind": "sentence",
+    "id": "C024"
+  },
+  {
+    "text": "It supplies text and array operations, object-contract builders, concurrent initialization, reflection helpers, date tools and small value types.",
+    "kind": "sentence",
+    "id": "C025"
+  },
+  {
+    "text": "The checkout identifies itself as org.apache.commons:commons-lang3:3.22.0-SNAPSHOT and inherits commons-parent:107; these values describe this source tree, not the latest public release.",
+    "kind": "sentence",
+    "id": "C026"
+  },
+  {
+    "text": "See pom.xml:L22-L44.",
+    "kind": "sentence",
+    "id": "C027"
+  },
+  {
+    "text": "Use this guide to select a package and understand its contracts before opening the full source reference.",
+    "kind": "sentence",
+    "id": "C028"
+  },
+  {
+    "text": "Each production-package chapter explains its purpose, public entry points, dependencies, setup and a practical example.",
+    "kind": "sentence",
+    "id": "C029"
+  },
+  {
+    "text": "The official project site supplies broader project material; its address is recorded in pom.xml:L45-L45.",
+    "kind": "sentence",
+    "id": "C030"
+  },
+  {
+    "text": "Lang is an in-process library, not an HTTP server.",
+    "kind": "sentence",
+    "id": "C031"
+  },
+  {
+    "text": "Its root package largely exposes static utility methods, while subpackages also expose interfaces, builders and stateful objects.",
+    "kind": "sentence",
+    "id": "C032"
+  },
+  {
+    "text": "Do not infer universal thread-safety from the library's utility role; the package contract:L18-L37 distinguishes these shapes.",
+    "kind": "sentence",
+    "id": "C033"
+  },
+  {
+    "text": "Use a JDK that can compile the Java 8 source level and a working Maven installation.",
+    "kind": "sentence",
+    "id": "C034"
+  },
+  {
+    "text": "This POM sets source and target to 1.8; it does not state a separate minimum Maven version locally.",
+    "kind": "sentence",
+    "id": "C035"
+  },
+  {
+    "text": "Parent-managed plugins may impose additional build requirements, so inspect Maven's effective configuration if your toolchain fails.",
+    "kind": "sentence",
+    "id": "C036"
+  },
+  {
+    "text": "Evidence: parent declaration:L22-L26 and compiler properties:L122-L127.",
+    "kind": "sentence",
+    "id": "C037"
+  },
+  {
+    "text": "Install this checkout before consuming its development version.",
+    "kind": "sentence",
+    "id": "C038"
+  },
+  {
+    "text": "Run the following command from the repository root; it builds the artifact and installs it into the local Maven repository.",
+    "kind": "sentence",
+    "id": "C039"
+  },
+  {
+    "text": "```bash\nmvn clean install\n```",
+    "kind": "code",
+    "id": "C040"
+  },
+  {
+    "text": "Add the checkout's coordinates to the consuming project.",
+    "kind": "sentence",
+    "id": "C041"
+  },
+  {
+    "text": "A local installation avoids assuming that this exact snapshot is available in a remote release repository; the artifact and version are declared in pom.xml:L22-L30.",
+    "kind": "sentence",
+    "id": "C042"
+  },
+  {
+    "text": "```xml\n<dependency>\n  <groupId>org.apache.commons</groupId>\n  <artifactId>commons-lang3</artifactId>\n  <version>3.22.0-SNAPSHOT</version>\n</dependency>\n```",
+    "kind": "code",
+    "id": "C043"
+  },
+  {
+    "text": "Start with null-safe text handling.",
+    "kind": "sentence",
+    "id": "C044"
+  },
+  {
+    "text": "The example uses StringUtils.isBlank:L3607-L3615 to recognize whitespace and trimToEmpty:L8991-L8993 to normalize null input.",
+    "kind": "sentence",
+    "id": "C045"
+  },
+  {
+    "text": "```java\nimport org.apache.commons.lang3.StringUtils;\n\nclass QuickStart {\n    public static void main(String[] args) {\n        boolean blank = StringUtils.isBlank(\"  \");\n        String normalized = StringUtils.trimToEmpty(null);\n        System.out.println(blank + \":\" + normalized.length());\n    }\n}\n```",
+    "kind": "code",
+    "id": "C046"
+  },
+  {
+    "text": "The expected output is true:0.",
+    "kind": "sentence",
+    "id": "C047"
+  },
+  {
+    "text": "All direct dependencies listed in this project's POM have test scope, so the test frameworks are not runtime requirements of a consuming application; dependencies:L60-L103.",
+    "kind": "sentence",
+    "id": "C048"
+  },
+  {
+    "text": "The build produces one Maven library organized into Java packages.",
+    "kind": "sentence",
+    "id": "C049"
+  },
+  {
+    "text": "Package chapters are logical boundaries, not separately deployed services or Maven submodules.",
+    "kind": "sentence",
+    "id": "C050"
+  },
+  {
+    "text": "Read the core package contract:L18-L37 together with artifact metadata:L22-L30 for that boundary.",
+    "kind": "sentence",
+    "id": "C051"
+  },
+  {
+    "text": "| Area | Purpose and evidence |",
+    "kind": "table",
+    "id": "C052"
+  },
+  {
+    "text": "| src/main/java | Production Java types, organized under org.apache.commons.lang3 |",
+    "kind": "table",
+    "id": "C053"
+  },
+  {
+    "text": "| src/test/java | Unit tests and benchmark sources compiled by the test build |",
+    "kind": "table",
+    "id": "C054"
+  },
+  {
+    "text": "| src/test/resources | Input data and other test fixtures |",
+    "kind": "table",
+    "id": "C055"
+  },
+  {
+    "text": "| src/conf | PMD rules and static-analysis exclusions; POM:L183-L193 |",
+    "kind": "table",
+    "id": "C056"
+  },
+  {
+    "text": "| src/assembly | Source/binary distribution definitions; POM:L271-L278 |",
+    "kind": "table",
+    "id": "C057"
+  },
+  {
+    "text": "| src/site/resources/checkstyle | Style rules referenced by the build; POM:L309-L314 |",
+    "kind": "table",
+    "id": "C058"
+  },
+  {
+    "text": "| .github/workflows | Maven CI and security-analysis automation |",
+    "kind": "table",
+    "id": "C059"
+  },
+  {
+    "text": "| pom.xml | Dependencies, build tools, release metadata and JDK profiles |",
+    "kind": "table",
+    "id": "C060"
+  },
+  {
+    "text": "The public API consists of public Java types and their documented members.",
+    "kind": "sentence",
+    "id": "C061"
+  },
+  {
+    "text": "Package-private helpers and private fields are implementation details; callers should not depend on those internal layouts.",
+    "kind": "sentence",
+    "id": "C062"
+  },
+  {
+    "text": "Some public APIs deliberately wrap JDK contracts rather than replacing them, including pairs as map entries and failable adapters as standard functional interfaces.",
+    "kind": "sentence",
+    "id": "C063"
+  },
+  {
+    "text": "The following diagram captures selected real dependencies.",
+    "kind": "sentence",
+    "id": "C064"
+  },
+  {
+    "text": "The architecture lookup returns the processor model, while callback-oriented streams and lock visitors use the functional package; see ArchUtils:L33-L149, Streams:L77-L854 and LockingVisitors:L376-L405.",
+    "kind": "sentence",
+    "id": "C065"
+  },
+  {
+    "text": "```plantuml\n@startuml\npackage org.apache.commons.lang3 {\n  class ArchUtils\n}\npackage org.apache.commons.lang3.arch {\n  class Processor\n}\npackage org.apache.commons.lang3.function {\n  class Failable\n  interface FailableFunction\n}\npackage org.apache.commons.lang3.stream {\n  class Streams\n}\npackage org.apache.commons.lang3.concurrent.locks {\n  class LockingVisitors\n}\nArchUtils --> Processor\nStreams --> FailableFunction\nLockingVisitors --> Failable\nFailable --> FailableFunction\n@enduml\n```",
+    "kind": "code",
+    "id": "C066"
+  },
+  {
+    "text": "Data normally flows from a caller's value through a utility method back to the caller.",
+    "kind": "sentence",
+    "id": "C067"
+  },
+  {
+    "text": "Builders accumulate operation-local state, mutable wrappers change their stored values, and concurrent helpers manage shared work.",
+    "kind": "sentence",
+    "id": "C068"
+  },
+  {
+    "text": "Those differences determine ownership and lifecycle; there is no common application container or central Lang configuration file for the workflows in this guide.",
+    "kind": "sentence",
+    "id": "C069"
+  },
+  {
+    "text": "org.apache.commons.lang3 is the general-purpose entry package.",
+    "kind": "sentence",
+    "id": "C070"
+  },
+  {
+    "text": "Use StringUtils:L142-L9467 for text operations, Strings:L32-L1478 for explicit case strategies, and ArrayUtils:L61-L9848 for primitive and object arrays.",
+    "kind": "sentence",
+    "id": "C071"
+  },
+  {
+    "text": "These classes cover common value transformations without requiring a framework.",
+    "kind": "sentence",
+    "id": "C072"
+  },
+  {
+    "text": "The package also includes object/default helpers, validation, booleans, enums, character sets, array fill/sort operations, ranges and numeric-range specializations.",
+    "kind": "sentence",
+    "id": "C073"
+  },
+  {
+    "text": "ObjectUtils:L62-L1348, Validate:L52-L1346, Range:L41-L675, Conversion:L62-L1412 and BitField:L73-L455 are useful reference starting points.",
+    "kind": "sentence",
+    "id": "C074"
+  },
+  {
+    "text": "Runtime, system-property, locale, thread, classloader and classpath helpers expose information about the executing JVM.",
+    "kind": "sentence",
+    "id": "C075"
+  },
+  {
+    "text": "Serialization and closeable helpers support object/resource workflows; SerializationUtils:L56-L301 and AutoCloseables:L35-L146 define those contracts.",
+    "kind": "sentence",
+    "id": "C076"
+  },
+  {
+    "text": "Root-level legacy functions, streams and escaping types remain visible for compatibility.",
+    "kind": "sentence",
+    "id": "C077"
+  },
+  {
+    "text": "Most root utilities expose static entry points.",
+    "kind": "sentence",
+    "id": "C078"
+  },
+  {
+    "text": "Some modern APIs instead use strategy instances; the case strategies in Strings:L32-L1478 are one example, so do not assume every method is static.",
+    "kind": "sentence",
+    "id": "C079"
+  },
+  {
+    "text": "```plantuml\n@startuml\nclass StringUtils\nabstract class Strings\nclass ArrayUtils\nclass ObjectUtils\nclass Validate\nnote bottom : Utilities and strategy instances are called directly.\n@enduml\n```",
+    "kind": "code",
+    "id": "C080"
+  },
+  {
+    "text": "| Signature | Inputs and return contract |",
+    "kind": "table",
+    "id": "C081"
+  },
+  {
+    "text": "| boolean StringUtils.isBlank(CharSequence cs) | Null, empty or whitespace returns true; L3607-L3615 |",
+    "kind": "table",
+    "id": "C082"
+  },
+  {
+    "text": "| String StringUtils.trimToEmpty(String str) | Null becomes an empty string; other input is trimmed; L8991-L8993 |",
+    "kind": "table",
+    "id": "C083"
+  },
+  {
+    "text": "| int[] ArrayUtils.add(int[] array, int element) | Returns a newly allocated array with the element appended; L561-L565 |",
+    "kind": "table",
+    "id": "C084"
+  },
+  {
+    "text": "| boolean Strings.equals(CharSequence cs1, CharSequence cs2) | Instance equality contract implemented by case strategies; L700-L700 |",
+    "kind": "table",
+    "id": "C085"
+  },
+  {
+    "text": "Root utilities combine JDK APIs with other Lang packages where needed.",
+    "kind": "sentence",
+    "id": "C086"
+  },
+  {
+    "text": "For example, architecture lookup uses the processor model and legacy escaping uses translation components; see ArchUtils:L33-L149 and StringEscapeUtils:L46-L877.",
+    "kind": "sentence",
+    "id": "C087"
+  },
+  {
+    "text": "Pass configuration through the chosen method or strategy instance.",
+    "kind": "sentence",
+    "id": "C088"
+  },
+  {
+    "text": "In particular, select random-generation security explicitly: RandomStringUtils.insecure:L105-L120 uses a non-cryptographic generator, while secure variants are separate APIs.",
+    "kind": "sentence",
+    "id": "C089"
+  },
+  {
+    "text": "Runtime-property helpers inspect the executing process rather than a Lang-specific configuration file.",
+    "kind": "sentence",
+    "id": "C090"
+  },
+  {
+    "text": "Build an extended array while preserving the original reference's contents.",
+    "kind": "sentence",
+    "id": "C091"
+  },
+  {
+    "text": "This example also shows how text normalization can remove a null check from the consuming code; the relevant contracts are linked in the API table.",
+    "kind": "sentence",
+    "id": "C092"
+  },
+  {
+    "text": "```java\nimport java.util.Arrays;\nimport org.apache.commons.lang3.ArrayUtils;\nimport org.apache.commons.lang3.StringUtils;\n\nint[] original = {1, 2};\nint[] extended = ArrayUtils.add(original, 3);\nString label = StringUtils.trimToEmpty(null);\nSystem.out.println(Arrays.toString(extended) + label);\n```",
+    "kind": "code",
+    "id": "C093"
+  },
+  {
+    "text": "org.apache.commons.lang3.arch models architecture metadata through Processor:L24-L253.",
+    "kind": "sentence",
+    "id": "C094"
+  },
+  {
+    "text": "Use it to interpret os.arch names, not to execute processor instructions.",
+    "kind": "sentence",
+    "id": "C095"
+  },
+  {
+    "text": "The package purpose is stated in package-info.java:L18-L23.",
+    "kind": "sentence",
+    "id": "C096"
+  },
+  {
+    "text": "The root-package lookup maps architecture strings to processor objects.",
+    "kind": "sentence",
+    "id": "C097"
+  },
+  {
+    "text": "Nested enums describe the architecture and processor family; ArchUtils:L33-L149 owns the lookup rather than the model package.",
+    "kind": "sentence",
+    "id": "C098"
+  },
+  {
+    "text": "```plantuml\n@startuml\nclass ArchUtils\nclass Processor\nArchUtils --> Processor : returns mapped model\n@enduml\n```",
+    "kind": "code",
+    "id": "C099"
+  },
+  {
+    "text": "Processor ArchUtils.getProcessor() reads the current architecture; the string overload accepts an explicit name.",
+    "kind": "sentence",
+    "id": "C100"
+  },
+  {
+    "text": "Lookup:L76-L89 returns the mapped value, which can be null for an unknown name.",
+    "kind": "sentence",
+    "id": "C101"
+  },
+  {
+    "text": "Processor.getArch:L166-L168 returns the architecture enum and is64Bit:L195-L197 returns a boolean.",
+    "kind": "sentence",
+    "id": "C102"
+  },
+  {
+    "text": "The model uses JDK types, and the lookup uses JVM property support.",
+    "kind": "sentence",
+    "id": "C103"
+  },
+  {
+    "text": "Callers enter through the root helper and receive the public processor model; there is no native-library installation step.",
+    "kind": "sentence",
+    "id": "C104"
+  },
+  {
+    "text": "Use the no-argument lookup for the running JVM's os.arch.",
+    "kind": "sentence",
+    "id": "C105"
+  },
+  {
+    "text": "Pass an explicit string for a deterministic lookup and check for null before querying the result.",
+    "kind": "sentence",
+    "id": "C106"
+  },
+  {
+    "text": "Inspect a named architecture without assuming every name has a mapping.",
+    "kind": "sentence",
+    "id": "C107"
+  },
+  {
+    "text": "The conditional protects the boolean query from an unknown-architecture result.",
+    "kind": "sentence",
+    "id": "C108"
+  },
+  {
+    "text": "```java\nimport org.apache.commons.lang3.ArchUtils;\nimport org.apache.commons.lang3.arch.Processor;\n\nProcessor processor = ArchUtils.getProcessor(\"x86_64\");\nboolean known64Bit = processor != null && processor.is64Bit();\nSystem.out.println(known64Bit);\n```",
+    "kind": "code",
+    "id": "C109"
+  },
+  {
+    "text": "org.apache.commons.lang3.builder supports equality, hashing, ordering, string rendering and difference reporting.",
+    "kind": "sentence",
+    "id": "C110"
+  },
+  {
+    "text": "EqualsBuilder:L110-L1172, HashCodeBuilder:L110-L1012, CompareToBuilder:L118-L1030 and ToStringBuilder:L110-L1180 reduce repetitive object-contract code.",
+    "kind": "sentence",
+    "id": "C111"
+  },
+  {
+    "text": "Choose the fields deliberately so the contract matches the owning class's semantics.",
+    "kind": "sentence",
+    "id": "C112"
+  },
+  {
+    "text": "Diff builders and results describe differences between objects, while reflection builders inspect fields.",
+    "kind": "sentence",
+    "id": "C113"
+  },
+  {
+    "text": "Rendering styles control output shape; recursive styles support nested rendering.",
+    "kind": "sentence",
+    "id": "C114"
+  },
+  {
+    "text": "Exclusion annotations such as EqualsExclude:L30-L34 let fields opt out of reflective contracts.",
+    "kind": "sentence",
+    "id": "C115"
+  },
+  {
+    "text": "The builders accumulate a result and expose a terminal operation.",
+    "kind": "sentence",
+    "id": "C116"
+  },
+  {
+    "text": "DiffBuilder:L75-L630 produces DiffResult:L39-L195, while Diff:L36-L108 uses the pair abstraction for two compared values.",
+    "kind": "sentence",
+    "id": "C117"
+  },
+  {
+    "text": "```plantuml\n@startuml\ninterface Builder\nclass EqualsBuilder\nclass CompareToBuilder\nclass DiffBuilder\nclass DiffResult\nBuilder <|.. EqualsBuilder\nBuilder <|.. CompareToBuilder\nDiffBuilder --> DiffResult : build\n@enduml\n```",
+    "kind": "code",
+    "id": "C118"
+  },
+  {
+    "text": "EqualsBuilder append(int lhs, int rhs) accumulates equality; boolean isEquals() returns the result.",
+    "kind": "sentence",
+    "id": "C119"
+  },
+  {
+    "text": "These contracts are in append:L681-L686 and isEquals:L947-L949.",
+    "kind": "sentence",
+    "id": "C120"
+  },
+  {
+    "text": "Ordering uses CompareToBuilder.append:L685-L691 and toComparison:L1027-L1029, returning a comparison integer.",
+    "kind": "sentence",
+    "id": "C121"
+  },
+  {
+    "text": "Builders use JDK reflection and Lang value helpers.",
+    "kind": "sentence",
+    "id": "C122"
+  },
+  {
+    "text": "AbstractReflection:L38-L217 shares reflective configuration, while ToStringStyle:L75-L2614 defines rendering policy.",
+    "kind": "sentence",
+    "id": "C123"
+  },
+  {
+    "text": "Create builders per operation rather than sharing mutable builder state.",
+    "kind": "sentence",
+    "id": "C124"
+  },
+  {
+    "text": "The package explicitly says its classes are not thread-safe; package-info.java:L18-L31 also explains why these helpers exist.",
+    "kind": "sentence",
+    "id": "C125"
+  },
+  {
+    "text": "Compare two values through independent builders.",
+    "kind": "sentence",
+    "id": "C126"
+  },
+  {
+    "text": "A terminal method returns the scalar result rather than exposing the accumulated builder as the result itself.",
+    "kind": "sentence",
+    "id": "C127"
+  },
+  {
+    "text": "```java\nimport org.apache.commons.lang3.builder.CompareToBuilder;\nimport org.apache.commons.lang3.builder.EqualsBuilder;\n\nboolean same = new EqualsBuilder().append(10, 10).isEquals();\nint order = new CompareToBuilder().append(10, 20).toComparison();\nSystem.out.println(same + \":\" + order);\n```",
+    "kind": "code",
+    "id": "C128"
+  },
+  {
+    "text": "org.apache.commons.lang3.compare adds fluent comparisons and reusable predicates to JDK ordering contracts.",
+    "kind": "sentence",
+    "id": "C129"
+  },
+  {
+    "text": "ComparableUtils:L36-L250 wraps comparable values, while ObjectToStringComparator:L30-L79 compares objects through their string forms.",
+    "kind": "sentence",
+    "id": "C130"
+  },
+  {
+    "text": "Use a value's natural ordering when building these predicates.",
+    "kind": "sentence",
+    "id": "C131"
+  },
+  {
+    "text": "The static helper creates predicates or a nested fluent check object.",
+    "kind": "sentence",
+    "id": "C132"
+  },
+  {
+    "text": "It does not maintain an external comparison registry; each bound is part of the returned operation.",
+    "kind": "sentence",
+    "id": "C133"
+  },
+  {
+    "text": "```plantuml\n@startuml\nclass ComparableUtils\nclass ComparableCheckBuilder\nComparableUtils --> ComparableCheckBuilder : is(value)\n@enduml\n```",
+    "kind": "code",
+    "id": "C134"
+  },
+  {
+    "text": "<A extends Comparable<A>> Predicate<A> gt(A b) creates a greater-than predicate; factory:L175-L177.",
+    "kind": "sentence",
+    "id": "C135"
+  },
+  {
+    "text": "ComparableCheckBuilder<A> is(A a) starts a fluent check; factory:L186-L188.",
+    "kind": "sentence",
+    "id": "C136"
+  },
+  {
+    "text": "Related factories provide other bounds and range checks.",
+    "kind": "sentence",
+    "id": "C137"
+  },
+  {
+    "text": "The helpers build on Comparable, Comparator and JDK predicates.",
+    "kind": "sentence",
+    "id": "C138"
+  },
+  {
+    "text": "Their input checks and bound behavior are implemented in ComparableUtils:L36-L250.",
+    "kind": "sentence",
+    "id": "C139"
+  },
+  {
+    "text": "Supply mutually comparable values and choose the bound explicitly.",
+    "kind": "sentence",
+    "id": "C140"
+  },
+  {
+    "text": "No environment setting changes the chosen predicate after it has been created.",
+    "kind": "sentence",
+    "id": "C141"
+  },
+  {
+    "text": "Reuse a bound across two inputs.",
+    "kind": "sentence",
+    "id": "C142"
+  },
+  {
+    "text": "This is useful when one comparison condition appears repeatedly in filtering or validation code.",
+    "kind": "sentence",
+    "id": "C143"
+  },
+  {
+    "text": "```java\nimport java.util.function.Predicate;\nimport org.apache.commons.lang3.compare.ComparableUtils;\n\nPredicate<Integer> aboveLimit = ComparableUtils.gt(10);\nboolean accepted = aboveLimit.test(12);\nboolean rejected = aboveLimit.test(8);\nSystem.out.println(accepted + \":\" + rejected);\n```",
+    "kind": "code",
+    "id": "C144"
+  },
+  {
+    "text": "org.apache.commons.lang3.concurrent extends the JDK concurrency APIs with object initialization, computation caching, thread factories, futures, circuit breakers and timed permits.",
+    "kind": "sentence",
+    "id": "C145"
+  },
+  {
+    "text": "ConcurrentInitializer:L43-L45 inherits the failable-supplier contract.",
+    "kind": "sentence",
+    "id": "C146"
+  },
+  {
+    "text": "LazyInitializer:L72-L176, AtomicInitializer:L68-L171 and AtomicSafeInitializer:L59-L173 defer value creation under different concurrency guarantees.",
+    "kind": "sentence",
+    "id": "C147"
+  },
+  {
+    "text": "BackgroundInitializer:L88-L411, callable initializers and MultiBackgroundInitializer:L96-L362 run initialization through executors.",
+    "kind": "sentence",
+    "id": "C148"
+  },
+  {
+    "text": "Memoizer:L50-L170 caches computations; BasicThreadFactory:L90-L402 configures threads.",
+    "kind": "sentence",
+    "id": "C149"
+  },
+  {
+    "text": "TimedSemaphore:L115-L543 limits permits per time period, while CircuitBreaker:L41-L94, event-count and threshold implementations gate operations.",
+    "kind": "sentence",
+    "id": "C150"
+  },
+  {
+    "text": "Future proxies, unchecked wrappers and exception utilities support task-result handling.",
+    "kind": "sentence",
+    "id": "C151"
+  },
+  {
+    "text": "Initializers share a contract but differ in when and how they create values.",
+    "kind": "sentence",
+    "id": "C152"
+  },
+  {
+    "text": "The background family adds executor ownership and start/wait behavior; the package guide:L18-L310 describes these tradeoffs.",
+    "kind": "sentence",
+    "id": "C153"
+  },
+  {
+    "text": "```plantuml\n@startuml\ninterface ConcurrentInitializer\nclass AbstractConcurrentInitializer\nclass LazyInitializer\nclass BackgroundInitializer\nclass MultiBackgroundInitializer\nConcurrentInitializer <|.. AbstractConcurrentInitializer\nAbstractConcurrentInitializer <|-- LazyInitializer\nAbstractConcurrentInitializer <|-- BackgroundInitializer\nBackgroundInitializer <|-- MultiBackgroundInitializer\n@enduml\n```",
+    "kind": "code",
+    "id": "C154"
+  },
+  {
+    "text": "T LazyInitializer.get() throws ConcurrentException returns the initialized value; implementation:L141-L155.",
+    "kind": "sentence",
+    "id": "C155"
+  },
+  {
+    "text": "Subclasses supply the protected initialization hook.",
+    "kind": "sentence",
+    "id": "C156"
+  },
+  {
+    "text": "Background initialization adds start/get lifecycle operations, and named aggregation returns a result object for inspecting child outcomes; see MultiBackgroundInitializer:L96-L362.",
+    "kind": "sentence",
+    "id": "C157"
+  },
+  {
+    "text": "These classes build on JDK executors, futures, atomics and synchronization.",
+    "kind": "sentence",
+    "id": "C158"
+  },
+  {
+    "text": "Internal relationships include failable suppliers and concurrent exception translation; the public abstraction is still a Java object, not a background service process.",
+    "kind": "sentence",
+    "id": "C159"
+  },
+  {
+    "text": "Choose the initialization guarantee before tuning performance.",
+    "kind": "sentence",
+    "id": "C160"
+  },
+  {
+    "text": "The atomic initializer can call its initialization hook more than once, whereas the safe and lazy variants address single initialization.",
+    "kind": "sentence",
+    "id": "C161"
+  },
+  {
+    "text": "Configure externally owned executors explicitly and shut down a timed semaphore when finished; package guidance:L100-L210 and TimedSemaphore:L115-L543 explain the relevant contracts.",
+    "kind": "sentence",
+    "id": "C162"
+  },
+  {
+    "text": "Defer an inexpensive stand-in value until first access.",
+    "kind": "sentence",
+    "id": "C163"
+  },
+  {
+    "text": "Place this fragment in a method that handles or declares the linked concurrent exception; the same pattern can wrap a costly application-specific initialization.",
+    "kind": "sentence",
+    "id": "C164"
+  },
+  {
+    "text": "```java\nimport org.apache.commons.lang3.concurrent.LazyInitializer;\n\nLazyInitializer<String> initializer = new LazyInitializer<String>() {\n    @Override\n    protected String initialize() {\n        return \"ready\";\n    }\n};\nString value = initializer.get();\nSystem.out.println(value);\n```",
+    "kind": "code",
+    "id": "C165"
+  },
+  {
+    "text": "org.apache.commons.lang3.concurrent.locks supplies callback-based access to a guarded object.",
+    "kind": "sentence",
+    "id": "C166"
+  },
+  {
+    "text": "LockingVisitors:L137-L706 contains nested visitors for read/write, reentrant and stamped locks.",
+    "kind": "sentence",
+    "id": "C167"
+  },
+  {
+    "text": "Use a visitor to keep lock acquisition and release around the operation rather than duplicating that lifecycle in every caller.",
+    "kind": "sentence",
+    "id": "C168"
+  },
+  {
+    "text": "The visitor acquires a supplied lock, invokes the callback and releases the lock in finally.",
+    "kind": "sentence",
+    "id": "C169"
+  },
+  {
+    "text": "This order is visible in lockAcceptUnlock and lockApplyUnlock:L376-L405; callback failure does not skip unlocking.",
+    "kind": "sentence",
+    "id": "C170"
+  },
+  {
+    "text": "```plantuml\n@startuml\nactor Caller\nparticipant LockVisitor\nparticipant Lock\nparticipant Callback\nCaller -> LockVisitor : applyReadLocked(function)\nLockVisitor -> Lock : lock()\nLockVisitor -> Callback : apply(object)\nCallback --> LockVisitor : result or failure\nLockVisitor -> Lock : unlock() in finally\nLockVisitor --> Caller : result or propagated failure\n@enduml\n```",
+    "kind": "code",
+    "id": "C171"
+  },
+  {
+    "text": "reentrantReadWriteLockVisitor(O object) returns a typed read/write visitor; factory:L680-L682.",
+    "kind": "sentence",
+    "id": "C172"
+  },
+  {
+    "text": "applyReadLocked(FailableFunction<O,T,?",
+    "kind": "sentence",
+    "id": "C173"
+  },
+  {
+    "text": ">) returns a computed value, while acceptWriteLocked(FailableConsumer<O,?",
+    "kind": "sentence",
+    "id": "C174"
+  },
+  {
+    "text": ">) returns void; callback contracts:L302-L346.",
+    "kind": "sentence",
+    "id": "C175"
+  },
+  {
+    "text": "The package uses JDK lock contracts and the Lang functional adapters.",
+    "kind": "sentence",
+    "id": "C176"
+  },
+  {
+    "text": "Exceptions therefore follow Failable.rethrow:L516-L523, not a separate visitor exception policy.",
+    "kind": "sentence",
+    "id": "C177"
+  },
+  {
+    "text": "Supply the guarded object and select a lock factory or explicit lock.",
+    "kind": "sentence",
+    "id": "C178"
+  },
+  {
+    "text": "Avoid bypassing the visitor through the raw object reference; getObject:L363-L365 returns that reference without protecting future operations on it.",
+    "kind": "sentence",
+    "id": "C179"
+  },
+  {
+    "text": "Keep both the mutation and the read inside callbacks on the same visitor.",
+    "kind": "sentence",
+    "id": "C180"
+  },
+  {
+    "text": "This prevents the example from accidentally using an unguarded reference between operations.",
+    "kind": "sentence",
+    "id": "C181"
+  },
+  {
+    "text": "```java\nimport org.apache.commons.lang3.concurrent.locks.LockingVisitors;\n\nLockingVisitors.ReadWriteLockVisitor<StringBuilder> visitor =\n    LockingVisitors.reentrantReadWriteLockVisitor(new StringBuilder());\nvisitor.acceptWriteLocked(buffer -> buffer.append(\"ready\"));\nString snapshot = visitor.applyReadLocked(StringBuilder::toString);\nSystem.out.println(snapshot);\n```",
+    "kind": "code",
+    "id": "C182"
+  },
+  {
+    "text": "org.apache.commons.lang3.event provides event listener management and reflective event binding.",
+    "kind": "sentence",
+    "id": "C183"
+  },
+  {
+    "text": "EventListenerSupport:L68-L364 registers listeners behind a dispatch proxy, while EventUtils:L35-L149 binds listener methods to target operations.",
+    "kind": "sentence",
+    "id": "C184"
+  },
+  {
+    "text": "These are explicit object-level integrations rather than an event broker.",
+    "kind": "sentence",
+    "id": "C185"
+  },
+  {
+    "text": "The proxy implements the chosen listener interface and forwards listener calls.",
+    "kind": "sentence",
+    "id": "C186"
+  },
+  {
+    "text": "Registration and dispatch are separate operations, so obtaining the proxy alone does not register a receiver.",
+    "kind": "sentence",
+    "id": "C187"
+  },
+  {
+    "text": "```plantuml\n@startuml\nclass EventListenerSupport\ninterface Listener\nEventListenerSupport --> Listener : fire() dispatch proxy\n@enduml\n```",
+    "kind": "code",
+    "id": "C188"
+  },
+  {
+    "text": "static <T> EventListenerSupport<T> create(Class<T> listenerInterface) creates the support object; factory:L154-L156.",
+    "kind": "sentence",
+    "id": "C189"
+  },
+  {
+    "text": "addListener(L listener) registers a receiver and L fire() returns the dispatch proxy; registration:L227-L248, proxy access:L278-L280.",
+    "kind": "sentence",
+    "id": "C190"
+  },
+  {
+    "text": "Listener dispatch uses JDK dynamic proxies and listener storage.",
+    "kind": "sentence",
+    "id": "C191"
+  },
+  {
+    "text": "Reflective binding uses Lang method helpers; see EventUtils:L18-L149.",
+    "kind": "sentence",
+    "id": "C192"
+  },
+  {
+    "text": "Choose an interface accepted by the proxy contract and register concrete listeners.",
+    "kind": "sentence",
+    "id": "C193"
+  },
+  {
+    "text": "Reflection-based target binding requires compatible methods rather than automatic classpath discovery.",
+    "kind": "sentence",
+    "id": "C194"
+  },
+  {
+    "text": "Register a property-change listener and dispatch one event.",
+    "kind": "sentence",
+    "id": "C195"
+  },
+  {
+    "text": "The listener prints the property name, showing that the call goes through the returned proxy.",
+    "kind": "sentence",
+    "id": "C196"
+  },
+  {
+    "text": "```java\nimport java.beans.PropertyChangeEvent;\nimport java.beans.PropertyChangeListener;\nimport org.apache.commons.lang3.event.EventListenerSupport;\n\nEventListenerSupport<PropertyChangeListener> events =\n    EventListenerSupport.create(PropertyChangeListener.class);\nevents.addListener(event -> System.out.println(event.getPropertyName()));\nevents.fire().propertyChange(new PropertyChangeEvent(events, \"state\", \"old\", \"new\"));\n```",
+    "kind": "code",
+    "id": "C197"
+  },
+  {
+    "text": "org.apache.commons.lang3.exception provides cause-chain inspection, contextual diagnostic values and unchecked exception wrappers.",
+    "kind": "sentence",
+    "id": "C198"
+  },
+  {
+    "text": "ExceptionUtils:L45-L1127 examines throwables; ContextedException:L88-L256 and the runtime variant attach labels and values to failures.",
+    "kind": "sentence",
+    "id": "C199"
+  },
+  {
+    "text": "ExceptionContext:L36-L103 and DefaultExceptionContext:L42-L150 define and implement that context model.",
+    "kind": "sentence",
+    "id": "C200"
+  },
+  {
+    "text": "Contexted exceptions expose the context interface and delegate its storage.",
+    "kind": "sentence",
+    "id": "C201"
+  },
+  {
+    "text": "Additional wrappers represent clone, reflection, access and interruption failures; package-info.java:L18-L31 explains the diagnostic purpose.",
+    "kind": "sentence",
+    "id": "C202"
+  },
+  {
+    "text": "```plantuml\n@startuml\ninterface ExceptionContext\nclass DefaultExceptionContext\nclass ContextedException\nExceptionContext <|.. DefaultExceptionContext\nExceptionContext <|.. ContextedException\nContextedException --> ExceptionContext : delegates\n@enduml\n```",
+    "kind": "code",
+    "id": "C203"
+  },
+  {
+    "text": "Throwable ExceptionUtils.getRootCause(Throwable throwable) returns the last cause, with null input producing null; implementation:L326-L329.",
+    "kind": "sentence",
+    "id": "C204"
+  },
+  {
+    "text": "ContextedException addContextValue(String label, Object value) appends context and returns the exception for chaining; implementation:L170-L174.",
+    "kind": "sentence",
+    "id": "C205"
+  },
+  {
+    "text": "The package uses JDK throwable types and Lang value/collection helpers.",
+    "kind": "sentence",
+    "id": "C206"
+  },
+  {
+    "text": "Context is part of the exception object, so using it does not require an external logging implementation.",
+    "kind": "sentence",
+    "id": "C207"
+  },
+  {
+    "text": "Choose a checked or unchecked exception according to the caller's error contract.",
+    "kind": "sentence",
+    "id": "C208"
+  },
+  {
+    "text": "Attach the useful state where the failure occurs so later handlers can inspect it.",
+    "kind": "sentence",
+    "id": "C209"
+  },
+  {
+    "text": "Build an exception with a cause and contextual record identifier.",
+    "kind": "sentence",
+    "id": "C210"
+  },
+  {
+    "text": "This fragment constructs the diagnostic failure without throwing it, so it can also be used in a test or passed to a handler.",
+    "kind": "sentence",
+    "id": "C211"
+  },
+  {
+    "text": "```java\nimport org.apache.commons.lang3.exception.ContextedException;\nimport org.apache.commons.lang3.exception.ExceptionUtils;\n\nIllegalArgumentException cause = new IllegalArgumentException(\"bad value\");\nContextedException failure = new ContextedException(\"Invalid record\", cause)\n    .addContextValue(\"recordId\", 42);\nThrowable root = ExceptionUtils.getRootCause(failure);\nSystem.out.println(root.getMessage());\n```",
+    "kind": "code",
+    "id": "C212"
+  },
+  {
+    "text": "org.apache.commons.lang3.function complements JDK functional interfaces with checked-failure support, primitive shapes and extra argument counts.",
+    "kind": "sentence",
+    "id": "C213"
+  },
+  {
+    "text": "FailableFunction:L31-L111, predicates, consumers, suppliers, callable/runnable interfaces and primitive specializations declare the throwable type they can raise.",
+    "kind": "sentence",
+    "id": "C214"
+  },
+  {
+    "text": "Failable:L73-L692 adapts or invokes these operations.",
+    "kind": "sentence",
+    "id": "C215"
+  },
+  {
+    "text": "TriFunction:L38-L65 and TriConsumer:L40-L70 accept three inputs.",
+    "kind": "sentence",
+    "id": "C216"
+  },
+  {
+    "text": "Method invokers and reusable function, predicate, consumer and supplier helpers support reflective and repeated functional operations.",
+    "kind": "sentence",
+    "id": "C217"
+  },
+  {
+    "text": "Choose a specialized interface when it matches the operation's argument and result types.",
+    "kind": "sentence",
+    "id": "C218"
+  },
+  {
+    "text": "Direct invocation preserves the declared checked exception type.",
+    "kind": "sentence",
+    "id": "C219"
+  },
+  {
+    "text": "Adapting to a JDK function routes failure through the unchecked conversion policy; asFunction:L352-L354 and rethrow:L516-L523 show the distinction.",
+    "kind": "sentence",
+    "id": "C220"
+  },
+  {
+    "text": "```plantuml\n@startuml\ninterface FailableFunction\nclass Failable\ninterface \"java.util.function.Function\" as Function\nFailable --> FailableFunction : invokes\nFailable --> Function : asFunction\n@enduml\n```",
+    "kind": "code",
+    "id": "C221"
+  },
+  {
+    "text": "R FailableFunction<T,R,E>.apply(T input) throws E computes a result while retaining its throwable contract; declaration:L96-L96.",
+    "kind": "sentence",
+    "id": "C222"
+  },
+  {
+    "text": "Function<T,R> Failable.asFunction(FailableFunction<T,R,?",
+    "kind": "sentence",
+    "id": "C223"
+  },
+  {
+    "text": "> function) returns a JDK adapter; declaration:L352-L354.",
+    "kind": "sentence",
+    "id": "C224"
+  },
+  {
+    "text": "Existing runtime exceptions/errors propagate unchanged, I/O failures become UncheckedIOException, and other checked failures become UndeclaredThrowableException in rethrow:L516-L523.",
+    "kind": "sentence",
+    "id": "C225"
+  },
+  {
+    "text": "JDK functional interfaces are adapter targets.",
+    "kind": "sentence",
+    "id": "C226"
+  },
+  {
+    "text": "Streams, lock visitors and concurrent initializers use Lang's interfaces internally, linking callback semantics across those packages.",
+    "kind": "sentence",
+    "id": "C227"
+  },
+  {
+    "text": "Choose the declared throwable type and decide whether the caller should handle it directly.",
+    "kind": "sentence",
+    "id": "C228"
+  },
+  {
+    "text": "These interfaces need neither an annotation processor nor a runtime registration step.",
+    "kind": "sentence",
+    "id": "C229"
+  },
+  {
+    "text": "Keep the checked I/O failure visible when reading a file.",
+    "kind": "sentence",
+    "id": "C230"
+  },
+  {
+    "text": "Place this fragment inside a method that declares or handles IOException; adapting it to a JDK function would instead change the failure surface.",
+    "kind": "sentence",
+    "id": "C231"
+  },
+  {
+    "text": "```java\nimport java.io.IOException;\nimport java.nio.file.Files;\nimport java.nio.file.Path;\nimport java.nio.file.Paths;\nimport org.apache.commons.lang3.function.FailableFunction;\n\nFailableFunction<Path, byte[], IOException> reader = Files::readAllBytes;\nbyte[] content = reader.apply(Paths.get(\"pom.xml\"));\nSystem.out.println(content.length);\n```",
+    "kind": "code",
+    "id": "C232"
+  },
+  {
+    "text": "org.apache.commons.lang3.math offers basic business-oriented numeric helpers rather than a scientific computation framework.",
+    "kind": "sentence",
+    "id": "C233"
+  },
+  {
+    "text": "Fraction:L38-L971 models rational values, NumberUtils:L34-L1700 parses and compares numeric input, and IEEE754rUtils:L32-L279 provides IEEE-oriented extrema operations.",
+    "kind": "sentence",
+    "id": "C234"
+  },
+  {
+    "text": "The intended scope is explicit in package-info.java:L18-L38.",
+    "kind": "sentence",
+    "id": "C235"
+  },
+  {
+    "text": "Fractions are immutable numeric values with arithmetic operations.",
+    "kind": "sentence",
+    "id": "C236"
+  },
+  {
+    "text": "Parsing helpers expose independent static methods, so a fraction instance is not a shared numeric configuration object.",
+    "kind": "sentence",
+    "id": "C237"
+  },
+  {
+    "text": "```plantuml\n@startuml\nclass Fraction\nclass NumberUtils\nclass IEEE754rUtils\nNumber <|-- Fraction\n@enduml\n```",
+    "kind": "code",
+    "id": "C238"
+  },
+  {
+    "text": "Fraction getFraction(int numerator, int denominator) rejects a zero denominator; implementation:L195-L205.",
+    "kind": "sentence",
+    "id": "C239"
+  },
+  {
+    "text": "Fraction add(Fraction fraction) returns the sum; implementation:L534-L536.",
+    "kind": "sentence",
+    "id": "C240"
+  },
+  {
+    "text": "int NumberUtils.toInt(String str, int defaultValue) returns the fallback for null or invalid input; implementation:L1441-L1447.",
+    "kind": "sentence",
+    "id": "C241"
+  },
+  {
+    "text": "The package extends JDK numeric types and uses Lang validation/value helpers.",
+    "kind": "sentence",
+    "id": "C242"
+  },
+  {
+    "text": "Fraction arithmetic includes its own bounded-integer and overflow handling; consult Fraction:L38-L971 before relying on extreme operands.",
+    "kind": "sentence",
+    "id": "C243"
+  },
+  {
+    "text": "Select strict parsing or a fallback deliberately.",
+    "kind": "sentence",
+    "id": "C244"
+  },
+  {
+    "text": "Avoid zero denominators, and remember that the general number factory can return different Number subtypes according to its input; package guidance:L27-L35.",
+    "kind": "sentence",
+    "id": "C245"
+  },
+  {
+    "text": "Use exact rational addition alongside a defensive integer parse.",
+    "kind": "sentence",
+    "id": "C246"
+  },
+  {
+    "text": "The fallback is explicit, so invalid input does not silently select an application-specific default hidden elsewhere.",
+    "kind": "sentence",
+    "id": "C247"
+  },
+  {
+    "text": "```java\nimport org.apache.commons.lang3.math.Fraction;\nimport org.apache.commons.lang3.math.NumberUtils;\n\nFraction half = Fraction.getFraction(1, 2);\nFraction one = half.add(half);\nint fallback = NumberUtils.toInt(\"invalid\", 10);\nSystem.out.println(one.doubleValue() + \":\" + fallback);\n```",
+    "kind": "code",
+    "id": "C248"
+  },
+  {
+    "text": "org.apache.commons.lang3.mutable stores mutable primitive and reference values in typed wrapper objects.",
+    "kind": "sentence",
+    "id": "C249"
+  },
+  {
+    "text": "Mutable:L36-L66 defines the value contract; boolean, byte, short, integer, long, float and double wrappers provide the corresponding concrete shapes.",
+    "kind": "sentence",
+    "id": "C250"
+  },
+  {
+    "text": "MutableInt:L34-L373 and MutableObject:L34-L128 illustrate numeric and object cases.",
+    "kind": "sentence",
+    "id": "C251"
+  },
+  {
+    "text": "Numeric wrappers participate in JDK numeric and comparison contracts while allowing their stored value to change.",
+    "kind": "sentence",
+    "id": "C252"
+  },
+  {
+    "text": "They are not substitutes for atomic counters; the package contract:L18-L25 explicitly says they are not thread-safe.",
+    "kind": "sentence",
+    "id": "C253"
+  },
+  {
+    "text": "```plantuml\n@startuml\ninterface Mutable\nclass MutableInt\nclass MutableObject\nMutable <|.. MutableInt\nMutable <|.. MutableObject\nNumber <|-- MutableInt\n@enduml\n```",
+    "kind": "code",
+    "id": "C254"
+  },
+  {
+    "text": "int MutableInt.incrementAndGet() mutates the stored integer and returns its new value; implementation:L287-L290.",
+    "kind": "sentence",
+    "id": "C255"
+  },
+  {
+    "text": "The common get/set interface is in Mutable:L36-L66; concrete numeric classes add arithmetic operations.",
+    "kind": "sentence",
+    "id": "C256"
+  },
+  {
+    "text": "These wrappers use JDK number and comparison contracts plus Lang helpers.",
+    "kind": "sentence",
+    "id": "C257"
+  },
+  {
+    "text": "They do not manage a lock or executor on the caller's behalf.",
+    "kind": "sentence",
+    "id": "C258"
+  },
+  {
+    "text": "Set an initial value through construction or the value API.",
+    "kind": "sentence",
+    "id": "C259"
+  },
+  {
+    "text": "Keep wrappers confined to one thread or provide external synchronization when sharing mutable state.",
+    "kind": "sentence",
+    "id": "C260"
+  },
+  {
+    "text": "Increment a counter in a single-threaded workflow.",
+    "kind": "sentence",
+    "id": "C261"
+  },
+  {
+    "text": "The returned primitive is a snapshot of the operation's result, not another mutable wrapper.",
+    "kind": "sentence",
+    "id": "C262"
+  },
+  {
+    "text": "```java\nimport org.apache.commons.lang3.mutable.MutableInt;\n\nMutableInt counter = new MutableInt(3);\nint first = counter.incrementAndGet();\nint second = counter.incrementAndGet();\nSystem.out.println(first + \":\" + second);\n```",
+    "kind": "code",
+    "id": "C263"
+  },
+  {
+    "text": "org.apache.commons.lang3.reflect provides higher-level access to constructors, fields, methods, inheritance distance and generic type information.",
+    "kind": "sentence",
+    "id": "C264"
+  },
+  {
+    "text": "ConstructorUtils:L42-L343, FieldUtils:L46-L929, MethodUtils:L70-L1148 and InheritanceUtils:L26-L69 cover ordinary reflection workflows.",
+    "kind": "sentence",
+    "id": "C265"
+  },
+  {
+    "text": "TypeUtils:L51-L2024, Typed:L28-L37 and TypeLiteral:L77-L124 expose generic-type operations.",
+    "kind": "sentence",
+    "id": "C266"
+  },
+  {
+    "text": "A parameterized anonymous literal captures generic type information through its superclass.",
+    "kind": "sentence",
+    "id": "C267"
+  },
+  {
+    "text": "The literal implements a small type-bearing interface and resolves its type arguments through the generic utilities.",
+    "kind": "sentence",
+    "id": "C268"
+  },
+  {
+    "text": "```plantuml\n@startuml\ninterface Typed\nclass TypeLiteral\nclass TypeUtils\nTyped <|.. TypeLiteral\nTypeLiteral --> TypeUtils\n@enduml\n```",
+    "kind": "code",
+    "id": "C269"
+  },
+  {
+    "text": "Object MethodUtils.invokeMethod(Object object, String methodName, Object... args) invokes a matching accessible method and declares reflection exceptions; implementation:L931-L935.",
+    "kind": "sentence",
+    "id": "C270"
+  },
+  {
+    "text": "Type TypeLiteral.getType() returns the captured type; implementation:L110-L113.",
+    "kind": "sentence",
+    "id": "C271"
+  },
+  {
+    "text": "Use overloads with explicit parameter types when argument-based matching is insufficient.",
+    "kind": "sentence",
+    "id": "C272"
+  },
+  {
+    "text": "The helpers wrap JDK reflection and use Lang class/value operations.",
+    "kind": "sentence",
+    "id": "C273"
+  },
+  {
+    "text": "They do not remove JVM access restrictions; the build's own reflective tests receive explicit module-opening options in pom.xml:L489-L497.",
+    "kind": "sentence",
+    "id": "C274"
+  },
+  {
+    "text": "Create a parameterized anonymous subclass to retain the desired generic type.",
+    "kind": "sentence",
+    "id": "C275"
+  },
+  {
+    "text": "Configure a consuming JVM's access policy separately when it needs access that modern JDKs restrict; project test settings do not automatically configure an application.",
+    "kind": "sentence",
+    "id": "C276"
+  },
+  {
+    "text": "Capture a list type and invoke a public string method.",
+    "kind": "sentence",
+    "id": "C277"
+  },
+  {
+    "text": "Put the fragment in an enclosing method that handles or declares the reflection exceptions named by the API.",
+    "kind": "sentence",
+    "id": "C278"
+  },
+  {
+    "text": "```java\nimport java.lang.reflect.Type;\nimport java.util.List;\nimport org.apache.commons.lang3.reflect.MethodUtils;\nimport org.apache.commons.lang3.reflect.TypeLiteral;\n\nType listType = new TypeLiteral<List<String>>() {}.getType();\nObject upper = MethodUtils.invokeMethod(\"hello\", \"toUpperCase\");\nSystem.out.println(listType + \":\" + upper);\n```",
+    "kind": "code",
+    "id": "C279"
+  },
+  {
+    "text": "org.apache.commons.lang3.stream complements JDK streams with null-safe sources, checked-failure-capable transformations, primitive ranges and collectors.",
+    "kind": "sentence",
+    "id": "C280"
+  },
+  {
+    "text": "Streams:L77-L854 provides stream factories and its nested failable wrapper; IntStreams:L29-L72 adds integer conveniences.",
+    "kind": "sentence",
+    "id": "C281"
+  },
+  {
+    "text": "LangCollectors:L43-L218 supplies collectors including object joining.",
+    "kind": "sentence",
+    "id": "C282"
+  },
+  {
+    "text": "Failable pipelines accept interfaces from the functional package and operate over an underlying JDK stream.",
+    "kind": "sentence",
+    "id": "C283"
+  },
+  {
+    "text": "The older root-package Streams:L58-L71 is deprecated; distinguish that class from this package's current entry point.",
+    "kind": "sentence",
+    "id": "C284"
+  },
+  {
+    "text": "```plantuml\n@startuml\nclass Streams\nclass FailableStream\ninterface FailableFunction\nStreams --> FailableStream : failableStream\nFailableStream --> FailableFunction : map\n@enduml\n```",
+    "kind": "code",
+    "id": "C285"
+  },
+  {
+    "text": "Stream<E> Streams.of(Collection<E> collection) returns an empty JDK stream for null input; implementation:L675-L677.",
+    "kind": "sentence",
+    "id": "C286"
+  },
+  {
+    "text": "failableStream(Collection<T>) creates the wrapper; factory:L521-L523.",
+    "kind": "sentence",
+    "id": "C287"
+  },
+  {
+    "text": "IntStream IntStreams.range(int endExclusive) begins at zero; implementation:L49-L51.",
+    "kind": "sentence",
+    "id": "C288"
+  },
+  {
+    "text": "The package uses JDK streams and Lang failable interfaces.",
+    "kind": "sentence",
+    "id": "C289"
+  },
+  {
+    "text": "Its stream(...) factories are deprecated in favor of failableStream(...); migration contracts:L775-L828 give the exact replacement.",
+    "kind": "sentence",
+    "id": "C290"
+  },
+  {
+    "text": "Import the stream subpackage rather than the legacy root class.",
+    "kind": "sentence",
+    "id": "C291"
+  },
+  {
+    "text": "Cast or type a nullable input when a bare null literal would be ambiguous among factory overloads.",
+    "kind": "sentence",
+    "id": "C292"
+  },
+  {
+    "text": "Turn a nullable collection into a safe empty pipeline and compute a small integer range.",
+    "kind": "sentence",
+    "id": "C293"
+  },
+  {
+    "text": "These are JDK streams, so ordinary terminal operations apply.",
+    "kind": "sentence",
+    "id": "C294"
+  },
+  {
+    "text": "```java\nimport java.util.List;\nimport org.apache.commons.lang3.stream.IntStreams;\nimport org.apache.commons.lang3.stream.Streams;\n\nList<String> items = null;\nlong count = Streams.of(items).count();\nint sum = IntStreams.range(4).sum();\nSystem.out.println(count + \":\" + sum);\n```",
+    "kind": "code",
+    "id": "C295"
+  },
+  {
+    "text": "org.apache.commons.lang3.text is a deprecated compatibility package for text manipulation and formatting.",
+    "kind": "sentence",
+    "id": "C296"
+  },
+  {
+    "text": "StrBuilder:L85-L3086, StrSubstitutor:L154-L1295, StrTokenizer:L96-L1114, lookup/matcher classes and word helpers support existing callers.",
+    "kind": "sentence",
+    "id": "C297"
+  },
+  {
+    "text": "Extended/composite formatting and format factories cover formatting extension points.",
+    "kind": "sentence",
+    "id": "C298"
+  },
+  {
+    "text": "The substitutor resolves variables through lookup logic and matches configured delimiters.",
+    "kind": "sentence",
+    "id": "C299"
+  },
+  {
+    "text": "The package recommends Commons Text replacements rather than new dependencies on these legacy types; package-info.java:L18-L35 contains the migration contract.",
+    "kind": "sentence",
+    "id": "C300"
+  },
+  {
+    "text": "```plantuml\n@startuml\nclass StrSubstitutor\nclass StrLookup\nclass StrMatcher\nStrSubstitutor --> StrLookup\nStrSubstitutor --> StrMatcher\n@enduml\n```",
+    "kind": "code",
+    "id": "C301"
+  },
+  {
+    "text": "static <V> String StrSubstitutor.replace(Object source, Map<String,V> valueMap) returns substituted text; implementation:L203-L205.",
+    "kind": "sentence",
+    "id": "C302"
+  },
+  {
+    "text": "Overloads accept explicit prefix/suffix strings and alternate source types; overloads:L203-L244 make those configurations visible.",
+    "kind": "sentence",
+    "id": "C303"
+  },
+  {
+    "text": "The implementations use JDK text APIs and internal Lang helpers.",
+    "kind": "sentence",
+    "id": "C304"
+  },
+  {
+    "text": "Commons Text is a recommended migration destination, not a production dependency in this POM; dependency declaration:L84-L90 scopes it to tests.",
+    "kind": "sentence",
+    "id": "C305"
+  },
+  {
+    "text": "Retain this package for compatibility work and evaluate the recommended replacement for new code.",
+    "kind": "sentence",
+    "id": "C306"
+  },
+  {
+    "text": "Supply the value map and any custom delimiters explicitly rather than relying on unrelated application configuration.",
+    "kind": "sentence",
+    "id": "C307"
+  },
+  {
+    "text": "Resolve a placeholder from a fixed map in an existing legacy integration.",
+    "kind": "sentence",
+    "id": "C308"
+  },
+  {
+    "text": "The example is intentionally marked as a compatibility workflow rather than a recommendation for new substitution code.",
+    "kind": "sentence",
+    "id": "C309"
+  },
+  {
+    "text": "```java\nimport java.util.Collections;\nimport java.util.Map;\nimport org.apache.commons.lang3.text.StrSubstitutor;\n\nMap<String, String> values = Collections.singletonMap(\"name\", \"Ada\");\nString greeting = StrSubstitutor.replace(\"Hello ${name}\", values);\nSystem.out.println(greeting);\n```",
+    "kind": "code",
+    "id": "C310"
+  },
+  {
+    "text": "org.apache.commons.lang3.text.translate contains deprecated composable escaping and unescaping building blocks.",
+    "kind": "sentence",
+    "id": "C311"
+  },
+  {
+    "text": "CharSequenceTranslator:L38-L149 is the base abstraction, AggregateTranslator:L33-L63 tries composed translators, and LookupTranslator:L32-L95 replaces mapped character sequences.",
+    "kind": "sentence",
+    "id": "C312"
+  },
+  {
+    "text": "Numeric entities, Unicode, octal and code-point translators cover specific encodings, with tables in EntityArrays:L29-L482.",
+    "kind": "sentence",
+    "id": "C313"
+  },
+  {
+    "text": "Translators share a writer-oriented contract and can be combined.",
+    "kind": "sentence",
+    "id": "C314"
+  },
+  {
+    "text": "This package supports compatibility with the root escaping utility; its package contract:L18-L31 points new integrations toward Commons Text.",
+    "kind": "sentence",
+    "id": "C315"
+  },
+  {
+    "text": "```plantuml\n@startuml\nabstract class CharSequenceTranslator\nclass AggregateTranslator\nclass LookupTranslator\nCharSequenceTranslator <|-- AggregateTranslator\nCharSequenceTranslator <|-- LookupTranslator\nAggregateTranslator o-- CharSequenceTranslator\n@enduml\n```",
+    "kind": "code",
+    "id": "C316"
+  },
+  {
+    "text": "LookupTranslator(CharSequence[]... lookup) accepts source/replacement pairs; constructor:L49-L69.",
+    "kind": "sentence",
+    "id": "C317"
+  },
+  {
+    "text": "int translate(CharSequence input, int index, Writer out) throws IOException writes a replacement and returns consumed input code points, or zero for no match; implementation:L74-L94.",
+    "kind": "sentence",
+    "id": "C318"
+  },
+  {
+    "text": "The translators use JDK character sequences and writers plus internal helpers.",
+    "kind": "sentence",
+    "id": "C319"
+  },
+  {
+    "text": "They do not call a remote translation service or require a separate runtime engine.",
+    "kind": "sentence",
+    "id": "C320"
+  },
+  {
+    "text": "Provide lookup pairs or compose translator objects through the base API.",
+    "kind": "sentence",
+    "id": "C321"
+  },
+  {
+    "text": "Read the migration notice before introducing the package into new code.",
+    "kind": "sentence",
+    "id": "C322"
+  },
+  {
+    "text": "Replace a single mapped character sequence through the base string convenience method.",
+    "kind": "sentence",
+    "id": "C323"
+  },
+  {
+    "text": "Existing integrations can use the same construction to express small fixed replacement tables.",
+    "kind": "sentence",
+    "id": "C324"
+  },
+  {
+    "text": "```java\nimport org.apache.commons.lang3.text.translate.LookupTranslator;\n\nString[] replacement = {\"&\", \"&amp;\"};\nLookupTranslator translator = new LookupTranslator(replacement);\nString escaped = translator.translate(\"a&b\");\nSystem.out.println(escaped);\n```",
+    "kind": "code",
+    "id": "C325"
+  },
+  {
+    "text": "org.apache.commons.lang3.time provides date arithmetic, calendar/time-zone helpers, parsers, printers, duration formatting and timing.",
+    "kind": "sentence",
+    "id": "C326"
+  },
+  {
+    "text": "DateUtils:L65-L2042, DateFormatUtils:L45-L427, FastDateFormat:L91-L666 and StopWatch:L74-L842 are principal entry points.",
+    "kind": "sentence",
+    "id": "C327"
+  },
+  {
+    "text": "Calendar, instant, duration and time-zone utilities complement those types.",
+    "kind": "sentence",
+    "id": "C328"
+  },
+  {
+    "text": "The date formatter combines parser and printer implementations behind their public interfaces.",
+    "kind": "sentence",
+    "id": "C329"
+  },
+  {
+    "text": "The package warns that the stopwatch is the exception to its thread-safety statement; package-info.java:L18-L29 records that distinction.",
+    "kind": "sentence",
+    "id": "C330"
+  },
+  {
+    "text": "```plantuml\n@startuml\ninterface DateParser\ninterface DatePrinter\nclass FastDateFormat\nclass FastDateParser\nclass FastDatePrinter\nDateParser <|.. FastDateFormat\nDatePrinter <|.. FastDateFormat\nFastDateFormat --> FastDateParser\nFastDateFormat --> FastDatePrinter\n@enduml\n```",
+    "kind": "code",
+    "id": "C331"
+  },
+  {
+    "text": "Date DateUtils.addDays(Date date, int amount) returns an adjusted date; implementation:L255-L257.",
+    "kind": "sentence",
+    "id": "C332"
+  },
+  {
+    "text": "StopWatch createStarted() starts timing immediately; factory:L242-L246.",
+    "kind": "sentence",
+    "id": "C333"
+  },
+  {
+    "text": "void stop() ends timing and Duration getDuration() returns elapsed time; stop:L760-L768, duration:L370-L372.",
+    "kind": "sentence",
+    "id": "C334"
+  },
+  {
+    "text": "The package uses JDK date/calendar APIs and java.time values.",
+    "kind": "sentence",
+    "id": "C335"
+  },
+  {
+    "text": "Internal parser/printer and formatting helpers implement the public date contracts rather than an external scheduling service.",
+    "kind": "sentence",
+    "id": "C336"
+  },
+  {
+    "text": "Pass locale and time-zone options explicitly where the chosen API supports them and reproducibility matters.",
+    "kind": "sentence",
+    "id": "C337"
+  },
+  {
+    "text": "Respect stopwatch state transitions; stopping an unstarted or already stopped watch fails its state checks in the linked stop implementation.",
+    "kind": "sentence",
+    "id": "C338"
+  },
+  {
+    "text": "Measure a short local operation and read its elapsed duration.",
+    "kind": "sentence",
+    "id": "C339"
+  },
+  {
+    "text": "The example follows the create-started, stop, inspect lifecycle rather than reusing an already stopped watch.",
+    "kind": "sentence",
+    "id": "C340"
+  },
+  {
+    "text": "```java\nimport java.time.Duration;\nimport org.apache.commons.lang3.StringUtils;\nimport org.apache.commons.lang3.time.StopWatch;\n\nStopWatch watch = StopWatch.createStarted();\nString value = StringUtils.trimToEmpty(\" value \");\nwatch.stop();\nDuration elapsed = watch.getDuration();\nSystem.out.println(value + \":\" + elapsed);\n```",
+    "kind": "code",
+    "id": "C341"
+  },
+  {
+    "text": "org.apache.commons.lang3.tuple represents two or three associated values.",
+    "kind": "sentence",
+    "id": "C342"
+  },
+  {
+    "text": "Pair:L46-L276 also implements the JDK map-entry, comparison and serialization contracts; Triple:L43-L208 models three components.",
+    "kind": "sentence",
+    "id": "C343"
+  },
+  {
+    "text": "ImmutablePair:L39-L203, MutablePair:L33-L195, ImmutableTriple:L39-L167 and MutableTriple:L33-L172 select component mutability.",
+    "kind": "sentence",
+    "id": "C344"
+  },
+  {
+    "text": "Abstract tuple contracts separate component access from the mutable or immutable implementation.",
+    "kind": "sentence",
+    "id": "C345"
+  },
+  {
+    "text": "The model consists of in-memory component references, not database entities; immutable fields do not make referenced mutable objects deeply immutable, as ImmutablePair:L18-L39 explains.",
+    "kind": "sentence",
+    "id": "C346"
+  },
+  {
+    "text": "```plantuml\n@startuml\nabstract class Pair\nclass ImmutablePair\nclass MutablePair\nPair <|-- ImmutablePair\nPair <|-- MutablePair\nabstract class Triple\nclass ImmutableTriple\nclass MutableTriple\nTriple <|-- ImmutableTriple\nTriple <|-- MutableTriple\n@enduml\n```",
+    "kind": "code",
+    "id": "C347"
+  },
+  {
+    "text": "static <L,R> Pair<L,R> of(L left, R right) returns an immutable pair; factory:L83-L85.",
+    "kind": "sentence",
+    "id": "C348"
+  },
+  {
+    "text": "L getLeft() returns its left component; contract:L208-L208.",
+    "kind": "sentence",
+    "id": "C349"
+  },
+  {
+    "text": "Its right value also corresponds to the JDK map-entry value.",
+    "kind": "sentence",
+    "id": "C350"
+  },
+  {
+    "text": "Tuple classes use JDK entry/comparison/serialization contracts and Lang comparison helpers.",
+    "kind": "sentence",
+    "id": "C351"
+  },
+  {
+    "text": "Builder differences reuse the pair abstraction, linking this package to object-difference reporting.",
+    "kind": "sentence",
+    "id": "C352"
+  },
+  {
+    "text": "Choose a mutable tuple only when callers must replace components.",
+    "kind": "sentence",
+    "id": "C353"
+  },
+  {
+    "text": "Keep the mutability of the stored values separate from the mutability of the tuple's component references.",
+    "kind": "sentence",
+    "id": "C354"
+  },
+  {
+    "text": "Return a label and count together without defining a domain object for a small local workflow.",
+    "kind": "sentence",
+    "id": "C355"
+  },
+  {
+    "text": "Component access preserves the declared generic types.",
+    "kind": "sentence",
+    "id": "C356"
+  },
+  {
+    "text": "```java\nimport org.apache.commons.lang3.tuple.Pair;\n\nPair<String, Integer> result = Pair.of(\"count\", 3);\nString label = result.getLeft();\nInteger count = result.getRight();\nSystem.out.println(label + \":\" + count);\n```",
+    "kind": "code",
+    "id": "C357"
+  },
+  {
+    "text": "org.apache.commons.lang3.util extends familiar JDK utility shapes.",
+    "kind": "sentence",
+    "id": "C358"
+  },
+  {
+    "text": "FluentBitSet:L38-L636 wraps bit operations with fluent mutation, while IterableStringTokenizer:L35-L114 adds iteration and collection/stream conversion to tokenization.",
+    "kind": "sentence",
+    "id": "C359"
+  },
+  {
+    "text": "Use them when the underlying JDK behavior is appropriate but the calling style needs these conveniences.",
+    "kind": "sentence",
+    "id": "C360"
+  },
+  {
+    "text": "The bit wrapper delegates to a bit set, while the tokenizer subclasses the JDK tokenizer.",
+    "kind": "sentence",
+    "id": "C361"
+  },
+  {
+    "text": "Token iteration consumes state, so conversions should not be treated as independent reads of an immutable token sequence.",
+    "kind": "sentence",
+    "id": "C362"
+  },
+  {
+    "text": "```plantuml\n@startuml\nclass FluentBitSet\nclass BitSet\nclass IterableStringTokenizer\nclass StringTokenizer\nFluentBitSet --> BitSet\nStringTokenizer <|-- IterableStringTokenizer\n@enduml\n```",
+    "kind": "code",
+    "id": "C363"
+  },
+  {
+    "text": "FluentBitSet set(int bitIndex) mutates a bit and returns the wrapper; implementation:L460-L463.",
+    "kind": "sentence",
+    "id": "C364"
+  },
+  {
+    "text": "int cardinality() counts set bits; implementation:L136-L138.",
+    "kind": "sentence",
+    "id": "C365"
+  },
+  {
+    "text": "IterableStringTokenizer(String str, String delim) accepts input/delimiters and List<String> toList() consumes remaining tokens; constructor:L54-L56, conversion:L100-L102.",
+    "kind": "sentence",
+    "id": "C366"
+  },
+  {
+    "text": "The wrappers build on JDK bit sets, tokenizers, collections and streams.",
+    "kind": "sentence",
+    "id": "C367"
+  },
+  {
+    "text": "The tokenizer's stream conversion uses the Lang stream utilities; IterableStringTokenizer:L18-L114 shows the implementation.",
+    "kind": "sentence",
+    "id": "C368"
+  },
+  {
+    "text": "Choose delimiters at tokenizer construction and preserve ownership of its advancing state.",
+    "kind": "sentence",
+    "id": "C369"
+  },
+  {
+    "text": "Bit operations update the wrapper, so keep fluent chains within the intended mutation scope.",
+    "kind": "sentence",
+    "id": "C370"
+  },
+  {
+    "text": "Collect tokens once and count two selected bits.",
+    "kind": "sentence",
+    "id": "C371"
+  },
+  {
+    "text": "The list is retained so later code does not try to read the already consumed tokenizer again.",
+    "kind": "sentence",
+    "id": "C372"
+  },
+  {
+    "text": "```java\nimport java.util.List;\nimport org.apache.commons.lang3.util.FluentBitSet;\nimport org.apache.commons.lang3.util.IterableStringTokenizer;\n\nint selected = new FluentBitSet().set(1).set(3).cardinality();\nList<String> tokens = new IterableStringTokenizer(\"a,b\", \",\").toList();\nSystem.out.println(selected + \":\" + tokens);\n```",
+    "kind": "code",
+    "id": "C373"
+  },
+  {
+    "text": "Run Maven from the repository root.",
+    "kind": "sentence",
+    "id": "C374"
+  },
+  {
+    "text": "The commands below describe supported build workflows, not successful executions recorded for this environment.",
+    "kind": "sentence",
+    "id": "C375"
+  },
+  {
+    "text": "The no-argument build uses the long default-goal list from pom.xml:L179-L180, so it does more than an explicit test invocation.",
+    "kind": "sentence",
+    "id": "C376"
+  },
+  {
+    "text": "```bash\n# Compile and run unit tests.\nmvn test\n# Focus the unit-test run.\nmvn -Dtest=StringUtilsTest test\n# Run verification lifecycle phases.\nmvn clean verify\n# Run the configured default goals, including static analysis.\nmvn\n# Generate the full public API reference.\nmvn javadoc:javadoc\n# Compile and execute JMH benchmarks via the profile.\nmvn -Pbenchmark test\n```",
+    "kind": "code",
+    "id": "C377"
+  },
+  {
+    "text": "Surefire includes test classes matching /Test.java; configuration:L253-L265.",
+    "kind": "sentence",
+    "id": "C378"
+  },
+  {
+    "text": "Test-scoped dependencies include JUnit Jupiter, JUnit Pioneer, EasyMock, Mockito, Commons Text and JMH; dependencies:L60-L103.",
+    "kind": "sentence",
+    "id": "C379"
+  },
+  {
+    "text": "The benchmark profile skips the normal test run, enables benchmark compilation, invokes JMH and writes JSON under the build output directory; profile:L555-L603.",
+    "kind": "sentence",
+    "id": "C380"
+  },
+  {
+    "text": "| Build setting | Effect |",
+    "kind": "table",
+    "id": "C381"
+  },
+  {
+    "text": "| Default goals | Clean verification, RAT, Checkstyle, compatibility comparison, SpotBugs, PMD and Javadoc; L179-L180 |",
+    "kind": "table",
+    "id": "C382"
+  },
+  {
+    "text": "| java8 | Special SpotBugs filter and no default Javadoc goal due to link-format incompatibility; L475-L487 |",
+    "kind": "table",
+    "id": "C383"
+  },
+  {
+    "text": "| java9+ | Test JVM opens selected JDK packages for reflection tests; L489-L497 |",
+    "kind": "table",
+    "id": "C384"
+  },
+  {
+    "text": "| java15 | Excludes a JDK-specific parser test; L514-L533 |",
+    "kind": "table",
+    "id": "C385"
+  },
+  {
+    "text": "| java-21-up | Preserves dynamic-agent-loading settings in the custom test JVM arguments; L534-L543 |",
+    "kind": "table",
+    "id": "C386"
+  },
+  {
+    "text": "| java-25-up | Sets the class-coverage ratio property; L544-L554 |",
+    "kind": "table",
+    "id": "C387"
+  },
+  {
+    "text": "| largeheap | Sets heap size and test.large.heap; L604-L610 |",
+    "kind": "table",
+    "id": "C388"
+  },
+  {
+    "text": "| setup-checkout | Invokes SVN during pre-site when site content is absent; L434-L474 |",
+    "kind": "table",
+    "id": "C389"
+  },
+  {
+    "text": "Source encoding is ISO-8859-1, while reports use UTF-8; preserve the source encoding when editing Java files.",
+    "kind": "sentence",
+    "id": "C390"
+  },
+  {
+    "text": "Coverage ratios and halt-on-failure settings are declared build targets, not coverage measurements from this documentation run.",
+    "kind": "sentence",
+    "id": "C391"
+  },
+  {
+    "text": "See encoding:L122-L127 and coverage properties:L165-L174.",
+    "kind": "sentence",
+    "id": "C392"
+  },
+  {
+    "text": "The CI workflow configures Linux, Windows and macOS with JDK matrix values 8, 11, 17, 21, 25 and 27, plus an experimental Ubuntu 28-ea entry.",
+    "kind": "sentence",
+    "id": "C393"
+  },
+  {
+    "text": "Its Maven step invokes the configured default goals; .github/workflows/maven.yml:L27-L59 is the source of these values.",
+    "kind": "sentence",
+    "id": "C394"
+  },
+  {
+    "text": "A configured job is not proof that its current run has passed.",
+    "kind": "sentence",
+    "id": "C395"
+  },
+  {
+    "text": "Extend the library through public Java contracts rather than private implementation state.",
+    "kind": "sentence",
+    "id": "C396"
+  },
+  {
+    "text": "Implement a failable interface, subclass an initializer, supply listener interfaces, configure rendering styles or compose a translator as appropriate.",
+    "kind": "sentence",
+    "id": "C397"
+  },
+  {
+    "text": "Entry points include FailableFunction:L31-L111, LazyInitializer:L72-L176, ToStringStyle:L75-L2614 and CharSequenceTranslator:L38-L149.",
+    "kind": "sentence",
+    "id": "C398"
+  },
+  {
+    "text": "The adapter failure flow below follows Failable.rethrow:L516-L523.",
+    "kind": "sentence",
+    "id": "C399"
+  },
+  {
+    "text": "It matters when replacing a direct checked callback with a JDK adapter, because the exception surface changes even if the successful return value does not.",
+    "kind": "sentence",
+    "id": "C400"
+  },
+  {
+    "text": "```plantuml\n@startuml\nstart\n:Invoke callback;\nif (Callback fails?) then (yes)\n  if (RuntimeException or Error?) then (yes)\n    :Rethrow unchanged;\n  else (no)\n    if (IOException?) then (yes)\n      :Throw UncheckedIOException;\n    else (no)\n      :Throw UndeclaredThrowableException;\n    endif\n  endif\nelse (no)\n  :Return result;\nendif\nstop\n@enduml\n```",
+    "kind": "code",
+    "id": "C401"
+  },
+  {
+    "text": "| Existing surface | Source-supported replacement guidance |",
+    "kind": "table",
+    "id": "C402"
+  },
+  {
+    "text": "| org.apache.commons.lang3.text | Deprecated; evaluate Commons Text equivalents; contract:L18-L35 |",
+    "kind": "table",
+    "id": "C403"
+  },
+  {
+    "text": "| org.apache.commons.lang3.text.translate | Deprecated; use the Commons Text translation package; contract:L18-L31 |",
+    "kind": "table",
+    "id": "C404"
+  },
+  {
+    "text": "| Root Streams | Deprecated in favor of the stream subpackage; declaration:L58-L71 |",
+    "kind": "table",
+    "id": "C405"
+  },
+  {
+    "text": "| Subpackage Streams.stream(...) | Use failableStream(...); declarations:L775-L828 |",
+    "kind": "table",
+    "id": "C406"
+  },
+  {
+    "text": "| Static random-string methods | Select a secure, strong-secure or insecure instance explicitly; deprecation:L122-L136 |",
+    "kind": "table",
+    "id": "C407"
+  },
+  {
+    "text": "| Problem | Next action and evidence |",
+    "kind": "table",
+    "id": "C408"
+  },
+  {
+    "text": "| Snapshot cannot be resolved | Install this checkout locally or choose an available published release; coordinate:L22-L30 |",
+    "kind": "table",
+    "id": "C409"
+  },
+  {
+    "text": "| Reflection tests fail on a modern JDK | Check the active profile and preserve the custom test JVM argLine; properties:L117-L127, module openings:L489-L497 |",
+    "kind": "table",
+    "id": "C410"
+  },
+  {
+    "text": "| Javadoc link errors on Java 8 | Review the profile's package-list versus element-list compatibility note; java8 profile:L475-L487 |",
+    "kind": "table",
+    "id": "C411"
+  },
+  {
+    "text": "| Site build unexpectedly needs SVN | The checkout profile invokes it during pre-site; ordinary unit-test/verify workflows do not require that site phase; profile:L434-L474 |",
+    "kind": "table",
+    "id": "C412"
+  },
+  {
+    "text": "| Stopwatch rejects a stop call | Start before stopping and do not stop an already stopped watch; state checks:L760-L768 |",
+    "kind": "table",
+    "id": "C413"
+  },
+  {
+    "text": "| Checked callback failure appears unchecked | Inspect the adapter's exact wrapper policy; rethrow:L516-L523 |",
+    "kind": "table",
+    "id": "C414"
+  },
+  {
+    "text": "| Mutable counter or builder races | Confine it or synchronize externally; mutable contract:L18-L25, builder contract:L18-L31 |",
+    "kind": "table",
+    "id": "C415"
+  },
+  {
+    "text": "| Initializer choice needs tuning | Preserve the required initialization guarantee first, then benchmark on the real workload; package guidance:L100-L210 |",
+    "kind": "table",
+    "id": "C416"
+  },
+  {
+    "text": "Avoid unsupported performance rankings between initializer strategies.",
+    "kind": "sentence",
+    "id": "C417"
+  },
+  {
+    "text": "The concurrency package explicitly discusses dependence on platform and contention, while the POM provides a JMH profile for measurement.",
+    "kind": "sentence",
+    "id": "C418"
+  },
+  {
+    "text": "Use the initializer discussion:L100-L210 and benchmark configuration:L555-L603 as the basis for performance work.",
+    "kind": "sentence",
+    "id": "C419"
+  },
+  {
+    "text": "Generate Javadoc with the command in Chapter 22 for full parameter descriptions, exceptions, inherited members and overloads.",
+    "kind": "sentence",
+    "id": "C420"
+  },
+  {
+    "text": "The accompanying public API index provides Tree-sitter-extracted top-level public types and direct public members with source coordinates; interface members with implicit public visibility are included.",
+    "kind": "sentence",
+    "id": "C421"
+  },
+  {
+    "text": "It is a source-navigation artifact, not an exhaustive index of nested and inherited API surfaces.",
+    "kind": "sentence",
+    "id": "C422"
+  },
+  {
+    "text": "The package block inventory records the deterministic architectural extraction used alongside this guide.",
+    "kind": "sentence",
+    "id": "C423"
+  },
+  {
+    "text": "That extractor applies significance filters and should not be mistaken for the full public-method reference.",
+    "kind": "sentence",
+    "id": "C424"
+  },
+  {
+    "text": "For project policies and further navigation, use the issue tracker and source repository, whose addresses appear in pom.xml:L50-L58.",
+    "kind": "sentence",
+    "id": "C425"
+  },
+  {
+    "text": "Relative source links are written for this iteration document in .opencode/tmp; publication to .opencode/generateddocument.md rebases those links without changing their targets.",
+    "kind": "sentence",
+    "id": "C426"
+  },
+  {
+    "text": "Java snippets other than the initial complete class are usage fragments for an enclosing method, with checked exceptions handled as indicated in their introductions.",
+    "kind": "sentence",
+    "id": "C427"
+  },
+  {
+    "text": "License and attribution are in LICENSE.txt:L1-L20 and NOTICE.txt:L1-L5.",
+    "kind": "sentence",
+    "id": "C428"
+  }
+]

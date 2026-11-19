@@ -1,0 +1,1731 @@
+[
+  {
+    "package_id": "P001",
+    "package_name": "org.apache.commons.lang3",
+    "key_indicator": "package_directory",
+    "info": [
+      {
+        "type": "class",
+        "name": "AnnotationUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\AnnotationUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B001"
+      },
+      {
+        "type": "class",
+        "name": "AppendableJoiner",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\AppendableJoiner.java",
+        "key_indicator": "public class",
+        "block_id": "B002"
+      },
+      {
+        "type": "class",
+        "name": "ArchUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\ArchUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B003"
+      },
+      {
+        "type": "class",
+        "name": "ArrayFill",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\ArrayFill.java",
+        "key_indicator": "public class",
+        "block_id": "B004"
+      },
+      {
+        "type": "class",
+        "name": "ArraySorter",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\ArraySorter.java",
+        "key_indicator": "public class",
+        "block_id": "B005"
+      },
+      {
+        "type": "class",
+        "name": "ArrayUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\ArrayUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B006"
+      },
+      {
+        "type": "class",
+        "name": "AutoCloseables",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\AutoCloseables.java",
+        "key_indicator": "public class",
+        "block_id": "B007"
+      },
+      {
+        "type": "class",
+        "name": "BitField",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\BitField.java",
+        "key_indicator": "public class",
+        "block_id": "B008"
+      },
+      {
+        "type": "class",
+        "name": "BooleanUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\BooleanUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B009"
+      },
+      {
+        "type": "class",
+        "name": "CharEncoding",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\CharEncoding.java",
+        "key_indicator": "public class",
+        "block_id": "B010"
+      },
+      {
+        "type": "class",
+        "name": "CharSequenceUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\CharSequenceUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B011"
+      },
+      {
+        "type": "class",
+        "name": "CharSet",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\CharSet.java",
+        "key_indicator": "public class",
+        "block_id": "B012"
+      },
+      {
+        "type": "class",
+        "name": "CharSetUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\CharSetUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B013"
+      },
+      {
+        "type": "class",
+        "name": "CharUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\CharUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B014"
+      },
+      {
+        "type": "class",
+        "name": "ClassLoaderUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\ClassLoaderUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B015"
+      },
+      {
+        "type": "class",
+        "name": "ClassPathUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\ClassPathUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B016"
+      },
+      {
+        "type": "class",
+        "name": "ClassUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\ClassUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B017"
+      },
+      {
+        "type": "class",
+        "name": "Conversion",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\Conversion.java",
+        "key_indicator": "public class",
+        "block_id": "B018"
+      },
+      {
+        "type": "class",
+        "name": "DoubleRange",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\DoubleRange.java",
+        "key_indicator": "public class",
+        "block_id": "B019"
+      },
+      {
+        "type": "class",
+        "name": "EnumUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\EnumUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B020"
+      },
+      {
+        "type": "class",
+        "name": "Functions",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\Functions.java",
+        "key_indicator": "public class",
+        "block_id": "B021"
+      },
+      {
+        "type": "class",
+        "name": "IntegerRange",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\IntegerRange.java",
+        "key_indicator": "public class",
+        "block_id": "B022"
+      },
+      {
+        "type": "enum",
+        "name": "JavaVersion",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\JavaVersion.java",
+        "key_indicator": "public enum",
+        "block_id": "B023"
+      },
+      {
+        "type": "class",
+        "name": "LocaleUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\LocaleUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B024"
+      },
+      {
+        "type": "class",
+        "name": "LongRange",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\LongRange.java",
+        "key_indicator": "public class",
+        "block_id": "B025"
+      },
+      {
+        "type": "class",
+        "name": "NotImplementedException",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\NotImplementedException.java",
+        "key_indicator": "public class",
+        "block_id": "B026"
+      },
+      {
+        "type": "class",
+        "name": "NumberRange",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\NumberRange.java",
+        "key_indicator": "public class",
+        "block_id": "B027"
+      },
+      {
+        "type": "class",
+        "name": "ObjectUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\ObjectUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B028"
+      },
+      {
+        "type": "class",
+        "name": "RandomStringUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\RandomStringUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B029"
+      },
+      {
+        "type": "class",
+        "name": "RandomUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\RandomUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B030"
+      },
+      {
+        "type": "class",
+        "name": "Range",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\Range.java",
+        "key_indicator": "public class",
+        "block_id": "B031"
+      },
+      {
+        "type": "class",
+        "name": "RegExUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\RegExUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B032"
+      },
+      {
+        "type": "class",
+        "name": "RuntimeEnvironment",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\RuntimeEnvironment.java",
+        "key_indicator": "public class",
+        "block_id": "B033"
+      },
+      {
+        "type": "class",
+        "name": "SerializationException",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\SerializationException.java",
+        "key_indicator": "public class",
+        "block_id": "B034"
+      },
+      {
+        "type": "class",
+        "name": "SerializationUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\SerializationUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B035"
+      },
+      {
+        "type": "class",
+        "name": "Streams",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\Streams.java",
+        "key_indicator": "public class",
+        "block_id": "B036"
+      },
+      {
+        "type": "class",
+        "name": "StringEscapeUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\StringEscapeUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B037"
+      },
+      {
+        "type": "class",
+        "name": "Strings",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\Strings.java",
+        "key_indicator": "public class",
+        "block_id": "B038"
+      },
+      {
+        "type": "class",
+        "name": "StringUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\StringUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B039"
+      },
+      {
+        "type": "class",
+        "name": "SystemProperties",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\SystemProperties.java",
+        "key_indicator": "public class",
+        "block_id": "B040"
+      },
+      {
+        "type": "class",
+        "name": "SystemUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\SystemUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B041"
+      },
+      {
+        "type": "class",
+        "name": "ThreadUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\ThreadUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B042"
+      },
+      {
+        "type": "class",
+        "name": "Validate",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\Validate.java",
+        "key_indicator": "public class",
+        "block_id": "B043"
+      }
+    ]
+  },
+  {
+    "package_id": "P002",
+    "package_name": "org.apache.commons.lang3.arch",
+    "key_indicator": "package_directory",
+    "info": [
+      {
+        "type": "class",
+        "name": "Processor",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\arch\\Processor.java",
+        "key_indicator": "public class",
+        "block_id": "B044"
+      }
+    ]
+  },
+  {
+    "package_id": "P003",
+    "package_name": "org.apache.commons.lang3.builder",
+    "key_indicator": "package_directory",
+    "info": [
+      {
+        "type": "class",
+        "name": "AbstractReflection",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\builder\\AbstractReflection.java",
+        "key_indicator": "public class",
+        "block_id": "B045"
+      },
+      {
+        "type": "class",
+        "name": "AbstractSupplier",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\builder\\AbstractSupplier.java",
+        "key_indicator": "public class",
+        "block_id": "B046"
+      },
+      {
+        "type": "interface",
+        "name": "Builder",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\builder\\Builder.java",
+        "key_indicator": "public interface",
+        "block_id": "B047"
+      },
+      {
+        "type": "class",
+        "name": "CompareToBuilder",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\builder\\CompareToBuilder.java",
+        "key_indicator": "public class",
+        "block_id": "B048"
+      },
+      {
+        "type": "class",
+        "name": "Diff",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\builder\\Diff.java",
+        "key_indicator": "public class",
+        "block_id": "B049"
+      },
+      {
+        "type": "interface",
+        "name": "Diffable",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\builder\\Diffable.java",
+        "key_indicator": "public interface",
+        "block_id": "B050"
+      },
+      {
+        "type": "class",
+        "name": "DiffBuilder",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\builder\\DiffBuilder.java",
+        "key_indicator": "public class",
+        "block_id": "B051"
+      },
+      {
+        "type": "class",
+        "name": "DiffResult",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\builder\\DiffResult.java",
+        "key_indicator": "public class",
+        "block_id": "B052"
+      },
+      {
+        "type": "class",
+        "name": "EqualsBuilder",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\builder\\EqualsBuilder.java",
+        "key_indicator": "public class",
+        "block_id": "B053"
+      },
+      {
+        "type": "class",
+        "name": "HashCodeBuilder",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\builder\\HashCodeBuilder.java",
+        "key_indicator": "public class",
+        "block_id": "B054"
+      },
+      {
+        "type": "class",
+        "name": "MultilineRecursiveToStringStyle",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\builder\\MultilineRecursiveToStringStyle.java",
+        "key_indicator": "public class",
+        "block_id": "B055"
+      },
+      {
+        "type": "class",
+        "name": "RecursiveToStringStyle",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\builder\\RecursiveToStringStyle.java",
+        "key_indicator": "public class",
+        "block_id": "B056"
+      },
+      {
+        "type": "class",
+        "name": "ReflectionDiffBuilder",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\builder\\ReflectionDiffBuilder.java",
+        "key_indicator": "public class",
+        "block_id": "B057"
+      },
+      {
+        "type": "class",
+        "name": "ReflectionToStringBuilder",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\builder\\ReflectionToStringBuilder.java",
+        "key_indicator": "public class",
+        "block_id": "B058"
+      },
+      {
+        "type": "class",
+        "name": "StandardToStringStyle",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\builder\\StandardToStringStyle.java",
+        "key_indicator": "public class",
+        "block_id": "B059"
+      },
+      {
+        "type": "class",
+        "name": "ToStringBuilder",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\builder\\ToStringBuilder.java",
+        "key_indicator": "public class",
+        "block_id": "B060"
+      },
+      {
+        "type": "class",
+        "name": "ToStringStyle",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\builder\\ToStringStyle.java",
+        "key_indicator": "public class",
+        "block_id": "B061"
+      }
+    ]
+  },
+  {
+    "package_id": "P004",
+    "package_name": "org.apache.commons.lang3.compare",
+    "key_indicator": "package_directory",
+    "info": [
+      {
+        "type": "class",
+        "name": "ComparableUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\compare\\ComparableUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B062"
+      },
+      {
+        "type": "class",
+        "name": "ObjectToStringComparator",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\compare\\ObjectToStringComparator.java",
+        "key_indicator": "public class",
+        "block_id": "B063"
+      }
+    ]
+  },
+  {
+    "package_id": "P005",
+    "package_name": "org.apache.commons.lang3.concurrent",
+    "key_indicator": "package_directory",
+    "info": [
+      {
+        "type": "class",
+        "name": "AbstractCircuitBreaker",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\concurrent\\AbstractCircuitBreaker.java",
+        "key_indicator": "public class",
+        "block_id": "B064"
+      },
+      {
+        "type": "class",
+        "name": "AbstractConcurrentInitializer",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\concurrent\\AbstractConcurrentInitializer.java",
+        "key_indicator": "public class",
+        "block_id": "B065"
+      },
+      {
+        "type": "class",
+        "name": "AbstractFutureProxy",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\concurrent\\AbstractFutureProxy.java",
+        "key_indicator": "public class",
+        "block_id": "B066"
+      },
+      {
+        "type": "class",
+        "name": "AtomicInitializer",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\concurrent\\AtomicInitializer.java",
+        "key_indicator": "public class",
+        "block_id": "B067"
+      },
+      {
+        "type": "class",
+        "name": "AtomicSafeInitializer",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\concurrent\\AtomicSafeInitializer.java",
+        "key_indicator": "public class",
+        "block_id": "B068"
+      },
+      {
+        "type": "class",
+        "name": "BackgroundInitializer",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\concurrent\\BackgroundInitializer.java",
+        "key_indicator": "public class",
+        "block_id": "B069"
+      },
+      {
+        "type": "class",
+        "name": "BasicThreadFactory",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\concurrent\\BasicThreadFactory.java",
+        "key_indicator": "public class",
+        "block_id": "B070"
+      },
+      {
+        "type": "class",
+        "name": "CallableBackgroundInitializer",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\concurrent\\CallableBackgroundInitializer.java",
+        "key_indicator": "public class",
+        "block_id": "B071"
+      },
+      {
+        "type": "interface",
+        "name": "CircuitBreaker",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\concurrent\\CircuitBreaker.java",
+        "key_indicator": "public interface",
+        "block_id": "B072"
+      },
+      {
+        "type": "class",
+        "name": "CircuitBreakingException",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\concurrent\\CircuitBreakingException.java",
+        "key_indicator": "public class",
+        "block_id": "B073"
+      },
+      {
+        "type": "interface",
+        "name": "Computable",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\concurrent\\Computable.java",
+        "key_indicator": "public interface",
+        "block_id": "B074"
+      },
+      {
+        "type": "class",
+        "name": "ConcurrentException",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\concurrent\\ConcurrentException.java",
+        "key_indicator": "public class",
+        "block_id": "B075"
+      },
+      {
+        "type": "interface",
+        "name": "ConcurrentInitializer",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\concurrent\\ConcurrentInitializer.java",
+        "key_indicator": "public interface",
+        "block_id": "B076"
+      },
+      {
+        "type": "class",
+        "name": "ConcurrentRuntimeException",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\concurrent\\ConcurrentRuntimeException.java",
+        "key_indicator": "public class",
+        "block_id": "B077"
+      },
+      {
+        "type": "class",
+        "name": "ConcurrentUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\concurrent\\ConcurrentUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B078"
+      },
+      {
+        "type": "class",
+        "name": "ConstantInitializer",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\concurrent\\ConstantInitializer.java",
+        "key_indicator": "public class",
+        "block_id": "B079"
+      },
+      {
+        "type": "class",
+        "name": "EventCountCircuitBreaker",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\concurrent\\EventCountCircuitBreaker.java",
+        "key_indicator": "public class",
+        "block_id": "B080"
+      },
+      {
+        "type": "class",
+        "name": "FutureTasks",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\concurrent\\FutureTasks.java",
+        "key_indicator": "public class",
+        "block_id": "B081"
+      },
+      {
+        "type": "class",
+        "name": "LazyInitializer",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\concurrent\\LazyInitializer.java",
+        "key_indicator": "public class",
+        "block_id": "B082"
+      },
+      {
+        "type": "class",
+        "name": "Memoizer",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\concurrent\\Memoizer.java",
+        "key_indicator": "public class",
+        "block_id": "B083"
+      },
+      {
+        "type": "class",
+        "name": "MultiBackgroundInitializer",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\concurrent\\MultiBackgroundInitializer.java",
+        "key_indicator": "public class",
+        "block_id": "B084"
+      },
+      {
+        "type": "class",
+        "name": "ThresholdCircuitBreaker",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\concurrent\\ThresholdCircuitBreaker.java",
+        "key_indicator": "public class",
+        "block_id": "B085"
+      },
+      {
+        "type": "class",
+        "name": "TimedSemaphore",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\concurrent\\TimedSemaphore.java",
+        "key_indicator": "public class",
+        "block_id": "B086"
+      },
+      {
+        "type": "class",
+        "name": "UncheckedExecutionException",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\concurrent\\UncheckedExecutionException.java",
+        "key_indicator": "public class",
+        "block_id": "B087"
+      },
+      {
+        "type": "interface",
+        "name": "UncheckedFuture",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\concurrent\\UncheckedFuture.java",
+        "key_indicator": "public interface",
+        "block_id": "B088"
+      },
+      {
+        "type": "class",
+        "name": "UncheckedTimeoutException",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\concurrent\\UncheckedTimeoutException.java",
+        "key_indicator": "public class",
+        "block_id": "B089"
+      }
+    ]
+  },
+  {
+    "package_id": "P006",
+    "package_name": "org.apache.commons.lang3.concurrent.locks",
+    "key_indicator": "package_directory",
+    "info": [
+      {
+        "type": "class",
+        "name": "LockingVisitors",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\concurrent\\locks\\LockingVisitors.java",
+        "key_indicator": "public class",
+        "block_id": "B090"
+      }
+    ]
+  },
+  {
+    "package_id": "P007",
+    "package_name": "org.apache.commons.lang3.event",
+    "key_indicator": "package_directory",
+    "info": [
+      {
+        "type": "class",
+        "name": "EventListenerSupport",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\event\\EventListenerSupport.java",
+        "key_indicator": "public class",
+        "block_id": "B091"
+      },
+      {
+        "type": "class",
+        "name": "EventUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\event\\EventUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B092"
+      }
+    ]
+  },
+  {
+    "package_id": "P008",
+    "package_name": "org.apache.commons.lang3.exception",
+    "key_indicator": "package_directory",
+    "info": [
+      {
+        "type": "class",
+        "name": "CloneFailedException",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\exception\\CloneFailedException.java",
+        "key_indicator": "public class",
+        "block_id": "B093"
+      },
+      {
+        "type": "class",
+        "name": "ContextedException",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\exception\\ContextedException.java",
+        "key_indicator": "public class",
+        "block_id": "B094"
+      },
+      {
+        "type": "class",
+        "name": "ContextedRuntimeException",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\exception\\ContextedRuntimeException.java",
+        "key_indicator": "public class",
+        "block_id": "B095"
+      },
+      {
+        "type": "class",
+        "name": "DefaultExceptionContext",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\exception\\DefaultExceptionContext.java",
+        "key_indicator": "public class",
+        "block_id": "B096"
+      },
+      {
+        "type": "interface",
+        "name": "ExceptionContext",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\exception\\ExceptionContext.java",
+        "key_indicator": "public interface",
+        "block_id": "B097"
+      },
+      {
+        "type": "class",
+        "name": "ExceptionUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\exception\\ExceptionUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B098"
+      },
+      {
+        "type": "class",
+        "name": "UncheckedException",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\exception\\UncheckedException.java",
+        "key_indicator": "public class",
+        "block_id": "B099"
+      },
+      {
+        "type": "class",
+        "name": "UncheckedIllegalAccessException",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\exception\\UncheckedIllegalAccessException.java",
+        "key_indicator": "public class",
+        "block_id": "B100"
+      },
+      {
+        "type": "class",
+        "name": "UncheckedInterruptedException",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\exception\\UncheckedInterruptedException.java",
+        "key_indicator": "public class",
+        "block_id": "B101"
+      },
+      {
+        "type": "class",
+        "name": "UncheckedReflectiveOperationException",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\exception\\UncheckedReflectiveOperationException.java",
+        "key_indicator": "public class",
+        "block_id": "B102"
+      }
+    ]
+  },
+  {
+    "package_id": "P009",
+    "package_name": "org.apache.commons.lang3.function",
+    "key_indicator": "package_directory",
+    "info": [
+      {
+        "type": "interface",
+        "name": "BooleanConsumer",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\BooleanConsumer.java",
+        "key_indicator": "public interface",
+        "block_id": "B103"
+      },
+      {
+        "type": "interface",
+        "name": "ByteConsumer",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\ByteConsumer.java",
+        "key_indicator": "public interface",
+        "block_id": "B104"
+      },
+      {
+        "type": "interface",
+        "name": "ByteSupplier",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\ByteSupplier.java",
+        "key_indicator": "public interface",
+        "block_id": "B105"
+      },
+      {
+        "type": "class",
+        "name": "Consumers",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\Consumers.java",
+        "key_indicator": "public class",
+        "block_id": "B106"
+      },
+      {
+        "type": "class",
+        "name": "Failable",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\Failable.java",
+        "key_indicator": "public class",
+        "block_id": "B107"
+      },
+      {
+        "type": "interface",
+        "name": "FailableBiConsumer",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableBiConsumer.java",
+        "key_indicator": "public interface",
+        "block_id": "B108"
+      },
+      {
+        "type": "interface",
+        "name": "FailableBiFunction",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableBiFunction.java",
+        "key_indicator": "public interface",
+        "block_id": "B109"
+      },
+      {
+        "type": "interface",
+        "name": "FailableBiPredicate",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableBiPredicate.java",
+        "key_indicator": "public interface",
+        "block_id": "B110"
+      },
+      {
+        "type": "interface",
+        "name": "FailableBooleanSupplier",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableBooleanSupplier.java",
+        "key_indicator": "public interface",
+        "block_id": "B111"
+      },
+      {
+        "type": "interface",
+        "name": "FailableByteConsumer",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableByteConsumer.java",
+        "key_indicator": "public interface",
+        "block_id": "B112"
+      },
+      {
+        "type": "interface",
+        "name": "FailableByteSupplier",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableByteSupplier.java",
+        "key_indicator": "public interface",
+        "block_id": "B113"
+      },
+      {
+        "type": "interface",
+        "name": "FailableCallable",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableCallable.java",
+        "key_indicator": "public interface",
+        "block_id": "B114"
+      },
+      {
+        "type": "interface",
+        "name": "FailableConsumer",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableConsumer.java",
+        "key_indicator": "public interface",
+        "block_id": "B115"
+      },
+      {
+        "type": "interface",
+        "name": "FailableDoubleBinaryOperator",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableDoubleBinaryOperator.java",
+        "key_indicator": "public interface",
+        "block_id": "B116"
+      },
+      {
+        "type": "interface",
+        "name": "FailableDoubleConsumer",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableDoubleConsumer.java",
+        "key_indicator": "public interface",
+        "block_id": "B117"
+      },
+      {
+        "type": "interface",
+        "name": "FailableDoubleFunction",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableDoubleFunction.java",
+        "key_indicator": "public interface",
+        "block_id": "B118"
+      },
+      {
+        "type": "interface",
+        "name": "FailableDoublePredicate",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableDoublePredicate.java",
+        "key_indicator": "public interface",
+        "block_id": "B119"
+      },
+      {
+        "type": "interface",
+        "name": "FailableDoubleSupplier",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableDoubleSupplier.java",
+        "key_indicator": "public interface",
+        "block_id": "B120"
+      },
+      {
+        "type": "interface",
+        "name": "FailableDoubleToIntFunction",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableDoubleToIntFunction.java",
+        "key_indicator": "public interface",
+        "block_id": "B121"
+      },
+      {
+        "type": "interface",
+        "name": "FailableDoubleToLongFunction",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableDoubleToLongFunction.java",
+        "key_indicator": "public interface",
+        "block_id": "B122"
+      },
+      {
+        "type": "interface",
+        "name": "FailableDoubleUnaryOperator",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableDoubleUnaryOperator.java",
+        "key_indicator": "public interface",
+        "block_id": "B123"
+      },
+      {
+        "type": "interface",
+        "name": "FailableFunction",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableFunction.java",
+        "key_indicator": "public interface",
+        "block_id": "B124"
+      },
+      {
+        "type": "interface",
+        "name": "FailableIntBinaryOperator",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableIntBinaryOperator.java",
+        "key_indicator": "public interface",
+        "block_id": "B125"
+      },
+      {
+        "type": "interface",
+        "name": "FailableIntConsumer",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableIntConsumer.java",
+        "key_indicator": "public interface",
+        "block_id": "B126"
+      },
+      {
+        "type": "interface",
+        "name": "FailableIntFunction",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableIntFunction.java",
+        "key_indicator": "public interface",
+        "block_id": "B127"
+      },
+      {
+        "type": "interface",
+        "name": "FailableIntPredicate",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableIntPredicate.java",
+        "key_indicator": "public interface",
+        "block_id": "B128"
+      },
+      {
+        "type": "interface",
+        "name": "FailableIntSupplier",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableIntSupplier.java",
+        "key_indicator": "public interface",
+        "block_id": "B129"
+      },
+      {
+        "type": "interface",
+        "name": "FailableIntToDoubleFunction",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableIntToDoubleFunction.java",
+        "key_indicator": "public interface",
+        "block_id": "B130"
+      },
+      {
+        "type": "interface",
+        "name": "FailableIntToFloatFunction",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableIntToFloatFunction.java",
+        "key_indicator": "public interface",
+        "block_id": "B131"
+      },
+      {
+        "type": "interface",
+        "name": "FailableIntToLongFunction",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableIntToLongFunction.java",
+        "key_indicator": "public interface",
+        "block_id": "B132"
+      },
+      {
+        "type": "interface",
+        "name": "FailableIntUnaryOperator",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableIntUnaryOperator.java",
+        "key_indicator": "public interface",
+        "block_id": "B133"
+      },
+      {
+        "type": "interface",
+        "name": "FailableLongBinaryOperator",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableLongBinaryOperator.java",
+        "key_indicator": "public interface",
+        "block_id": "B134"
+      },
+      {
+        "type": "interface",
+        "name": "FailableLongConsumer",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableLongConsumer.java",
+        "key_indicator": "public interface",
+        "block_id": "B135"
+      },
+      {
+        "type": "interface",
+        "name": "FailableLongFunction",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableLongFunction.java",
+        "key_indicator": "public interface",
+        "block_id": "B136"
+      },
+      {
+        "type": "interface",
+        "name": "FailableLongPredicate",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableLongPredicate.java",
+        "key_indicator": "public interface",
+        "block_id": "B137"
+      },
+      {
+        "type": "interface",
+        "name": "FailableLongSupplier",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableLongSupplier.java",
+        "key_indicator": "public interface",
+        "block_id": "B138"
+      },
+      {
+        "type": "interface",
+        "name": "FailableLongToDoubleFunction",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableLongToDoubleFunction.java",
+        "key_indicator": "public interface",
+        "block_id": "B139"
+      },
+      {
+        "type": "interface",
+        "name": "FailableLongToIntFunction",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableLongToIntFunction.java",
+        "key_indicator": "public interface",
+        "block_id": "B140"
+      },
+      {
+        "type": "interface",
+        "name": "FailableLongUnaryOperator",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableLongUnaryOperator.java",
+        "key_indicator": "public interface",
+        "block_id": "B141"
+      },
+      {
+        "type": "interface",
+        "name": "FailableObjDoubleConsumer",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableObjDoubleConsumer.java",
+        "key_indicator": "public interface",
+        "block_id": "B142"
+      },
+      {
+        "type": "interface",
+        "name": "FailableObjIntConsumer",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableObjIntConsumer.java",
+        "key_indicator": "public interface",
+        "block_id": "B143"
+      },
+      {
+        "type": "interface",
+        "name": "FailableObjLongConsumer",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableObjLongConsumer.java",
+        "key_indicator": "public interface",
+        "block_id": "B144"
+      },
+      {
+        "type": "interface",
+        "name": "FailablePredicate",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailablePredicate.java",
+        "key_indicator": "public interface",
+        "block_id": "B145"
+      },
+      {
+        "type": "interface",
+        "name": "FailableRunnable",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableRunnable.java",
+        "key_indicator": "public interface",
+        "block_id": "B146"
+      },
+      {
+        "type": "interface",
+        "name": "FailableShortSupplier",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableShortSupplier.java",
+        "key_indicator": "public interface",
+        "block_id": "B147"
+      },
+      {
+        "type": "interface",
+        "name": "FailableSupplier",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableSupplier.java",
+        "key_indicator": "public interface",
+        "block_id": "B148"
+      },
+      {
+        "type": "interface",
+        "name": "FailableToBooleanFunction",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableToBooleanFunction.java",
+        "key_indicator": "public interface",
+        "block_id": "B149"
+      },
+      {
+        "type": "interface",
+        "name": "FailableToDoubleBiFunction",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableToDoubleBiFunction.java",
+        "key_indicator": "public interface",
+        "block_id": "B150"
+      },
+      {
+        "type": "interface",
+        "name": "FailableToDoubleFunction",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableToDoubleFunction.java",
+        "key_indicator": "public interface",
+        "block_id": "B151"
+      },
+      {
+        "type": "interface",
+        "name": "FailableToIntBiFunction",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableToIntBiFunction.java",
+        "key_indicator": "public interface",
+        "block_id": "B152"
+      },
+      {
+        "type": "interface",
+        "name": "FailableToIntFunction",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableToIntFunction.java",
+        "key_indicator": "public interface",
+        "block_id": "B153"
+      },
+      {
+        "type": "interface",
+        "name": "FailableToLongBiFunction",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableToLongBiFunction.java",
+        "key_indicator": "public interface",
+        "block_id": "B154"
+      },
+      {
+        "type": "interface",
+        "name": "FailableToLongFunction",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\FailableToLongFunction.java",
+        "key_indicator": "public interface",
+        "block_id": "B155"
+      },
+      {
+        "type": "class",
+        "name": "Functions",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\Functions.java",
+        "key_indicator": "public class",
+        "block_id": "B156"
+      },
+      {
+        "type": "interface",
+        "name": "IntToCharFunction",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\IntToCharFunction.java",
+        "key_indicator": "public interface",
+        "block_id": "B157"
+      },
+      {
+        "type": "class",
+        "name": "MethodInvokers",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\MethodInvokers.java",
+        "key_indicator": "public class",
+        "block_id": "B158"
+      },
+      {
+        "type": "class",
+        "name": "Predicates",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\Predicates.java",
+        "key_indicator": "public class",
+        "block_id": "B159"
+      },
+      {
+        "type": "class",
+        "name": "Suppliers",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\Suppliers.java",
+        "key_indicator": "public class",
+        "block_id": "B160"
+      },
+      {
+        "type": "interface",
+        "name": "ToBooleanBiFunction",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\ToBooleanBiFunction.java",
+        "key_indicator": "public interface",
+        "block_id": "B161"
+      },
+      {
+        "type": "interface",
+        "name": "TriConsumer",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\TriConsumer.java",
+        "key_indicator": "public interface",
+        "block_id": "B162"
+      },
+      {
+        "type": "interface",
+        "name": "TriFunction",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\function\\TriFunction.java",
+        "key_indicator": "public interface",
+        "block_id": "B163"
+      }
+    ]
+  },
+  {
+    "package_id": "P010",
+    "package_name": "org.apache.commons.lang3.math",
+    "key_indicator": "package_directory",
+    "info": [
+      {
+        "type": "class",
+        "name": "Fraction",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\math\\Fraction.java",
+        "key_indicator": "public class",
+        "block_id": "B164"
+      },
+      {
+        "type": "class",
+        "name": "IEEE754rUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\math\\IEEE754rUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B165"
+      },
+      {
+        "type": "class",
+        "name": "NumberUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\math\\NumberUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B166"
+      }
+    ]
+  },
+  {
+    "package_id": "P011",
+    "package_name": "org.apache.commons.lang3.mutable",
+    "key_indicator": "package_directory",
+    "info": [
+      {
+        "type": "interface",
+        "name": "Mutable",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\mutable\\Mutable.java",
+        "key_indicator": "public interface",
+        "block_id": "B167"
+      },
+      {
+        "type": "class",
+        "name": "MutableBoolean",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\mutable\\MutableBoolean.java",
+        "key_indicator": "public class",
+        "block_id": "B168"
+      },
+      {
+        "type": "class",
+        "name": "MutableByte",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\mutable\\MutableByte.java",
+        "key_indicator": "public class",
+        "block_id": "B169"
+      },
+      {
+        "type": "class",
+        "name": "MutableDouble",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\mutable\\MutableDouble.java",
+        "key_indicator": "public class",
+        "block_id": "B170"
+      },
+      {
+        "type": "class",
+        "name": "MutableFloat",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\mutable\\MutableFloat.java",
+        "key_indicator": "public class",
+        "block_id": "B171"
+      },
+      {
+        "type": "class",
+        "name": "MutableInt",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\mutable\\MutableInt.java",
+        "key_indicator": "public class",
+        "block_id": "B172"
+      },
+      {
+        "type": "class",
+        "name": "MutableLong",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\mutable\\MutableLong.java",
+        "key_indicator": "public class",
+        "block_id": "B173"
+      },
+      {
+        "type": "class",
+        "name": "MutableObject",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\mutable\\MutableObject.java",
+        "key_indicator": "public class",
+        "block_id": "B174"
+      },
+      {
+        "type": "class",
+        "name": "MutableShort",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\mutable\\MutableShort.java",
+        "key_indicator": "public class",
+        "block_id": "B175"
+      }
+    ]
+  },
+  {
+    "package_id": "P012",
+    "package_name": "org.apache.commons.lang3.reflect",
+    "key_indicator": "package_directory",
+    "info": [
+      {
+        "type": "class",
+        "name": "ConstructorUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\reflect\\ConstructorUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B176"
+      },
+      {
+        "type": "class",
+        "name": "FieldUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\reflect\\FieldUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B177"
+      },
+      {
+        "type": "class",
+        "name": "InheritanceUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\reflect\\InheritanceUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B178"
+      },
+      {
+        "type": "class",
+        "name": "MethodUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\reflect\\MethodUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B179"
+      },
+      {
+        "type": "interface",
+        "name": "Typed",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\reflect\\Typed.java",
+        "key_indicator": "public interface",
+        "block_id": "B180"
+      },
+      {
+        "type": "class",
+        "name": "TypeLiteral",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\reflect\\TypeLiteral.java",
+        "key_indicator": "public class",
+        "block_id": "B181"
+      },
+      {
+        "type": "class",
+        "name": "TypeUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\reflect\\TypeUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B182"
+      }
+    ]
+  },
+  {
+    "package_id": "P013",
+    "package_name": "org.apache.commons.lang3.stream",
+    "key_indicator": "package_directory",
+    "info": [
+      {
+        "type": "class",
+        "name": "IntStreams",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\stream\\IntStreams.java",
+        "key_indicator": "public class",
+        "block_id": "B183"
+      },
+      {
+        "type": "class",
+        "name": "LangCollectors",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\stream\\LangCollectors.java",
+        "key_indicator": "public class",
+        "block_id": "B184"
+      },
+      {
+        "type": "class",
+        "name": "Streams",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\stream\\Streams.java",
+        "key_indicator": "public class",
+        "block_id": "B185"
+      }
+    ]
+  },
+  {
+    "package_id": "P014",
+    "package_name": "org.apache.commons.lang3.text",
+    "key_indicator": "package_directory",
+    "info": [
+      {
+        "type": "class",
+        "name": "CompositeFormat",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\text\\CompositeFormat.java",
+        "key_indicator": "public class",
+        "block_id": "B186"
+      },
+      {
+        "type": "class",
+        "name": "ExtendedMessageFormat",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\text\\ExtendedMessageFormat.java",
+        "key_indicator": "public class",
+        "block_id": "B187"
+      },
+      {
+        "type": "interface",
+        "name": "FormatFactory",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\text\\FormatFactory.java",
+        "key_indicator": "public interface",
+        "block_id": "B188"
+      },
+      {
+        "type": "class",
+        "name": "FormattableUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\text\\FormattableUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B189"
+      },
+      {
+        "type": "class",
+        "name": "StrBuilder",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\text\\StrBuilder.java",
+        "key_indicator": "public class",
+        "block_id": "B190"
+      },
+      {
+        "type": "class",
+        "name": "StrLookup",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\text\\StrLookup.java",
+        "key_indicator": "public class",
+        "block_id": "B191"
+      },
+      {
+        "type": "class",
+        "name": "StrMatcher",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\text\\StrMatcher.java",
+        "key_indicator": "public class",
+        "block_id": "B192"
+      },
+      {
+        "type": "class",
+        "name": "StrSubstitutor",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\text\\StrSubstitutor.java",
+        "key_indicator": "public class",
+        "block_id": "B193"
+      },
+      {
+        "type": "class",
+        "name": "StrTokenizer",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\text\\StrTokenizer.java",
+        "key_indicator": "public class",
+        "block_id": "B194"
+      },
+      {
+        "type": "class",
+        "name": "WordUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\text\\WordUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B195"
+      }
+    ]
+  },
+  {
+    "package_id": "P015",
+    "package_name": "org.apache.commons.lang3.text.translate",
+    "key_indicator": "package_directory",
+    "info": [
+      {
+        "type": "class",
+        "name": "AggregateTranslator",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\text\\translate\\AggregateTranslator.java",
+        "key_indicator": "public class",
+        "block_id": "B196"
+      },
+      {
+        "type": "class",
+        "name": "CharSequenceTranslator",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\text\\translate\\CharSequenceTranslator.java",
+        "key_indicator": "public class",
+        "block_id": "B197"
+      },
+      {
+        "type": "class",
+        "name": "CodePointTranslator",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\text\\translate\\CodePointTranslator.java",
+        "key_indicator": "public class",
+        "block_id": "B198"
+      },
+      {
+        "type": "class",
+        "name": "EntityArrays",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\text\\translate\\EntityArrays.java",
+        "key_indicator": "public class",
+        "block_id": "B199"
+      },
+      {
+        "type": "class",
+        "name": "JavaUnicodeEscaper",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\text\\translate\\JavaUnicodeEscaper.java",
+        "key_indicator": "public class",
+        "block_id": "B200"
+      },
+      {
+        "type": "class",
+        "name": "LookupTranslator",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\text\\translate\\LookupTranslator.java",
+        "key_indicator": "public class",
+        "block_id": "B201"
+      },
+      {
+        "type": "class",
+        "name": "NumericEntityEscaper",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\text\\translate\\NumericEntityEscaper.java",
+        "key_indicator": "public class",
+        "block_id": "B202"
+      },
+      {
+        "type": "class",
+        "name": "NumericEntityUnescaper",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\text\\translate\\NumericEntityUnescaper.java",
+        "key_indicator": "public class",
+        "block_id": "B203"
+      },
+      {
+        "type": "class",
+        "name": "OctalUnescaper",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\text\\translate\\OctalUnescaper.java",
+        "key_indicator": "public class",
+        "block_id": "B204"
+      },
+      {
+        "type": "class",
+        "name": "UnicodeEscaper",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\text\\translate\\UnicodeEscaper.java",
+        "key_indicator": "public class",
+        "block_id": "B205"
+      },
+      {
+        "type": "class",
+        "name": "UnicodeUnescaper",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\text\\translate\\UnicodeUnescaper.java",
+        "key_indicator": "public class",
+        "block_id": "B206"
+      },
+      {
+        "type": "class",
+        "name": "UnicodeUnpairedSurrogateRemover",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\text\\translate\\UnicodeUnpairedSurrogateRemover.java",
+        "key_indicator": "public class",
+        "block_id": "B207"
+      }
+    ]
+  },
+  {
+    "package_id": "P016",
+    "package_name": "org.apache.commons.lang3.time",
+    "key_indicator": "package_directory",
+    "info": [
+      {
+        "type": "class",
+        "name": "CalendarUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\time\\CalendarUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B208"
+      },
+      {
+        "type": "class",
+        "name": "DateFormatUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\time\\DateFormatUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B209"
+      },
+      {
+        "type": "interface",
+        "name": "DateParser",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\time\\DateParser.java",
+        "key_indicator": "public interface",
+        "block_id": "B210"
+      },
+      {
+        "type": "interface",
+        "name": "DatePrinter",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\time\\DatePrinter.java",
+        "key_indicator": "public interface",
+        "block_id": "B211"
+      },
+      {
+        "type": "class",
+        "name": "DateUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\time\\DateUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B212"
+      },
+      {
+        "type": "class",
+        "name": "DurationFormatUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\time\\DurationFormatUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B213"
+      },
+      {
+        "type": "class",
+        "name": "DurationUtils",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\time\\DurationUtils.java",
+        "key_indicator": "public class",
+        "block_id": "B214"
+      },
+      {
+        "type": "class",
+        "name": "FastDateFormat",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\time\\FastDateFormat.java",
+        "key_indicator": "public class",
+        "block_id": "B215"
+      },
+      {
+        "type": "class",
+        "name": "FastDateParser",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\time\\FastDateParser.java",
+        "key_indicator": "public class",
+        "block_id": "B216"
+      },
+      {
+        "type": "class",
+        "name": "FastDatePrinter",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\time\\FastDatePrinter.java",
+        "key_indicator": "public class",
+        "block_id": "B217"
+      },
+      {
+        "type": "class",
+        "name": "FastTimeZone",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\time\\FastTimeZone.java",
+        "key_indicator": "public class",
+        "block_id": "B218"
+      },
+      {
+        "type": "class",
+        "name": "Instants",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\time\\Instants.java",
+        "key_indicator": "public class",
+        "block_id": "B219"
+      },
+      {
+        "type": "class",
+        "name": "StopWatch",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\time\\StopWatch.java",
+        "key_indicator": "public class",
+        "block_id": "B220"
+      },
+      {
+        "type": "class",
+        "name": "TimeZones",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\time\\TimeZones.java",
+        "key_indicator": "public class",
+        "block_id": "B221"
+      }
+    ]
+  },
+  {
+    "package_id": "P017",
+    "package_name": "org.apache.commons.lang3.tuple",
+    "key_indicator": "package_directory",
+    "info": [
+      {
+        "type": "class",
+        "name": "ImmutablePair",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\tuple\\ImmutablePair.java",
+        "key_indicator": "public class",
+        "block_id": "B222"
+      },
+      {
+        "type": "class",
+        "name": "ImmutableTriple",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\tuple\\ImmutableTriple.java",
+        "key_indicator": "public class",
+        "block_id": "B223"
+      },
+      {
+        "type": "class",
+        "name": "MutablePair",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\tuple\\MutablePair.java",
+        "key_indicator": "public class",
+        "block_id": "B224"
+      },
+      {
+        "type": "class",
+        "name": "MutableTriple",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\tuple\\MutableTriple.java",
+        "key_indicator": "public class",
+        "block_id": "B225"
+      },
+      {
+        "type": "class",
+        "name": "Pair",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\tuple\\Pair.java",
+        "key_indicator": "public class",
+        "block_id": "B226"
+      },
+      {
+        "type": "class",
+        "name": "Triple",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\tuple\\Triple.java",
+        "key_indicator": "public class",
+        "block_id": "B227"
+      }
+    ]
+  },
+  {
+    "package_id": "P018",
+    "package_name": "org.apache.commons.lang3.util",
+    "key_indicator": "package_directory",
+    "info": [
+      {
+        "type": "class",
+        "name": "FluentBitSet",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\util\\FluentBitSet.java",
+        "key_indicator": "public class",
+        "block_id": "B228"
+      },
+      {
+        "type": "class",
+        "name": "IterableStringTokenizer",
+        "file": "src\\main\\java\\org\\apache\\commons\\lang3\\util\\IterableStringTokenizer.java",
+        "key_indicator": "public class",
+        "block_id": "B229"
+      }
+    ]
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "document": "generated_document_iteration_1.md",
+  "review_method": "Sequential agent review of all extracted claims against inspected source files and Tree-sitter declarations. Table rows are additional atomic units. TOC bullets are checked against documented source-backed chapters. Code blocks are single claims; illustrative wrappers are assessed as examples, not asserted repository classes.",
+  "claim_groups": [
+    {"first":1,"last":34,"answer":"yes","evidence":"pom.xml:5-113,185-203,323-367; build.gradle:1-25; directory inventory; layout.html:39-60; OwnerController.java:48-86; OwnerRepository.java:36-60; wrapper files"},
+    {"first":35,"last":48,"answer":"yes","evidence":"PetClinicApplication.java:28-36; PetClinicRuntimeHints.java:19-36; pom.xml:251-254"},
+    {"first":49,"last":63,"answer":"yes","evidence":"BaseEntity.java:18-49; NamedEntity.java:30-49; Person.java:18-55; entity inheritance declarations; PetValidator.java:34-48"},
+    {"first":64,"last":108,"answer":"yes","evidence":"owner package Java declarations and inspected implementations: Owner.java:48-186; OwnerController.java:48-185; PetController.java:47-205; Pet.java:44-83; Visit.java:35-68; VisitController.java:42-111; repositories, formatter and validator; ownerDetails.html:36-74"},
+    {"first":109,"last":127,"answer":"yes","evidence":"vet package Java declarations and implementations; VetController.java:36-79; VetRepository.java:38-56; Vet.java:43-72; Vets.java:30-41; Specialty.java:28-32; CacheConfiguration.java:31-50; pom.xml:81-85"},
+    {"first":128,"last":144,"answer":"yes","evidence":"WebConfiguration.java:23-58; CacheConfiguration.java:31-50; WelcomeController.java:22-28; CrashController.java:21-35; application.properties:15-26"},
+    {"first":145,"last":159,"answer":"yes","evidence":"application.properties:1-13; application-mysql.properties:1-7; application-postgres.properties:1-7; docker-compose.yml:1-21; db/h2/schema.sql:1-65; PetController.java:124-133"},
+    {"first":160,"last":171,"answer":"yes","evidence":"templates/fragments/layout.html:3-84; templates/owners/ownerDetails.html:9-74; controllers already reviewed; pom.xml:323-367"},
+    {"first":172,"last":184,"answer":"yes","evidence":"Test annotations and method names in full test inventory; ClinicServiceTests.java:72-281; PetClinicConcurrencyTests.java:40-80; MySqlIntegrationTests.java:41-71; PostgresIntegrationTests.java:51-91; CI build workflows and pom.xml:205-293"},
+    {"first":185,"last":187,"answer":"yes","evidence":"k8s/petclinic.yml:1-64; k8s/db.yml:1-73"},
+    {"first":188,"last":188,"answer":"no","evidence":"The deployment description is supported, but its db.yml:L1-L80 source range exceeds the file's 73 lines; reject this entire claim conservatively for defective numerical evidence."},
+    {"first":189,"last":203,"answer":"yes","evidence":"deploy-and-test-cluster.yml; source-grounded exception and configuration paths as linked; pom.xml:185-203,315-319; docker-compose.yml:6-11"}
+  ],
+  "package_verdicts": [
+    {"package_id":"P001","answer":"yes","evidence":"Chapter 2 explains bootstrap and runtime hints, with both extracted public classes and APIs."},
+    {"package_id":"P002","answer":"yes","evidence":"Chapter 3 explains all three mapped superclasses and their shared purpose."},
+    {"package_id":"P003","answer":"yes","evidence":"Chapter 4 explains aggregate workflows and all eight extracted public entity/helper/repository types, plus excluded controllers."},
+    {"package_id":"P004","answer":"yes","evidence":"Chapter 6 explains public WebConfiguration and package-private cross-cutting components."},
+    {"package_id":"P005","answer":"yes","evidence":"Chapter 5 explains all four extracted public types and the package-private controller."}
+  ]
+}

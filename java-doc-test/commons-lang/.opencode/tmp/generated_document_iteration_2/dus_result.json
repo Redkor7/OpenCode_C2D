@@ -1,0 +1,2297 @@
+{
+  "extraction_summary": {
+    "titles_count": 137,
+    "paragraphs_count": 114,
+    "code_snippets_count": 19,
+    "links_count": 3,
+    "files_count": 106
+  },
+  "tool_metrics": {
+    "correct_urls_percent": 1.0,
+    "correct_filepaths_percent": 0.9339622641509434
+  },
+  "item_scores": {
+    "titles": [
+      {
+        "text": "Apache Commons Lang Developer Guide",
+        "score": 1.0,
+        "reason": "5 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Table of contents",
+        "score": 1.0,
+        "reason": "3 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "1. Project overview",
+        "score": 1.0,
+        "reason": "4 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "2. Getting started",
+        "score": 1.0,
+        "reason": "4 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "3. Repository and architecture",
+        "score": 1.0,
+        "reason": "5 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "4. Core utilities",
+        "score": 1.0,
+        "reason": "4 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Overview",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Architecture",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "API",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Dependencies",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Setup",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Examples",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "5. Processor architecture",
+        "score": 1.0,
+        "reason": "4 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Overview",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Architecture",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "API",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Dependencies",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Setup",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Examples",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "6. Object builders",
+        "score": 1.0,
+        "reason": "4 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Overview",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Architecture",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "API",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Dependencies",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Setup",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Examples",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "7. Comparison",
+        "score": 1.0,
+        "reason": "3 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Overview",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Architecture",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "API",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Dependencies",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Setup",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Examples",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "8. Concurrency",
+        "score": 1.0,
+        "reason": "3 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Overview",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Architecture",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "API",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Dependencies",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Setup",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Examples",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "9. Lock visitors",
+        "score": 1.0,
+        "reason": "4 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Overview",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Architecture",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "API",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Dependencies",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Setup",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Examples",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "10. Events",
+        "score": 1.0,
+        "reason": "3 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Overview",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Architecture",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "API",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Dependencies",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Setup",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Examples",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "11. Exceptions",
+        "score": 1.0,
+        "reason": "3 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Overview",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Architecture",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "API",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Dependencies",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Setup",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Examples",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "12. Functional interfaces",
+        "score": 1.0,
+        "reason": "4 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Overview",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Architecture",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "API",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Dependencies",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Setup",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Examples",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "13. Mathematics",
+        "score": 1.0,
+        "reason": "3 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Overview",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Architecture",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "API",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Dependencies",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Setup",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Examples",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "14. Mutable wrappers",
+        "score": 1.0,
+        "reason": "4 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Overview",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Architecture",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "API",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Dependencies",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Setup",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Examples",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "15. Reflection and generic types",
+        "score": 1.0,
+        "reason": "6 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Overview",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Architecture",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "API",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Dependencies",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Setup",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Examples",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "16. Streams",
+        "score": 1.0,
+        "reason": "3 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Overview",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Architecture",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "API",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Dependencies",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Setup",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Examples",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "17. Legacy text",
+        "score": 1.0,
+        "reason": "4 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Overview",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Architecture",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "API",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Dependencies",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Setup",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Examples",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "18. Legacy translation",
+        "score": 1.0,
+        "reason": "4 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Overview",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Architecture",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "API",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Dependencies",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Setup",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Examples",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "19. Dates and durations",
+        "score": 1.0,
+        "reason": "5 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Overview",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Architecture",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "API",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Dependencies",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Setup",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Examples",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "20. Tuples",
+        "score": 1.0,
+        "reason": "3 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Overview",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Architecture",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "API",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Dependencies",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Setup",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Examples",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "21. Java util extensions",
+        "score": 1.0,
+        "reason": "5 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Overview",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Architecture",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "API",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Dependencies",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Setup",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Examples",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "22. Build, tests and quality",
+        "score": 0.5,
+        "reason": "7 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "23. Extension, troubleshooting and reference",
+        "score": 0.5,
+        "reason": "7 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Extension and data flow",
+        "score": 1.0,
+        "reason": "4 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Migration and compatibility",
+        "score": 1.0,
+        "reason": "3 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "Troubleshooting and optimization",
+        "score": 1.0,
+        "reason": "3 tokens; fixed module headings receive the same length rubric."
+      },
+      {
+        "text": "API reference and evidence",
+        "score": 1.0,
+        "reason": "4 tokens; fixed module headings receive the same length rubric."
+      }
+    ],
+    "paragraphs": [
+      {
+        "text": "Apache Commons Lang is a Java utility library for common language and runtime tasks. It supplies text and arra",
+        "score": 0.75,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 0.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=48.58922413793104; sentences=10; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Use a JDK that can compile the Java 8 source level and a working Maven installation. This POM sets source and ",
+        "score": 0.75,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 1.0,
+          "readability": 1.0,
+          "sizing": 0.0,
+          "voice": 0.5,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=45.251666666666694; sentences=12; long=0; code ratio=0.3548387096774194; active technical prose without redundant filler."
+      },
+      {
+        "text": "The build produces one Maven library organized into Java packages. Package chapters are logical boundaries, no",
+        "score": 0.6666666666666666,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 0.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=38.67741626794262; sentences=11; long=1; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "org.apache.commons.lang3 is the general-purpose entry package. Use StringUtils:L142-L9467 for text operations,",
+        "score": 0.75,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 0.5,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=24.984363207547204; sentences=8; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Most root utilities expose static entry points. Some modern APIs instead use strategy instances; the case stra",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=61.890000000000015; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Root utilities combine JDK APIs with other Lang packages where needed. For example, architecture lookup uses t",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=34.58646551724141; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Pass configuration through the chosen method or strategy instance. In particular, select random-generation sec",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=13.446260162601646; sentences=3; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Build an extended array while preserving the original reference's contents. This example also shows how text n",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 1.0,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=48.87821428571431; sentences=2; long=0; code ratio=0.6666666666666666; active technical prose without redundant filler."
+      },
+      {
+        "text": "org.apache.commons.lang3.arch models architecture metadata through Processor:L24-L253. Use it to interpret os.",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=37.88257575757578; sentences=3; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "The root-package lookup maps architecture strings to processor objects. Nested enums describe the architecture",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=52.13250000000002; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Processor ArchUtils.getProcessor() reads the current architecture; the string overload accepts an explicit nam",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=62.36090909090913; sentences=3; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "The model uses JDK types, and the lookup uses JVM property support. Callers enter through the root helper and ",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=57.379919354838734; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Use the no-argument lookup for the running JVM's os.arch. Pass an explicit string for a deterministic lookup a",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=68.93950000000002; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Inspect a named architecture without assuming every name has a mapping. The conditional protects the boolean q",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 1.0,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=38.00636363636366; sentences=2; long=0; code ratio=0.6153846153846154; active technical prose without redundant filler."
+      },
+      {
+        "text": "org.apache.commons.lang3.builder supports equality, hashing, ordering, string rendering and difference reporti",
+        "score": 0.75,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 0.5,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=31.597272727272752; sentences=6; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "The builders accumulate a result and expose a terminal operation. DiffBuilder:L75-L630 produces DiffResult:L39",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=44.35380434782613; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "EqualsBuilder append(int lhs, int rhs) accumulates equality; boolean isEquals() returns the result. These cont",
+        "score": 0.75,
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=25.584487179487212; sentences=3; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Builders use JDK reflection and Lang value helpers. AbstractReflection:L38-L217 shares reflective configuratio",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=24.031029411764735; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Create builders per operation rather than sharing mutable builder state. The package explicitly says its class",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=58.3991666666667; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Compare two values through independent builders. A terminal method returns the scalar result rather than expos",
+        "score": 1.0,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 1.0,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=48.032065217391334; sentences=2; long=0; code ratio=0.6153846153846154; active technical prose without redundant filler."
+      },
+      {
+        "text": "org.apache.commons.lang3.compare adds fluent comparisons and reusable predicates to JDK ordering contracts. Co",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=18.959569892473127; sentences=3; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "The static helper creates predicates or a nested fluent check object. It does not maintain an external compari",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=52.13250000000002; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "<A extends Comparable<A>> Predicate<A> gt(A b) creates a greater-than predicate; factory:L175-L177. Comparable",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=42.40954022988507; sentences=3; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "The helpers build on Comparable, Comparator and JDK predicates. Their input checks and bound behavior are impl",
+        "score": 0.75,
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=32.44513157894738; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Supply mutually comparable values and choose the bound explicitly. No environment setting changes the chosen p",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=26.97750000000002; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Reuse a bound across two inputs. This is useful when one comparison condition appears repeatedly in filtering ",
+        "score": 1.0,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 1.0,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=40.17500000000001; sentences=2; long=0; code ratio=0.6428571428571429; active technical prose without redundant filler."
+      },
+      {
+        "text": "org.apache.commons.lang3.concurrent extends the JDK concurrency APIs with object initialization, computation c",
+        "score": 0.6666666666666666,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.0,
+          "sizing": 0.5,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=-11.232368421052598; sentences=7; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Initializers share a contract but differ in when and how they create values. The background family adds execut",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=52.08991379310348; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "T LazyInitializer.get() throws ConcurrentException returns the initialized value; implementation:L141-L155. Su",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=1.2493137254902251; sentences=3; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "These classes build on JDK executors, futures, atomics and synchronization. Internal relationships include fai",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=26.682500000000005; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Choose the initialization guarantee before tuning performance. The atomic initializer can call its initializat",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=30.20750000000001; sentences=3; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Defer an inexpensive stand-in value until first access. Place this fragment in a method that handles or declar",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 1.0,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=43.96022727272728; sentences=2; long=0; code ratio=0.7058823529411765; active technical prose without redundant filler."
+      },
+      {
+        "text": "org.apache.commons.lang3.concurrent.locks supplies callback-based access to a guarded object. LockingVisitors:",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=46.132307692307705; sentences=3; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "The visitor acquires a supplied lock, invokes the callback and releases the lock in finally. This order is vis",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=37.50370689655173; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "reentrantReadWriteLockVisitor(O object) returns a typed read/write visitor; factory:L680-L682. applyReadLocked",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=62.170000000000044; sentences=4; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "The package uses JDK lock contracts and the Lang functional adapters. Exceptions therefore follow Failable.ret",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=40.17500000000001; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Supply the guarded object and select a lock factory or explicit lock. Avoid bypassing the visitor through the ",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=32.818629032258116; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Keep both the mutation and the read inside callbacks on the same visitor. This prevents the example from accid",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 1.0,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=35.099500000000035; sentences=2; long=0; code ratio=0.6428571428571429; active technical prose without redundant filler."
+      },
+      {
+        "text": "org.apache.commons.lang3.event provides event listener management and reflective event binding. EventListenerS",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=23.64343137254906; sentences=3; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "The proxy implements the chosen listener interface and forwards listener calls. Registration and dispatch are ",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=30.199166666666713; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "static <T> EventListenerSupport<T> create(Class<T> listenerInterface) creates the support object; factory:L154",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=21.563500000000005; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Listener dispatch uses JDK dynamic proxies and listener storage. Reflective binding uses Lang method helpers; ",
+        "score": 0.75,
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=33.98397058823531; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Choose an interface accepted by the proxy contract and register concrete listeners. Reflection-based target bi",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=21.930000000000035; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Register a property-change listener and dispatch one event. The listener prints the property name, showing tha",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 1.0,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=64.22999999999999; sentences=2; long=0; code ratio=0.6666666666666666; active technical prose without redundant filler."
+      },
+      {
+        "text": "org.apache.commons.lang3.exception provides cause-chain inspection, contextual diagnostic values and unchecked",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=1.2493137254902251; sentences=3; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Contexted exceptions expose the context interface and delegate its storage. Additional wrappers represent clon",
+        "score": 0.75,
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=7.8300000000000125; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Throwable ExceptionUtils.getRootCause(Throwable throwable) returns the last cause, with null input producing n",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=21.563500000000005; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "The package uses JDK throwable types and Lang value/collection helpers. Context is part of the exception objec",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=50.61785714285716; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Choose a checked or unchecked exception according to the caller's error contract. Attach the useful state wher",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=63.486153846153854; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Build an exception with a cause and contextual record identifier. This fragment constructs the diagnostic fail",
+        "score": 1.0,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 1.0,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=59.342045454545485; sentences=2; long=0; code ratio=0.6666666666666666; active technical prose without redundant filler."
+      },
+      {
+        "text": "org.apache.commons.lang3.function complements JDK functional interfaces with checked-failure support, primitiv",
+        "score": 0.75,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 0.5,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=25.455000000000013; sentences=6; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Direct invocation preserves the declared checked exception type. Adapting to a JDK function routes failure thr",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=47.21692307692311; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "R FailableFunction<T,R,E>.apply(T input) throws E computes a result while retaining its throwable contract; de",
+        "score": 0.75,
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=33.31902173913048; sentences=4; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "JDK functional interfaces are adapter targets. Streams, lock visitors and concurrent initializers use Lang's i",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=26.470000000000027; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Choose the declared throwable type and decide whether the caller should handle it directly. These interfaces n",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=47.21692307692311; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Keep the checked I/O failure visible when reading a file. Place this fragment inside a method that declares or",
+        "score": 1.0,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 1.0,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=67.65647058823532; sentences=2; long=0; code ratio=0.6875; active technical prose without redundant filler."
+      },
+      {
+        "text": "org.apache.commons.lang3.math offers basic business-oriented numeric helpers rather than a scientific computat",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=20.959047619047652; sentences=3; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Fractions are immutable numeric values with arithmetic operations. Parsing helpers expose independent static m",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=24.94750000000002; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Fraction getFraction(int numerator, int denominator) rejects a zero denominator; implementation:L195-L205. Fra",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=3.9902380952381407; sentences=3; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "The package extends JDK numeric types and uses Lang validation/value helpers. Fraction arithmetic includes its",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=34.58646551724141; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Select strict parsing or a fallback deliberately. Avoid zero denominators, and remember that the general numbe",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=20.40357142857144; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Use exact rational addition alongside a defensive integer parse. The fallback is explicit, so invalid input do",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 1.0,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=27.69384615384618; sentences=2; long=0; code ratio=0.6428571428571429; active technical prose without redundant filler."
+      },
+      {
+        "text": "org.apache.commons.lang3.mutable stores mutable primitive and reference values in typed wrapper objects. Mutab",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=29.689639639639637; sentences=3; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Numeric wrappers participate in JDK numeric and comparison contracts while allowing their stored value to chan",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=43.96022727272728; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "int MutableInt.incrementAndGet() mutates the stored integer and returns its new value; implementation:L287-L29",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=35.099500000000035; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "These wrappers use JDK number and comparison contracts plus Lang helpers. They do not manage a lock or executo",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=70.10163043478265; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Set an initial value through construction or the value API. Keep wrappers confined to one thread or provide ex",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=53.655; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Increment a counter in a single-threaded workflow. The returned primitive is a snapshot of the operation's res",
+        "score": 1.0,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 1.0,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=41.8518181818182; sentences=2; long=0; code ratio=0.6153846153846154; active technical prose without redundant filler."
+      },
+      {
+        "text": "org.apache.commons.lang3.reflect provides higher-level access to constructors, fields, methods, inheritance di",
+        "score": 0.75,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=-5.60172043010752; sentences=3; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "A parameterized anonymous literal captures generic type information through its superclass. The literal implem",
+        "score": 0.75,
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=26.446428571428584; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Object MethodUtils.invokeMethod(Object object, String methodName, Object... args) invokes a matching accessibl",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=21.155196078431402; sentences=3; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "The helpers wrap JDK reflection and use Lang class/value operations. They do not remove JVM access restriction",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=55.0071551724138; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Create a parameterized anonymous subclass to retain the desired generic type. Configure a consuming JVM's acce",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=19.87250000000003; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Capture a list type and invoke a public string method. Put the fragment in an enclosing method that handles or",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 1.0,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=71.76785714285715; sentences=2; long=0; code ratio=0.6666666666666666; active technical prose without redundant filler."
+      },
+      {
+        "text": "org.apache.commons.lang3.stream complements JDK streams with null-safe sources, checked-failure-capable transf",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=31.108137254901976; sentences=3; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Failable pipelines accept interfaces from the functional package and operate over an underlying JDK stream. Th",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=43.73475806451617; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Stream<E> Streams.of(Collection<E> collection) returns an empty JDK stream for null input; implementation:L675",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=36.565; sentences=3; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "The package uses JDK streams and Lang failable interfaces. Its stream(...) factories are deprecated in favor o",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=46.60500000000002; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Import the stream subpackage rather than the legacy root class. Cast or type a nullable input when a bare null",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=67.79916666666671; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Turn a nullable collection into a safe empty pipeline and compute a small integer range. These are JDK streams",
+        "score": 1.0,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 1.0,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=50.130000000000024; sentences=2; long=0; code ratio=0.6666666666666666; active technical prose without redundant filler."
+      },
+      {
+        "text": "org.apache.commons.lang3.text is a deprecated compatibility package for text manipulation and formatting. StrB",
+        "score": 0.75,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=-4.916666666666629; sentences=3; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "The substitutor resolves variables through lookup logic and matches configured delimiters. The package recomme",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=33.690000000000026; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "static <V> String StrSubstitutor.replace(Object source, Map<String,V> valueMap) returns substituted text; impl",
+        "score": 0.75,
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=30.199166666666713; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "The implementations use JDK text APIs and internal Lang helpers. Commons Text is a recommended migration desti",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=33.690000000000026; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Retain this package for compatibility work and evaluate the recommended replacement for new code. Supply the v",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=11.130000000000024; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Resolve a placeholder from a fixed map in an existing legacy integration. The example is intentionally marked ",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 1.0,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=25.834741379310373; sentences=2; long=0; code ratio=0.6428571428571429; active technical prose without redundant filler."
+      },
+      {
+        "text": "org.apache.commons.lang3.text.translate contains deprecated composable escaping and unescaping building blocks",
+        "score": 0.75,
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=2.5151754385965432; sentences=3; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Translators share a writer-oriented contract and can be combined. This package supports compatibility with the",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=32.48928571428573; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "LookupTranslator(CharSequence[]... lookup) accepts source/replacement pairs; constructor:L49-L69. int translat",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=49.17267241379312; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "The translators use JDK character sequences and writers plus internal helpers. They do not call a remote trans",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=52.01950000000002; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Provide lookup pairs or compose translator objects through the base API. Read the migration notice before intr",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=57.23363636363638; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Replace a single mapped character sequence through the base string convenience method. Existing integrations c",
+        "score": 1.0,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 1.0,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=48.63550000000001; sentences=2; long=0; code ratio=0.6153846153846154; active technical prose without redundant filler."
+      },
+      {
+        "text": "org.apache.commons.lang3.time provides date arithmetic, calendar/time-zone helpers, parsers, printers, duratio",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=26.808333333333366; sentences=3; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "The date formatter combines parser and printer implementations behind their public interfaces. The package war",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=44.97000000000003; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Date DateUtils.addDays(Date date, int amount) returns an adjusted date; implementation:L255-L257. StopWatch cr",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=25.366666666666674; sentences=3; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "The package uses JDK date/calendar APIs and java.time values. Internal parser/printer and formatting helpers i",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=43.963076923076954; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Pass locale and time-zone options explicitly where the chosen API supports them and reproducibility matters. R",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=47.565; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Measure a short local operation and read its elapsed duration. The example follows the create-started, stop, i",
+        "score": 1.0,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 1.0,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=56.97846153846157; sentences=2; long=0; code ratio=0.6875; active technical prose without redundant filler."
+      },
+      {
+        "text": "org.apache.commons.lang3.tuple represents two or three associated values. Pair:L46-L276 also implements the JD",
+        "score": 0.75,
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=4.485402298850573; sentences=3; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Abstract tuple contracts separate component access from the mutable or immutable implementation. The model con",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=19.36500000000001; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "static <L,R> Pair<L,R> of(L left, R right) returns an immutable pair; factory:L83-L85. L getLeft() returns its",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=71.75208333333336; sentences=3; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Tuple classes use JDK entry/comparison/serialization contracts and Lang comparison helpers. Builder difference",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=21.563500000000005; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Choose a mutable tuple only when callers must replace components. Keep the mutability of the stored values sep",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=30.947692307692336; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Return a label and count together without defining a domain object for a small local workflow. Component acces",
+        "score": 1.0,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 1.0,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=51.71032608695654; sentences=2; long=0; code ratio=0.6153846153846154; active technical prose without redundant filler."
+      },
+      {
+        "text": "org.apache.commons.lang3.util extends familiar JDK utility shapes. FluentBitSet:L38-L636 wraps bit operations ",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=18.0993859649123; sentences=3; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "The bit wrapper delegates to a bit set, while the tokenizer subclasses the JDK tokenizer. Token iteration cons",
+        "score": 0.9166666666666666,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=41.39659090909092; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "FluentBitSet set(int bitIndex) mutates a bit and returns the wrapper; implementation:L460-L463. int cardinalit",
+        "score": 0.75,
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=24.41763440860217; sentences=3; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "The wrappers build on JDK bit sets, tokenizers, collections and streams. The tokenizer's stream conversion use",
+        "score": 0.75,
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=25.455000000000013; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Choose delimiters at tokenizer construction and preserve ownership of its advancing state. Bit operations upda",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=34.20153846153849; sentences=2; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Collect tokens once and count two selected bits. The list is retained so later code does not try to read the a",
+        "score": 1.0,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 1.0,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=72.32350000000002; sentences=2; long=0; code ratio=0.6428571428571429; active technical prose without redundant filler."
+      },
+      {
+        "text": "Run Maven from the repository root. The commands below describe supported build workflows, not successful exec",
+        "score": 0.6666666666666666,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 0.0,
+          "voice": 0.5,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=48.56645582329318; sentences=12; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Extend the library through public Java contracts rather than private implementation state. Implement a failabl",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=33.09357142857144; sentences=5; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Avoid unsupported performance rankings between initializer strategies. The concurrency package explicitly disc",
+        "score": 0.8333333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=20.101538461538496; sentences=3; long=0; code ratio=0.0; active technical prose without redundant filler."
+      },
+      {
+        "text": "Generate Javadoc with the command in Chapter 22 for full parameter descriptions, exceptions, inherited members",
+        "score": 0.5833333333333334,
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 0.0,
+          "voice": 0.5,
+          "density": 1.0
+        },
+        "reason": "Local guidance versus mechanical reference; FRE=30.887820512820525; sentences=9; long=0; code ratio=0.0; active technical prose without redundant filler."
+      }
+    ],
+    "code_snippets": [
+      {
+        "text": "import org.apache.commons.lang3.StringUtils;",
+        "score": 1.0,
+        "reason": "lines=10, tokens=68, CC=1, syntax errors=0, style errors=0; fragments require the enclosing context described in prose."
+      },
+      {
+        "text": "import java.util.Arrays;",
+        "score": 1.0,
+        "reason": "lines=9, tokens=80, CC=1, syntax errors=0, style errors=0; fragments require the enclosing context described in prose."
+      },
+      {
+        "text": "import org.apache.commons.lang3.ArchUtils;",
+        "score": 1.0,
+        "reason": "lines=7, tokens=58, CC=2, syntax errors=0, style errors=0; fragments require the enclosing context described in prose."
+      },
+      {
+        "text": "import org.apache.commons.lang3.builder.CompareToBuilder;",
+        "score": 1.0,
+        "reason": "lines=7, tokens=79, CC=1, syntax errors=0, style errors=0; fragments require the enclosing context described in prose."
+      },
+      {
+        "text": "import java.util.function.Predicate;",
+        "score": 1.0,
+        "reason": "lines=8, tokens=70, CC=1, syntax errors=0, style errors=0; fragments require the enclosing context described in prose."
+      },
+      {
+        "text": "import org.apache.commons.lang3.concurrent.LazyInitializer;",
+        "score": 1.0,
+        "reason": "lines=11, tokens=61, CC=1, syntax errors=0, style errors=0; fragments require the enclosing context described in prose."
+      },
+      {
+        "text": "import org.apache.commons.lang3.concurrent.locks.LockingVisitors;",
+        "score": 1.0,
+        "reason": "lines=8, tokens=70, CC=1, syntax errors=0, style errors=0; fragments require the enclosing context described in prose."
+      },
+      {
+        "text": "import java.beans.PropertyChangeEvent;",
+        "score": 1.0,
+        "reason": "lines=9, tokens=89, CC=1, syntax errors=0, style errors=0; fragments require the enclosing context described in prose."
+      },
+      {
+        "text": "import org.apache.commons.lang3.exception.ContextedException;",
+        "score": 1.0,
+        "reason": "lines=9, tokens=82, CC=1, syntax errors=0, style errors=0; fragments require the enclosing context described in prose."
+      },
+      {
+        "text": "import java.io.IOException;",
+        "score": 1.0,
+        "reason": "lines=10, tokens=93, CC=1, syntax errors=0, style errors=0; fragments require the enclosing context described in prose."
+      },
+      {
+        "text": "import org.apache.commons.lang3.math.Fraction;",
+        "score": 1.0,
+        "reason": "lines=8, tokens=81, CC=1, syntax errors=0, style errors=0; fragments require the enclosing context described in prose."
+      },
+      {
+        "text": "import org.apache.commons.lang3.mutable.MutableInt;",
+        "score": 1.0,
+        "reason": "lines=7, tokens=55, CC=1, syntax errors=0, style errors=0; fragments require the enclosing context described in prose."
+      },
+      {
+        "text": "import java.lang.reflect.Type;",
+        "score": 1.0,
+        "reason": "lines=9, tokens=93, CC=1, syntax errors=0, style errors=0; fragments require the enclosing context described in prose."
+      },
+      {
+        "text": "import java.util.List;",
+        "score": 1.0,
+        "reason": "lines=9, tokens=84, CC=1, syntax errors=0, style errors=0; fragments require the enclosing context described in prose."
+      },
+      {
+        "text": "import java.util.Collections;",
+        "score": 1.0,
+        "reason": "lines=8, tokens=71, CC=1, syntax errors=0, style errors=0; fragments require the enclosing context described in prose."
+      },
+      {
+        "text": "import org.apache.commons.lang3.text.translate.LookupTranslator;",
+        "score": 1.0,
+        "reason": "lines=7, tokens=60, CC=1, syntax errors=0, style errors=0; fragments require the enclosing context described in prose."
+      },
+      {
+        "text": "import java.time.Duration;",
+        "score": 1.0,
+        "reason": "lines=10, tokens=82, CC=1, syntax errors=0, style errors=0; fragments require the enclosing context described in prose."
+      },
+      {
+        "text": "import org.apache.commons.lang3.tuple.Pair;",
+        "score": 1.0,
+        "reason": "lines=7, tokens=65, CC=1, syntax errors=0, style errors=0; fragments require the enclosing context described in prose."
+      },
+      {
+        "text": "import java.util.List;",
+        "score": 1.0,
+        "reason": "lines=8, tokens=92, CC=1, syntax errors=0, style errors=0; fragments require the enclosing context described in prose."
+      }
+    ],
+    "contextual_anchors": {
+      "raw_url_score": 1.0,
+      "raw_filepath_score": 0.9339622641509434,
+      "network_available_status": "available",
+      "reason": "Exact passthrough of tool values; no URLs is not evidence of network unavailability."
+    }
+  },
+  "aggregate_averages": {
+    "avg_title_score": 0.20437956204379562,
+    "avg_paragraph_score": 0.8567251461988304,
+    "avg_code_score": 1.0
+  },
+  "final_dus_score": 0.7990133944787139,
+  "penalty_score": 0.0,
+  "architect_summary": "Source-grounded package coverage and actionable examples are weakened by repetitive one-word headings, terse fragments and source-reference precision limits; filesystem accuracy is reported without rounding."
+}

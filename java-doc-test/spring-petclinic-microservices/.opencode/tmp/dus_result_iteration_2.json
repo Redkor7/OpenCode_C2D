@@ -1,0 +1,1719 @@
+{
+  "extraction_summary": {
+    "titles_count": 80,
+    "paragraphs_count": 98,
+    "code_snippets_count": 2,
+    "urls_count": 4,
+    "files_count": 84
+  },
+  "tool_metrics": {
+    "correct_urls_percent": 0.75,
+    "correct_filepaths_percent": 1.0
+  },
+  "item_scores": {
+    "titles": [
+      {
+        "text": "Spring Petclinic Developer Guide",
+        "score": 1.0,
+        "reason": "4 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Table of Contents",
+        "score": 1.0,
+        "reason": "3 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "1. Project and Architecture",
+        "score": 1.0,
+        "reason": "5 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "System Boundaries",
+        "score": 1.0,
+        "reason": "2 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Repository Layout",
+        "score": 1.0,
+        "reason": "2 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "2. Getting Started",
+        "score": 1.0,
+        "reason": "4 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Build the Project",
+        "score": 1.0,
+        "reason": "3 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Run the Services",
+        "score": 1.0,
+        "reason": "3 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Use the Examples",
+        "score": 1.0,
+        "reason": "3 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "3. Config Server",
+        "score": 1.0,
+        "reason": "4 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Overview",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Architecture",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "API",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Dependencies",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Setup",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Examples",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "4. Discovery Server",
+        "score": 1.0,
+        "reason": "4 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Overview",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Architecture",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "API",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Dependencies",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Setup",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Examples",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "5. Customers Service",
+        "score": 1.0,
+        "reason": "4 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Overview",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Architecture",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "API",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Dependencies",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Setup",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Examples",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "6. Visits Service",
+        "score": 1.0,
+        "reason": "4 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Overview",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Architecture",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "API",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Dependencies",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Setup",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Examples",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "7. Vets Service",
+        "score": 1.0,
+        "reason": "4 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Overview",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Architecture",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "API",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Dependencies",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Setup",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Examples",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "8. API Gateway",
+        "score": 1.0,
+        "reason": "4 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Overview",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Architecture",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "API",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Dependencies",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Setup",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Examples",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "9. Vue Web Interface",
+        "score": 1.0,
+        "reason": "5 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Overview",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Architecture",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "API",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Dependencies",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Setup",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Examples",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "10. Generative AI Service",
+        "score": 1.0,
+        "reason": "5 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Overview",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Architecture",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "API",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Dependencies",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Setup",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Examples",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "11. Admin Server",
+        "score": 1.0,
+        "reason": "4 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Overview",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Architecture",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "API",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Dependencies",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Setup",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Examples",
+        "score": 0.0,
+        "reason": "1 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "12. Operations and Troubleshooting",
+        "score": 1.0,
+        "reason": "5 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Observe the System",
+        "score": 1.0,
+        "reason": "3 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Diagnose Common Failures",
+        "score": 1.0,
+        "reason": "3 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Operate Safely",
+        "score": 1.0,
+        "reason": "2 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "13. Testing and Extension",
+        "score": 1.0,
+        "reason": "5 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Run Focused Tests",
+        "score": 1.0,
+        "reason": "3 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Extend Existing Boundaries",
+        "score": 1.0,
+        "reason": "3 tokens; single-word template headings retain the required penalty."
+      },
+      {
+        "text": "Source References",
+        "score": 1.0,
+        "reason": "2 tokens; single-word template headings retain the required penalty."
+      }
+    ],
+    "paragraphs": [
+      {
+        "text": "This project demonstrates a veterinary clinic built from separate Spring",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 48.73000000000002; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The parent POM sets Spring Boot 4.0.1, Java 17 and",
+        "score": 0.8333333333333334,
+        "subcriteria": [
+          0.5,
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent descriptive; ratio 0.9393939393939394; FRE 82.27882882882884; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The diagram follows the gateway routes, owner aggregation, and AI",
+        "score": 0.9166666666666666,
+        "subcriteria": [
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent descriptive; ratio 0.0; FRE 68.51666666666668; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The Maven reactor builds eight application modules. Each module has",
+        "score": 0.9166666666666666,
+        "subcriteria": [
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent descriptive; ratio 0.0; FRE 52.86500000000001; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "Ports in this table come from Compose, not from a",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 42.545000000000016; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "Use a JDK matching the Java 17 requirement and set",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.7142857142857143; FRE 62.625701754386; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "For Bash, use ./mvnw clean package instead. The CI job",
+        "score": 0.9166666666666666,
+        "subcriteria": [
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent descriptive; ratio 0.0; FRE 62.83022988505749; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "Start with Compose when you want the bundled container topology.",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.7142857142857143; FRE 61.696428571428584; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "Compose waits for Config Server and discovery health before launching",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 42.67083333333338; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "To build application images from this checkout, use the buildDocker",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.6666666666666666; FRE 46.132307692307705; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "For local JARs, start Config Server, discovery, then the remaining",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.7142857142857143; FRE 41.06107843137258; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "Launch visits on 8082, vets on 8083, GenAI on 8084,",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 55.21529411764709; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "Set one gateway base address in PowerShell, then use the",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.6666666666666666; FRE 65.65538461538465; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "Open the base address in a browser for the Vue",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 57.94233333333335; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The org.springframework.samples.petclinic.config package provides ConfigServerApplication. It centralizes deployment settings outside",
+        "score": 0.9166666666666666,
+        "subcriteria": [
+          1.0,
+          1.0,
+          0.5,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 34.204523809523835; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The server configuration selects Git by default and offers a",
+        "score": 0.8333333333333334,
+        "subcriteria": [
+          1.0,
+          0.5,
+          0.5,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.8461538461538461; FRE 34.73958333333337; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The Java startup signature is main(String[] args): void in the",
+        "score": 0.9166666666666666,
+        "subcriteria": [
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent descriptive; ratio 0.0; FRE 51.30500000000001; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The module POM includes Spring Cloud Config Server and Jolokia.",
+        "score": 0.9166666666666666,
+        "subcriteria": [
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent descriptive; ratio 0.0; FRE 58.35500000000002; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The local YAML sets port 8888 and Git label main.",
+        "score": 0.9166666666666666,
+        "subcriteria": [
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent descriptive; ratio 0.0; FRE 54.840990990991; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "Request /customers-service/default directly on the Config Server port to inspect",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.6666666666666666; FRE 42.334065040650415; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The org.springframework.samples.petclinic.discovery package starts DiscoveryServerApplication. Eureka lets HTTP clients discover",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 53.56666666666669; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The server enables Eureka through its main class and imports",
+        "score": 0.8333333333333334,
+        "subcriteria": [
+          0.5,
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent descriptive; ratio 0.8333333333333334; FRE 59.633333333333354; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The public startup method is main(String[] args): void. Eureka's registry",
+        "score": 0.8333333333333334,
+        "subcriteria": [
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          0.5,
+          1.0
+        ],
+        "reason": "Intent descriptive; ratio 0.0; FRE 71.58195402298851; 3 sentences; mixed voice; precise vocabulary."
+      },
+      {
+        "text": "The POM supplies the Eureka server starter, Config client and",
+        "score": 0.9166666666666666,
+        "subcriteria": [
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent descriptive; ratio 0.0; FRE 56.99574712643681; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "Use CONFIG_SERVER_URL to change the local configuration import. In the",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 58.173070175438625; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "Open localhost port 8761 to check the Eureka UI after",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.6; FRE 72.45500000000001; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The org.springframework.samples.petclinic.customers package contains CustomersServiceApplication. The .model package keeps Owner,",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 42.71266666666668; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The .web package defines owner and pet controllers plus ResourceNotFoundException,",
+        "score": 0.8333333333333334,
+        "subcriteria": [
+          0.5,
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent descriptive; ratio 0.9166666666666666; FRE 40.36254385964915; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The HSQLDB schema enforces these two foreign keys. Owners eagerly",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 74.39583333333336; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The table lists the methods in OwnerResource and PetResource. Paths",
+        "score": 0.8333333333333334,
+        "subcriteria": [
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          0.5,
+          1.0
+        ],
+        "reason": "Intent descriptive; ratio 0.0; FRE 54.43698924731183; 3 sentences; mixed voice; precise vocabulary."
+      },
+      {
+        "text": "OwnerRequest requires nonblank first name, last name, address, city and",
+        "score": 0.9166666666666666,
+        "subcriteria": [
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent descriptive; ratio 0.0; FRE 57.35742424242429; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "OwnerRepository supplies inherited JPA persistence. PetRepository adds findPetTypes(): List<PetType> and",
+        "score": 0.8333333333333334,
+        "subcriteria": [
+          0.5,
+          1.0,
+          0.5,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent descriptive; ratio 0.0; FRE 7.783768115942053; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "Pet reads and updates use a wildcard owner segment without",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 53.99500000000003; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The POM declares MVC, JPA, Config and Eureka for HTTP",
+        "score": 0.9166666666666666,
+        "subcriteria": [
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent descriptive; ratio 0.0; FRE 51.58924242424246; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The local configuration names the application customers-service. Use port 8081",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 65.03162601626018; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "Use this request to create an owner, then keep the",
+        "score": 0.9166666666666666,
+        "subcriteria": [
+          1.0,
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.8181818181818182; FRE 74.33230769230771; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "Post {\"name\":\"Milo\",\"birthDate\":\"2020-06-15\",\"typeId\":1} to /api/customer/owners/{ownerId}/pets after choosing an actual type ID.",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 64.14500000000001; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The org.springframework.samples.petclinic.visits package starts VisitsServiceApplication. The .model package contains Visit",
+        "score": 0.9166666666666666,
+        "subcriteria": [
+          1.0,
+          1.0,
+          0.5,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 29.853333333333353; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The web resource supports single-pet and batch reads. The .config",
+        "score": 0.8333333333333334,
+        "subcriteria": [
+          0.5,
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent descriptive; ratio 0.875; FRE 58.4787254901961; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "Add /api/visit when calling these paths through gateway. The *",
+        "score": 0.9166666666666666,
+        "subcriteria": [
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent descriptive; ratio 0.0; FRE 63.820833333333354; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "Visit initializes its date to the current date and uses",
+        "score": 0.9166666666666666,
+        "subcriteria": [
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent descriptive; ratio 0.0; FRE 62.625701754386; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The module POM includes MVC, JPA, Config, Eureka and the",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 73.40813725490199; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The YAML imports central settings as visits-service. Use port 8082",
+        "score": 0.9166666666666666,
+        "subcriteria": [
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent descriptive; ratio 0.0; FRE 59.83333333333337; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "Create a visit using this JSON body at /api/visit/owners/1/pets/1/visits, replacing",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.75; FRE 80.87284313725492; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The org.springframework.samples.petclinic.vets package starts VetsServiceApplication. Its .model package includes Vet,",
+        "score": 0.8333333333333334,
+        "subcriteria": [
+          0.5,
+          1.0,
+          0.5,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent descriptive; ratio 0.0; FRE 14.415714285714301; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "Vets and specialties use an eager many-to-many relationship through vet_specialties.",
+        "score": 0.8333333333333334,
+        "subcriteria": [
+          0.5,
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent descriptive; ratio 0.8461538461538461; FRE 58.505000000000024; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "showResourcesVetList(): List<Vet> handles GET /vets. Through gateway the route is",
+        "score": 0.8333333333333334,
+        "subcriteria": [
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          0.5,
+          1.0
+        ],
+        "reason": "Intent descriptive; ratio 0.0; FRE 69.78500000000001; 3 sentences; mixed voice; precise vocabulary."
+      },
+      {
+        "text": "The POM supplies MVC, JPA, Config, Eureka, Caffeine and cache",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 70.0518181818182; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The runtime YAML sets the cache name and defaults to",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 76.97666666666669; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "Read the directory with the following gateway request. Check the",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.6; FRE 54.79904761904763; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The org.springframework.samples.petclinic.api package contains ApiGatewayApplication. It defines load-balanced client beans,",
+        "score": 0.9166666666666666,
+        "subcriteria": [
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent descriptive; ratio 0.0; FRE 37.22595238095241; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The .boundary.web package provides ApiGatewayController and FallbackController. Owner aggregation first",
+        "score": 0.9166666666666666,
+        "subcriteria": [
+          1.0,
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.9047619047619048; FRE 36.549099099099095; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The .dto package uses transport records instead of importing persistence",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 44.255000000000024; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The YAML routes remove two path segments before forwarding. Aggregation",
+        "score": 0.9166666666666666,
+        "subcriteria": [
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent descriptive; ratio 0.0; FRE 57.23363636363638; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The customer client exposes getOwner(int): Mono<OwnerDetails>. The visit client exposes",
+        "score": 0.8333333333333334,
+        "subcriteria": [
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          0.5,
+          1.0
+        ],
+        "reason": "Intent descriptive; ratio 0.0; FRE 39.49229885057474; 3 sentences; mixed voice; precise vocabulary."
+      },
+      {
+        "text": "The gateway build declares WebFlux Gateway, reactive Resilience4j, Eureka, Config",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 38.06279569892476; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The Java default configuration sets a ten-second time limit. YAML",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 58.35500000000002; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The HTML handler serves the SPA entry page for eligible",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 58.4787254901961; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "Use /api/gateway/owners/1 with the shared base variable to request owner",
+        "score": 0.9166666666666666,
+        "subcriteria": [
+          1.0,
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.8461538461538461; FRE 60.468062015503904; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The Vue interface is part of the gateway's static resources,",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 55.94675438596494; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The router selects page components for owners, pets, visits and",
+        "score": 0.8333333333333334,
+        "subcriteria": [
+          0.5,
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent descriptive; ratio 0.8823529411764706; FRE 47.95833333333337; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The browser helper exports request(url, options = {}), jsonRequest(method, body),",
+        "score": 0.9166666666666666,
+        "subcriteria": [
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent descriptive; ratio 0.0; FRE 54.840990990991; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The WebJar configuration includes Vue 3.5.17 and resolves browser packages",
+        "score": 0.9166666666666666,
+        "subcriteria": [
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent descriptive; ratio 0.0; FRE 57.166021505376335; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "Serve the interface through gateway so root-relative API and WebJar",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 43.40855855855855; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "Open /owners, choose an owner and navigate to the pet",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.6666666666666666; FRE 72.73924242424245; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The org.springframework.samples.petclinic.genai package starts GenAIServiceApplication. PetclinicChatClient combines a system prompt,",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 54.43698924731183; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "AIBeanConfiguration creates the simple vector store and load-balanced WebClient builder.",
+        "score": 0.8333333333333334,
+        "subcriteria": [
+          0.5,
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent descriptive; ratio 0.8823529411764706; FRE 39.28818181818184; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "Despite its name, VectorStoreController is a startup component rather than",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 50.407687074829965; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The .dto package holds transport records to avoid importing other",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 36.72454545454548; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "exchange(String query): String handles POST /chatclient. Gateway exposes it at",
+        "score": 0.8333333333333334,
+        "subcriteria": [
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          0.5,
+          1.0
+        ],
+        "reason": "Intent descriptive; ratio 0.0; FRE 63.98693693693693; 3 sentences; mixed voice; precise vocabulary."
+      },
+      {
+        "text": "The provider selects the first discovered customers-service instance and has",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 63.71071428571429; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The startup signature loadVetDataToVectorStoreOnStartup(ApplicationStartedEvent): void can throw IOException. Its public",
+        "score": 0.8333333333333334,
+        "subcriteria": [
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          0.5,
+          1.0
+        ],
+        "reason": "Intent descriptive; ratio 0.0; FRE 56.24866666666668; 3 sentences; mixed voice; precise vocabulary."
+      },
+      {
+        "text": "The POM selects the OpenAI model starter, vector store and",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 50.602083333333354; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The configuration names the reactive application genai-service and defaults to",
+        "score": 0.9166666666666666,
+        "subcriteria": [
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent descriptive; ratio 0.0; FRE 39.28818181818184; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The non-Docker configuration also permits an optional classpath creds.yaml. Keep",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 36.72454545454548; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "Begin with a read-only question before testing owner or pet",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.6666666666666666; FRE 68.55990990990992; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The provider uses bounded similarity search rather than an exhaustive",
+        "score": 0.9166666666666666,
+        "subcriteria": [
+          1.0,
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.8333333333333334; FRE 54.809230769230794; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The org.springframework.samples.petclinic.admin package contains SpringBootAdminApplication. Its annotations enable Spring Boot",
+        "score": 0.9166666666666666,
+        "subcriteria": [
+          1.0,
+          1.0,
+          0.5,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 28.838333333333367; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "Admin uses discovery to find applications and management access to",
+        "score": 0.8333333333333334,
+        "subcriteria": [
+          1.0,
+          0.5,
+          0.5,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.8461538461538461; FRE 33.596372549019634; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The Java entry method is main(String[] args): void. Spring Boot",
+        "score": 0.8333333333333334,
+        "subcriteria": [
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          0.5,
+          1.0
+        ],
+        "reason": "Intent descriptive; ratio 0.0; FRE 68.66471264367817; 3 sentences; mixed voice; precise vocabulary."
+      },
+      {
+        "text": "The module POM selects Admin server and UI version 4.0.2.",
+        "score": 0.9166666666666666,
+        "subcriteria": [
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent descriptive; ratio 0.0; FRE 50.045000000000016; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The application YAML uses name admin-server and imports Config Server.",
+        "score": 0.9166666666666666,
+        "subcriteria": [
+          1.0,
+          1.0,
+          0.5,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 33.04476190476191; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "Open localhost port 9090 after discovery and the application services",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.6; FRE 41.8518181818182; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The Prometheus configuration scrapes at 15-second intervals. Its jobs cover",
+        "score": 0.9166666666666666,
+        "subcriteria": [
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent descriptive; ratio 0.0; FRE 63.455196078431385; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The Compose monitoring services expose Zipkin on 9411, Grafana on",
+        "score": 0.9166666666666666,
+        "subcriteria": [
+          1.0,
+          1.0,
+          0.5,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 22.748333333333363; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "Start diagnosis at the layer nearest the symptom instead of",
+        "score": 0.9166666666666666,
+        "subcriteria": [
+          1.0,
+          1.0,
+          0.5,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 28.778461538461556; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "Several module POMs expose image port 8081 although Compose expects",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 35.5107142857143; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The run helper checks built JARs, kills matching Petclinic processes",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 56.7779674796748; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "Compose caps applications and Zipkin at 512M and Grafana/Prometheus at",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 36.26931818181819; 2 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The repository's chaos instructions describe exception, latency, memory and kill-application",
+        "score": 0.9166666666666666,
+        "subcriteria": [
+          1.0,
+          1.0,
+          0.5,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 16.055000000000007; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "Chat tools can write customer data, browser history persists in",
+        "score": 0.9166666666666666,
+        "subcriteria": [
+          1.0,
+          1.0,
+          0.5,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 28.444999999999993; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The CI workflow builds pushes and pull requests targeting main",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.7142857142857143; FRE 65.03162601626018; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "The checkout includes tests for pet, visit and vet controllers,",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 56.64500000000001; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "Put customer database queries in its repository interfaces and request",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 55.434696969697; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "Add gateway route changes in the existing WebFlux YAML and",
+        "score": 1.0,
+        "subcriteria": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.6; FRE 57.35742424242429; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "Add AI operations through annotated tools and the data provider",
+        "score": 0.9166666666666666,
+        "subcriteria": [
+          1.0,
+          1.0,
+          0.5,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 34.08040650406505; 3 sentences; active voice; precise vocabulary."
+      },
+      {
+        "text": "Source links resolve from the final .opencode/generated_document.md, and their fragments",
+        "score": 0.8333333333333334,
+        "subcriteria": [
+          0.5,
+          1.0,
+          1.0,
+          1.0,
+          0.5,
+          1.0
+        ],
+        "reason": "Intent descriptive; ratio 0.0; FRE 47.366666666666674; 3 sentences; mixed voice; precise vocabulary."
+      },
+      {
+        "text": "The documentation structure records chapter-to-source dependencies. The guide describes the",
+        "score": 0.9166666666666666,
+        "subcriteria": [
+          1.0,
+          1.0,
+          0.5,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "Intent purpose-driven; ratio 0.0; FRE 34.67666666666668; 3 sentences; active voice; precise vocabulary."
+      }
+    ],
+    "code_snippets": [
+      {
+        "text": "return customersServiceClient.getOwner(ownerId)",
+        "score": 1.0,
+        "reason": "9 lines, 66 tokens, CC 1, 0 syntax errors and 1 style findings."
+      },
+      {
+        "text": "int topK = 20;",
+        "score": 1.0,
+        "reason": "8 lines, 40 tokens, CC 2, 0 syntax errors and 0 style findings."
+      }
+    ],
+    "contextual_anchors": {
+      "raw_url_score": 0.75,
+      "raw_filepath_score": 1.0,
+      "network_available_status": "available",
+      "reason": "Exact tool values; three upstream resources are reachable, while the single local example base requires running services."
+    }
+  },
+  "aggregate_averages": {
+    "avg_title_score": 0.325,
+    "avg_paragraph_score": 0.939625850340136,
+    "avg_code_score": 1.0
+  },
+  "final_dus_score": 0.8029251700680271,
+  "penalty_score": 0.0,
+  "architect_summary": "The guide explains service boundaries and failure modes with accurate source anchors, but compulsory one-word headings and a few dense reference paragraphs remain editorial weaknesses."
+}

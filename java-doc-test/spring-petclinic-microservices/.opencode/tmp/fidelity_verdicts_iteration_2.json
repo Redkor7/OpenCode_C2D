@@ -1,0 +1,2962 @@
+[
+  {
+    "id": 1,
+    "section": "1. Project and Architecture",
+    "kind": "sentence",
+    "text": "This project demonstrates a veterinary clinic built from separate Spring Boot applications.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 2,
+    "section": "1. Project and Architecture",
+    "kind": "sentence",
+    "text": "Customers manages owners and pets, visits records pet appointments, and vets supplies the veterinarian directory.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 3,
+    "section": "1. Project and Architecture",
+    "kind": "sentence",
+    "text": "The gateway serves a Vue browser app and combines owner and visit data for the owner detail screen.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 4,
+    "section": "1. Project and Architecture",
+    "kind": "sentence",
+    "text": "The parent POM sets Spring Boot 4.0.1, Java 17 and Spring Cloud 2025.1.0.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 5,
+    "section": "1. Project and Architecture",
+    "kind": "sentence",
+    "text": "The AI module POM selects Spring AI 2.0.0-M1.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 6,
+    "section": "1. Project and Architecture",
+    "kind": "sentence",
+    "text": "These versions describe the checkout; this guide does not claim that the build or runtime has been tested successfully here.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 7,
+    "section": "1. Project and Architecture",
+    "kind": "plantuml",
+    "text": "@startuml\nactor User\ncomponent \"Vue UI / API Gateway\" as Gateway\ncomponent Customers\ncomponent Visits\ncomponent Vets\ncomponent GenAI\ncomponent \"Config Server\" as Config\ncomponent \"Eureka Discovery\" as Eureka\ncomponent \"Admin Server\" as Admin\ncloud \"AI provider\" as AI\ndatabase \"Customers database\" as CDB\ndatabase \"Visits database\" as VDB\ndatabase \"Vets database\" as VetDB\nUser --> Gateway\nGateway --> Customers\nGateway --> Visits\nGateway --> Vets\nGateway --> GenAI\nCustomers --> CDB\nVisits --> VDB\nVets --> VetDB\nGenAI --> Customers : owner and pet tools\nGenAI --> Vets : vector rebuild fallback\nGenAI --> AI\nGateway ..> Eureka : discovery\nAdmin ..> Eureka : discovery\nEureka ..> Config : import settings\n@enduml",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 8,
+    "section": "1. Project and Architecture",
+    "kind": "sentence",
+    "text": "The diagram follows the gateway routes, owner aggregation, and AI provider adapter.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 9,
+    "section": "1. Project and Architecture",
+    "kind": "sentence",
+    "text": "Services exchange HTTP requests rather than messages through a checked-in broker.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 10,
+    "section": "1. Project and Architecture",
+    "kind": "sentence",
+    "text": "A visit refers to a pet by integer ID, not by a cross-service JPA relation.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 11,
+    "section": "1. Project and Architecture",
+    "kind": "sentence",
+    "text": "The Maven reactor builds eight application modules.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 12,
+    "section": "1. Project and Architecture",
+    "kind": "sentence",
+    "text": "Each module has its own POM, main Java sources and runtime YAML.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 13,
+    "section": "1. Project and Architecture",
+    "kind": "sentence",
+    "text": "The gateway additionally contains the browser interface under its static resources.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 14,
+    "section": "1. Project and Architecture",
+    "kind": "table_row",
+    "text": "| spring-petclinic-config-server | Shared configuration access | 8888 |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 15,
+    "section": "1. Project and Architecture",
+    "kind": "table_row",
+    "text": "| spring-petclinic-discovery-server | Eureka service registry | 8761 |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 16,
+    "section": "1. Project and Architecture",
+    "kind": "table_row",
+    "text": "| spring-petclinic-customers-service | Owners, pets and pet types | 8081 |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 17,
+    "section": "1. Project and Architecture",
+    "kind": "table_row",
+    "text": "| spring-petclinic-visits-service | Visit creation and retrieval | 8082 |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 18,
+    "section": "1. Project and Architecture",
+    "kind": "table_row",
+    "text": "| spring-petclinic-vets-service | Veterinarian directory | 8083 |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 19,
+    "section": "1. Project and Architecture",
+    "kind": "table_row",
+    "text": "| spring-petclinic-genai-service | Chat and model-callable tools | 8084 |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 20,
+    "section": "1. Project and Architecture",
+    "kind": "table_row",
+    "text": "| spring-petclinic-api-gateway | HTTP routes, aggregation and UI | 8080 |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 21,
+    "section": "1. Project and Architecture",
+    "kind": "table_row",
+    "text": "| spring-petclinic-admin-server | Admin monitoring interface | 9090 |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 22,
+    "section": "1. Project and Architecture",
+    "kind": "table_row",
+    "text": "| docker | Image build and monitoring resources | \u2014 |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 23,
+    "section": "1. Project and Architecture",
+    "kind": "table_row",
+    "text": "| scripts | Local launch, stop and chaos helpers | \u2014 |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 24,
+    "section": "1. Project and Architecture",
+    "kind": "sentence",
+    "text": "Ports in this table come from Compose, not from a complete set of local server-port properties.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 25,
+    "section": "1. Project and Architecture",
+    "kind": "sentence",
+    "text": "Zipkin, Grafana and Prometheus are also supplied, on host ports 9411, 3030 and 9091 respectively.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 26,
+    "section": "1. Project and Architecture",
+    "kind": "sentence",
+    "text": "Most applications fetch additional configuration, so inspect their effective settings before choosing a database or diagnosing an unexpected port.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 27,
+    "section": "2. Getting Started",
+    "kind": "sentence",
+    "text": "Use a JDK matching the Java 17 requirement and set JAVA_HOME to that installation.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 28,
+    "section": "2. Getting Started",
+    "kind": "sentence",
+    "text": "Run the wrapper from the repository root to build the reactor.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 29,
+    "section": "2. Getting Started",
+    "kind": "sentence",
+    "text": "Docker workflows require Docker and Compose; Bash helpers also require curl and Unix process commands.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 30,
+    "section": "2. Getting Started",
+    "kind": "powershell",
+    "text": "java -version\n.\\mvnw.cmd -version\n.\\mvnw.cmd clean package",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 31,
+    "section": "2. Getting Started",
+    "kind": "sentence",
+    "text": "For Bash, use ./mvnw clean package instead.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 32,
+    "section": "2. Getting Started",
+    "kind": "sentence",
+    "text": "The CI job runs Java 17 with mvn -B package --file pom.xml.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 33,
+    "section": "2. Getting Started",
+    "kind": "sentence",
+    "text": "GenAI also declares the Spring milestone repository, so dependency access matters even before services start.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 34,
+    "section": "2. Getting Started",
+    "kind": "sentence",
+    "text": "Start with Compose when you want the bundled container topology.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 35,
+    "section": "2. Getting Started",
+    "kind": "sentence",
+    "text": "Its application services use registry images; Grafana and Prometheus build from local contexts.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 36,
+    "section": "2. Getting Started",
+    "kind": "sentence",
+    "text": "Set a real OPENAI_API_KEY in the environment if you intend to call chat, rather than relying on the demo fallback.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 37,
+    "section": "2. Getting Started",
+    "kind": "powershell",
+    "text": "docker compose up -d --build\ndocker compose ps\ndocker compose logs config-server discovery-server api-gateway",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 38,
+    "section": "2. Getting Started",
+    "kind": "sentence",
+    "text": "Compose waits for Config Server and discovery health before launching dependent applications.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 39,
+    "section": "2. Getting Started",
+    "kind": "sentence",
+    "text": "It does not wait for every domain service before launching gateway.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 40,
+    "section": "2. Getting Started",
+    "kind": "sentence",
+    "text": "Allow time for registration before trying the clinic workflow.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 41,
+    "section": "2. Getting Started",
+    "kind": "sentence",
+    "text": "To build application images from this checkout, use the buildDocker profile.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 42,
+    "section": "2. Getting Started",
+    "kind": "sentence",
+    "text": "It runs a container build during Maven install and uses the shared Dockerfile.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 43,
+    "section": "2. Getting Started",
+    "kind": "sentence",
+    "text": "That Dockerfile selects the docker profile, which points configuration imports at the Config Server container.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 44,
+    "section": "2. Getting Started",
+    "kind": "powershell",
+    "text": ".\\mvnw.cmd clean install -PbuildDocker -DskipTests\ndocker compose up -d",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 45,
+    "section": "2. Getting Started",
+    "kind": "sentence",
+    "text": "For local JARs, start Config Server, discovery, then the remaining applications in separate terminals.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 46,
+    "section": "2. Getting Started",
+    "kind": "sentence",
+    "text": "The launcher source gives the intended order and explicit ports.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 47,
+    "section": "2. Getting Started",
+    "kind": "sentence",
+    "text": "Manual startup avoids its process-killing and container-removal behavior.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 48,
+    "section": "2. Getting Started",
+    "kind": "powershell",
+    "text": "java -jar spring-petclinic-config-server/target/spring-petclinic-config-server-4.0.1.jar --server.port=8888\njava -jar spring-petclinic-discovery-server/target/spring-petclinic-discovery-server-4.0.1.jar --server.port=8761\njava -jar spring-petclinic-customers-service/target/spring-petclinic-customers-service-4.0.1.jar --server.port=8081",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 49,
+    "section": "2. Getting Started",
+    "kind": "sentence",
+    "text": "Launch visits on 8082, vets on 8083, GenAI on 8084, gateway on 8080 and admin on 9090 using the same artifact naming pattern.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 50,
+    "section": "2. Getting Started",
+    "kind": "sentence",
+    "text": "The standard local import reads CONFIG_SERVER_URL or defaults to Config Server on localhost port 8888.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 51,
+    "section": "2. Getting Started",
+    "kind": "sentence",
+    "text": "An optional import allows that server to be absent but does not supply the missing database, discovery or management settings.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 52,
+    "section": "2. Getting Started",
+    "kind": "sentence",
+    "text": "Set one gateway base address in PowerShell, then use the relative routes throughout this guide.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 53,
+    "section": "2. Getting Started",
+    "kind": "sentence",
+    "text": "Keep this variable in the terminal where you run the examples.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 54,
+    "section": "2. Getting Started",
+    "kind": "sentence",
+    "text": "Replace sample owner and pet IDs with values returned by your own environment.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 55,
+    "section": "2. Getting Started",
+    "kind": "powershell",
+    "text": "$base = 'http://localhost:8080'\nInvoke-RestMethod \"$base/api/customer/owners\"",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 56,
+    "section": "2. Getting Started",
+    "kind": "sentence",
+    "text": "Open the base address in a browser for the Vue UI.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 57,
+    "section": "2. Getting Started",
+    "kind": "sentence",
+    "text": "Infrastructure interfaces use localhost with the ports in the layout table, and the same HTTP scheme.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 58,
+    "section": "2. Getting Started",
+    "kind": "sentence",
+    "text": "The examples describe intended requests; no application startup, provider call or Maven test run is recorded as a result of generating this document.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 59,
+    "section": "3. Config Server",
+    "kind": "sentence",
+    "text": "The org.springframework.samples.petclinic.config package provides ConfigServerApplication.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 60,
+    "section": "3. Config Server",
+    "kind": "sentence",
+    "text": "It centralizes deployment settings outside the application binaries.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 61,
+    "section": "3. Config Server",
+    "kind": "sentence",
+    "text": "Business modules consume those settings rather than storing every runtime value in their own source tree.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 62,
+    "section": "3. Config Server",
+    "kind": "sentence",
+    "text": "The server configuration selects Git by default and offers a native filesystem alternative.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 63,
+    "section": "3. Config Server",
+    "kind": "sentence",
+    "text": "Those are alternative backend choices, not two guaranteed active sources.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 64,
+    "section": "3. Config Server",
+    "kind": "sentence",
+    "text": "The application delegates request handling to Spring Cloud Config.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 65,
+    "section": "3. Config Server",
+    "kind": "plantuml",
+    "text": "@startuml\ncomponent \"Service config import\" as Client\ncomponent \"ConfigServerApplication\" as Server\nfolder \"Git: main branch\" as Git\nfolder \"Native: GIT_REPO\" as Native\nClient --> Server\nServer --> Git : default\nServer --> Native : native profile\n@enduml",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 66,
+    "section": "3. Config Server",
+    "kind": "sentence",
+    "text": "The Java startup signature is main(String[] args): void in the linked application source.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 67,
+    "section": "3. Config Server",
+    "kind": "sentence",
+    "text": "Config Server's HTTP endpoints come from @EnableConfigServer, not custom clinic controllers.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 68,
+    "section": "3. Config Server",
+    "kind": "sentence",
+    "text": "A lookup for /customers-service/default asks the framework for that application's default-profile configuration.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 69,
+    "section": "3. Config Server",
+    "kind": "sentence",
+    "text": "The module POM includes Spring Cloud Config Server and Jolokia.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 70,
+    "section": "3. Config Server",
+    "kind": "sentence",
+    "text": "Its external state comes from the configured Git repository or native files.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 71,
+    "section": "3. Config Server",
+    "kind": "sentence",
+    "text": "Compose makes this service a health-checked prerequisite for discovery and the client applications.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 72,
+    "section": "3. Config Server",
+    "kind": "sentence",
+    "text": "The local YAML sets port 8888 and Git label main.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 73,
+    "section": "3. Config Server",
+    "kind": "sentence",
+    "text": "Its Git URI targets the external Petclinic configuration repository.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 74,
+    "section": "3. Config Server",
+    "kind": "sentence",
+    "text": "That remote repository is not part of the inspected checkout, so this guide does not assert its current contents.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 75,
+    "section": "3. Config Server",
+    "kind": "sentence",
+    "text": "Request /customers-service/default directly on the Config Server port to inspect the settings a customer service receives.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 76,
+    "section": "3. Config Server",
+    "kind": "sentence",
+    "text": "This helps explain differences between local YAML and runtime behavior.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 77,
+    "section": "3. Config Server",
+    "kind": "sentence",
+    "text": "For filesystem configuration, set GIT_REPO and activate the native profile when launching the Config Server.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 78,
+    "section": "3. Config Server",
+    "kind": "powershell",
+    "text": "$env:GIT_REPO = 'D:/petclinic-config'\njava -jar spring-petclinic-config-server/target/spring-petclinic-config-server-4.0.1.jar --spring.profiles.active=native",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 79,
+    "section": "4. Discovery Server",
+    "kind": "sentence",
+    "text": "The org.springframework.samples.petclinic.discovery package starts DiscoveryServerApplication.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 80,
+    "section": "4. Discovery Server",
+    "kind": "sentence",
+    "text": "Eureka lets HTTP clients discover an instance by logical service name.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 81,
+    "section": "4. Discovery Server",
+    "kind": "sentence",
+    "text": "This avoids putting a fixed domain-service host in each gateway client.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 82,
+    "section": "4. Discovery Server",
+    "kind": "sentence",
+    "text": "The server enables Eureka through its main class and imports central settings through application YAML.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 83,
+    "section": "4. Discovery Server",
+    "kind": "sentence",
+    "text": "Domain services register through their Eureka clients.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 84,
+    "section": "4. Discovery Server",
+    "kind": "sentence",
+    "text": "The gateway's load-balanced clients then use service names when making HTTP requests.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 85,
+    "section": "4. Discovery Server",
+    "kind": "plantuml",
+    "text": "@startuml\ncomponent \"Domain service\" as Domain\ncomponent \"Eureka server\" as Registry\ncomponent \"Gateway client\" as Gateway\nDomain --> Registry : register\nGateway --> Registry : locate instance\nGateway --> Domain : business HTTP\n@enduml",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 86,
+    "section": "4. Discovery Server",
+    "kind": "sentence",
+    "text": "The public startup method is main(String[] args): void.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 87,
+    "section": "4. Discovery Server",
+    "kind": "sentence",
+    "text": "Eureka's registry endpoints and UI are framework-provided rather than clinic-specific Java APIs.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 88,
+    "section": "4. Discovery Server",
+    "kind": "sentence",
+    "text": "The Compose probe checks its root on port 8761.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 89,
+    "section": "4. Discovery Server",
+    "kind": "sentence",
+    "text": "The POM supplies the Eureka server starter, Config client and JAXB runtime.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 90,
+    "section": "4. Discovery Server",
+    "kind": "sentence",
+    "text": "Config Server is its Compose startup dependency.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 91,
+    "section": "4. Discovery Server",
+    "kind": "sentence",
+    "text": "Gateway and business services bring their own Eureka client libraries.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 92,
+    "section": "4. Discovery Server",
+    "kind": "sentence",
+    "text": "Use CONFIG_SERVER_URL to change the local configuration import.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 93,
+    "section": "4. Discovery Server",
+    "kind": "sentence",
+    "text": "In the docker profile, that import uses hostname config-server on port 8888.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 94,
+    "section": "4. Discovery Server",
+    "kind": "sentence",
+    "text": "Port 8761 is expected by Compose and the local launcher, but is not declared directly in this module's local YAML.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 95,
+    "section": "4. Discovery Server",
+    "kind": "sentence",
+    "text": "Open localhost port 8761 to check the Eureka UI after startup.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 96,
+    "section": "4. Discovery Server",
+    "kind": "sentence",
+    "text": "Look for the target domain service before testing a gateway route.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 97,
+    "section": "4. Discovery Server",
+    "kind": "sentence",
+    "text": "A healthy gateway process alone does not show that every downstream name can be resolved.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 98,
+    "section": "4. Discovery Server",
+    "kind": "powershell",
+    "text": "docker compose logs discovery-server customers-service",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 99,
+    "section": "5. Customers Service",
+    "kind": "sentence",
+    "text": "The org.springframework.samples.petclinic.customers package contains CustomersServiceApplication.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 100,
+    "section": "5. Customers Service",
+    "kind": "sentence",
+    "text": "The .model package keeps Owner, Pet and PetType together.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 101,
+    "section": "5. Customers Service",
+    "kind": "sentence",
+    "text": "Owner and pet writes remain inside this service; visits belong to another service.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 102,
+    "section": "5. Customers Service",
+    "kind": "sentence",
+    "text": "The .web package defines owner and pet controllers plus ResourceNotFoundException, which maps missing resources to 404.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 103,
+    "section": "5. Customers Service",
+    "kind": "sentence",
+    "text": "The .web.mapper package uses Mapper and OwnerEntityMapper to copy request fields into an owner.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 104,
+    "section": "5. Customers Service",
+    "kind": "sentence",
+    "text": "The .config package supplies MetricConfig, adding application=petclinic and the timing aspect.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 105,
+    "section": "5. Customers Service",
+    "kind": "plantuml",
+    "text": "@startuml\nentity Owner {\n  * id : integer\n  first_name : varchar\n  last_name : varchar\n  telephone : varchar\n}\nentity Pet {\n  * id : integer\n  owner_id : integer\n  type_id : integer\n  birth_date : date\n}\nentity PetType {\n  * id : integer\n  name : varchar\n}\nOwner ||--o{ Pet : pets.owner_id\nPetType ||--o{ Pet : pets.type_id\n@enduml",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 106,
+    "section": "5. Customers Service",
+    "kind": "sentence",
+    "text": "The HSQLDB schema enforces these two foreign keys.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 107,
+    "section": "5. Customers Service",
+    "kind": "sentence",
+    "text": "Owners eagerly load pets and return a name-sorted view.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 108,
+    "section": "5. Customers Service",
+    "kind": "sentence",
+    "text": "Pets suppress their owner back-reference in JSON to avoid sending a recursive graph.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 109,
+    "section": "5. Customers Service",
+    "kind": "sentence",
+    "text": "The table lists the methods in OwnerResource and PetResource.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 110,
+    "section": "5. Customers Service",
+    "kind": "sentence",
+    "text": "Paths are internal; add /api/customer at the gateway.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 111,
+    "section": "5. Customers Service",
+    "kind": "sentence",
+    "text": "Controllers are package-private implementation classes even though their HTTP routes are externally callable.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 112,
+    "section": "5. Customers Service",
+    "kind": "table_row",
+    "text": "| POST /owners | createOwner(OwnerRequest) | Owner, 201 |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 113,
+    "section": "5. Customers Service",
+    "kind": "table_row",
+    "text": "| GET /owners/{ownerId} | findOwner(int ownerId) | Optional<Owner> |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 114,
+    "section": "5. Customers Service",
+    "kind": "table_row",
+    "text": "| GET /owners | findAll() | Owner array |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 115,
+    "section": "5. Customers Service",
+    "kind": "table_row",
+    "text": "| PUT /owners/{ownerId} | updateOwner(int ownerId, OwnerRequest) | No body, 204 |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 116,
+    "section": "5. Customers Service",
+    "kind": "table_row",
+    "text": "| GET /petTypes | getPetTypes() | Pet type array |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 117,
+    "section": "5. Customers Service",
+    "kind": "table_row",
+    "text": "| POST /owners/{ownerId}/pets | processCreationForm(PetRequest, int ownerId) | Pet, 201 |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 118,
+    "section": "5. Customers Service",
+    "kind": "table_row",
+    "text": "| PUT /owners/*/pets/{petId} | processUpdateForm(PetRequest, int petId) | No body, 204 |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 119,
+    "section": "5. Customers Service",
+    "kind": "table_row",
+    "text": "| GET /owners/*/pets/{petId} | findPet(int petId) | Pet detail and owner display name |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 120,
+    "section": "5. Customers Service",
+    "kind": "sentence",
+    "text": "OwnerRequest requires nonblank first name, last name, address, city and telephone.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 121,
+    "section": "5. Customers Service",
+    "kind": "sentence",
+    "text": "Telephone permits integer digits up to 12, rather than requiring exactly ten digits.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 122,
+    "section": "5. Customers Service",
+    "kind": "sentence",
+    "text": "PetRequest accepts birthDate formatted as yyyy-MM-dd, constrained to past or present, a name with minimum size one, and typeId.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 123,
+    "section": "5. Customers Service",
+    "kind": "sentence",
+    "text": "OwnerRepository supplies inherited JPA persistence.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 124,
+    "section": "5. Customers Service",
+    "kind": "sentence",
+    "text": "PetRepository adds findPetTypes(): List<PetType> and findPetTypeById(int): Optional<PetType>.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 125,
+    "section": "5. Customers Service",
+    "kind": "sentence",
+    "text": "The mapper's map(Owner, OwnerRequest): Owner mutates and returns the supplied entity.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 126,
+    "section": "5. Customers Service",
+    "kind": "sentence",
+    "text": "Pet reads and updates use a wildcard owner segment without validating it against the selected pet.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 127,
+    "section": "5. Customers Service",
+    "kind": "sentence",
+    "text": "Pet saving sets the type only when lookup succeeds, so callers should fetch valid pet types rather than assume a dedicated invalid-type error.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 128,
+    "section": "5. Customers Service",
+    "kind": "sentence",
+    "text": "The controller sources implement no delete operation, and the optional owner read should not be documented as an explicit 404 branch.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 129,
+    "section": "5. Customers Service",
+    "kind": "sentence",
+    "text": "The POM declares MVC, JPA, Config and Eureka for HTTP persistence and runtime integration.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 130,
+    "section": "5. Customers Service",
+    "kind": "sentence",
+    "text": "It includes HSQLDB and MySQL drivers plus Actuator, Prometheus, Zipkin, datasource observations and Chaos Monkey.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 131,
+    "section": "5. Customers Service",
+    "kind": "sentence",
+    "text": "Customers does not contact visits to enrich its raw owner response; gateway performs that join.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 132,
+    "section": "5. Customers Service",
+    "kind": "sentence",
+    "text": "The local configuration names the application customers-service.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 133,
+    "section": "5. Customers Service",
+    "kind": "sentence",
+    "text": "Use port 8081 to match Compose and import central settings through CONFIG_SERVER_URL for a local JAR.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 134,
+    "section": "5. Customers Service",
+    "kind": "sentence",
+    "text": "SQL resources exist for HSQLDB and MySQL, but their presence does not choose a database URL or active profile.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 135,
+    "section": "5. Customers Service",
+    "kind": "sentence",
+    "text": "Use this request to create an owner, then keep the returned ID for a pet request.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 136,
+    "section": "5. Customers Service",
+    "kind": "sentence",
+    "text": "The sample values demonstrate the required shape rather than a pre-existing database row.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 137,
+    "section": "5. Customers Service",
+    "kind": "sentence",
+    "text": "These commands use the $base variable from getting started.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 138,
+    "section": "5. Customers Service",
+    "kind": "powershell",
+    "text": "$owner = @{\n    firstName = 'Alex'; lastName = 'Taylor'\n    address = '10 Main Street'; city = 'Madison'\n    telephone = '6085550101'\n} | ConvertTo-Json\n$created = Invoke-RestMethod \"$base/api/customer/owners\" -Method Post -ContentType 'application/json' -Body $owner\nInvoke-RestMethod \"$base/api/customer/petTypes\"",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 139,
+    "section": "5. Customers Service",
+    "kind": "sentence",
+    "text": "Post {\"name\":\"Milo\",\"birthDate\":\"2020-06-15\",\"typeId\":1} to /api/customer/owners/{ownerId}/pets after choosing an actual type ID.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 140,
+    "section": "5. Customers Service",
+    "kind": "sentence",
+    "text": "Edit owner contact fields through the owner PUT route.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 141,
+    "section": "5. Customers Service",
+    "kind": "sentence",
+    "text": "Use the aggregate gateway endpoint when a screen also needs visit history.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 142,
+    "section": "6. Visits Service",
+    "kind": "sentence",
+    "text": "The org.springframework.samples.petclinic.visits package starts VisitsServiceApplication.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 143,
+    "section": "6. Visits Service",
+    "kind": "sentence",
+    "text": "The .model package contains Visit and VisitRepository.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 144,
+    "section": "6. Visits Service",
+    "kind": "sentence",
+    "text": "It owns visit history so clients can retrieve visits independently of customer writes.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 145,
+    "section": "6. Visits Service",
+    "kind": "sentence",
+    "text": "The web resource supports single-pet and batch reads.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 146,
+    "section": "6. Visits Service",
+    "kind": "sentence",
+    "text": "The .config package's MetricConfig installs common tags and timing support.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 147,
+    "section": "6. Visits Service",
+    "kind": "sentence",
+    "text": "The write path stores an integer pet ID without calling customers to verify ownership or existence.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 148,
+    "section": "6. Visits Service",
+    "kind": "plantuml",
+    "text": "@startuml\nclass VisitResource\ninterface VisitRepository\nclass Visit {\n  Integer id\n  Date date\n  String description\n  int petId\n}\nVisitResource --> VisitRepository\nVisitRepository --> Visit\n@enduml",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 149,
+    "section": "6. Visits Service",
+    "kind": "sentence",
+    "text": "Add /api/visit when calling these paths through gateway.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 150,
+    "section": "6. Visits Service",
+    "kind": "sentence",
+    "text": "The * owner segment is not bound to a Java owner parameter.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 151,
+    "section": "6. Visits Service",
+    "kind": "sentence",
+    "text": "Creation takes the authoritative pet ID from the URL, overwriting any body value.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 152,
+    "section": "6. Visits Service",
+    "kind": "table_row",
+    "text": "| POST /owners/*/pets/{petId}/visits | create(Visit visit, int petId): Visit | Saved visit, 201 |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 153,
+    "section": "6. Visits Service",
+    "kind": "table_row",
+    "text": "| GET /owners/*/pets/{petId}/visits | read(int petId): List<Visit> | Visit array |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 154,
+    "section": "6. Visits Service",
+    "kind": "table_row",
+    "text": "| GET /pets/visits?petId=1,2 | read(List<Integer> petIds): Visits | Object containing items |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 155,
+    "section": "6. Visits Service",
+    "kind": "sentence",
+    "text": "Visit initializes its date to the current date and uses JSON format yyyy-MM-dd.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 156,
+    "section": "6. Visits Service",
+    "kind": "sentence",
+    "text": "Description has a maximum size of 8192; the single-pet routes annotate the pet ID with @Min(1).",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 157,
+    "section": "6. Visits Service",
+    "kind": "sentence",
+    "text": "Repository methods findByPetId(int) and findByPetIdIn(Collection<Integer>) both return visit lists.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 158,
+    "section": "6. Visits Service",
+    "kind": "sentence",
+    "text": "The module POM includes MVC, JPA, Config, Eureka and the database drivers.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 159,
+    "section": "6. Visits Service",
+    "kind": "sentence",
+    "text": "Gateway consumes the batch route to avoid a separate read for each pet.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 160,
+    "section": "6. Visits Service",
+    "kind": "sentence",
+    "text": "This service does not depend on customer JPA classes.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 161,
+    "section": "6. Visits Service",
+    "kind": "sentence",
+    "text": "The YAML imports central settings as visits-service.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 162,
+    "section": "6. Visits Service",
+    "kind": "sentence",
+    "text": "Use port 8082 to match the supplied deployment.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 163,
+    "section": "6. Visits Service",
+    "kind": "sentence",
+    "text": "Test settings disable Config and Eureka and select HSQLDB SQL initialization files.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 164,
+    "section": "6. Visits Service",
+    "kind": "sentence",
+    "text": "Create a visit using this JSON body at /api/visit/owners/1/pets/1/visits, replacing the sample path IDs.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 165,
+    "section": "6. Visits Service",
+    "kind": "sentence",
+    "text": "The server derives the pet ID from that path.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 166,
+    "section": "6. Visits Service",
+    "kind": "sentence",
+    "text": "Read /api/visit/pets/visits?petId=1,2 when a view needs a batch response.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 167,
+    "section": "6. Visits Service",
+    "kind": "json",
+    "text": "{\n  \"date\": \"2026-01-15\",\n  \"description\": \"Annual checkup\"\n}",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 168,
+    "section": "7. Vets Service",
+    "kind": "sentence",
+    "text": "The org.springframework.samples.petclinic.vets package starts VetsServiceApplication.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 169,
+    "section": "7. Vets Service",
+    "kind": "sentence",
+    "text": "Its .model package includes Vet, Specialty and VetRepository.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 170,
+    "section": "7. Vets Service",
+    "kind": "sentence",
+    "text": "The HTTP surface supplies a directory, not veterinarian write operations.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 171,
+    "section": "7. Vets Service",
+    "kind": "sentence",
+    "text": "Vets and specialties use an eager many-to-many relationship through vet_specialties.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 172,
+    "section": "7. Vets Service",
+    "kind": "sentence",
+    "text": "The web resource caches the directory read under vets.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 173,
+    "section": "7. Vets Service",
+    "kind": "sentence",
+    "text": "The .system package's CacheConfig enables that cache behavior only for production.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 174,
+    "section": "7. Vets Service",
+    "kind": "plantuml",
+    "text": "@startuml\nclass VetResource\ninterface VetRepository\nclass Vet\nclass Specialty\nVetResource --> VetRepository : findAll / vets cache\nVetRepository --> Vet\nVet \"*\" -- \"*\" Specialty : vet_specialties\n@enduml",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 175,
+    "section": "7. Vets Service",
+    "kind": "sentence",
+    "text": "showResourcesVetList(): List<Vet> handles GET /vets.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 176,
+    "section": "7. Vets Service",
+    "kind": "sentence",
+    "text": "Through gateway the route is /api/vet/vets, and the result is a JSON array.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 177,
+    "section": "7. Vets Service",
+    "kind": "sentence",
+    "text": "The entity returns specialties sorted by name in an unmodifiable list.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 178,
+    "section": "7. Vets Service",
+    "kind": "sentence",
+    "text": "The POM supplies MVC, JPA, Config, Eureka, Caffeine and cache support.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 179,
+    "section": "7. Vets Service",
+    "kind": "sentence",
+    "text": "Gateway forwards live directory reads.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 180,
+    "section": "7. Vets Service",
+    "kind": "sentence",
+    "text": "GenAI can instead search a saved vector snapshot, so its results need not have the same freshness.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 181,
+    "section": "7. Vets Service",
+    "kind": "sentence",
+    "text": "The runtime YAML sets the cache name and defaults to production.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 182,
+    "section": "7. Vets Service",
+    "kind": "sentence",
+    "text": "VetsProperties binds vets.cache.ttl and vets.cache.heap-size.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 183,
+    "section": "7. Vets Service",
+    "kind": "sentence",
+    "text": "The checked-in cache-enabling class does not apply those fields to an expiry policy, so do not infer a guaranteed TTL from the record.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 184,
+    "section": "7. Vets Service",
+    "kind": "sentence",
+    "text": "Read the directory with the following gateway request.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 185,
+    "section": "7. Vets Service",
+    "kind": "sentence",
+    "text": "Check the active profile when investigating whether the cache is enabled.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 186,
+    "section": "7. Vets Service",
+    "kind": "sentence",
+    "text": "Use the live response instead of a chat result when you need the current persisted directory.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 187,
+    "section": "7. Vets Service",
+    "kind": "powershell",
+    "text": "Invoke-RestMethod \"$base/api/vet/vets\"",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 188,
+    "section": "8. API Gateway",
+    "kind": "sentence",
+    "text": "The org.springframework.samples.petclinic.api package contains ApiGatewayApplication.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 189,
+    "section": "8. API Gateway",
+    "kind": "sentence",
+    "text": "It defines load-balanced client beans, browser HTML routing and a default circuit-breaker timeout.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 190,
+    "section": "8. API Gateway",
+    "kind": "sentence",
+    "text": "The .application package separates remote calls through CustomersServiceClient and VisitsServiceClient.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 191,
+    "section": "8. API Gateway",
+    "kind": "sentence",
+    "text": "The .boundary.web package provides ApiGatewayController and FallbackController.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 192,
+    "section": "8. API Gateway",
+    "kind": "sentence",
+    "text": "Owner aggregation first fetches the owner, then retrieves visits for its pets.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 193,
+    "section": "8. API Gateway",
+    "kind": "sentence",
+    "text": "The visits request alone has a circuit-breaker fallback, allowing the owner detail to remain available without visit history.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 194,
+    "section": "8. API Gateway",
+    "kind": "plantuml",
+    "text": "@startuml\nactor Browser\nparticipant ApiGatewayController as Gateway\nparticipant CustomersServiceClient as Customers\nparticipant VisitsServiceClient as Visits\nBrowser -> Gateway : GET owner aggregate\nGateway -> Customers : getOwner(ownerId)\nCustomers --> Gateway : owner and pets\nGateway -> Visits : getVisitsForPets(petIds)\nalt visits available\nVisits --> Gateway : Visits(items)\nelse request fails\nGateway -> Gateway : use empty Visits\nend\nGateway -> Gateway : attach visits by petId\nGateway --> Browser : owner details\n@enduml",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 195,
+    "section": "8. API Gateway",
+    "kind": "sentence",
+    "text": "The .dto package uses transport records instead of importing persistence models.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 196,
+    "section": "8. API Gateway",
+    "kind": "sentence",
+    "text": "OwnerDetails provides owner fields and a pet-ID helper; PetDetails creates an empty mutable visit list when needed.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 197,
+    "section": "8. API Gateway",
+    "kind": "sentence",
+    "text": "Visits, VisitDetails and PetType complete the response shapes.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 198,
+    "section": "8. API Gateway",
+    "kind": "sentence",
+    "text": "The YAML routes remove two path segments before forwarding.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 199,
+    "section": "8. API Gateway",
+    "kind": "sentence",
+    "text": "Aggregation is a separate controller route, not another proxy prefix.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 200,
+    "section": "8. API Gateway",
+    "kind": "sentence",
+    "text": "The fallback accepts GET and POST and returns a plain unavailable message with status 503.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 201,
+    "section": "8. API Gateway",
+    "kind": "table_row",
+    "text": "| /api/customer/** | lb://customers-service |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 202,
+    "section": "8. API Gateway",
+    "kind": "table_row",
+    "text": "| /api/visit/** | lb://visits-service |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 203,
+    "section": "8. API Gateway",
+    "kind": "table_row",
+    "text": "| /api/vet/** | lb://vets-service |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 204,
+    "section": "8. API Gateway",
+    "kind": "table_row",
+    "text": "| /api/genai/** | lb://genai-service |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 205,
+    "section": "8. API Gateway",
+    "kind": "table_row",
+    "text": "| GET /api/gateway/owners/{ownerId} | getOwnerDetails(int): Mono<OwnerDetails> |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 206,
+    "section": "8. API Gateway",
+    "kind": "table_row",
+    "text": "| GET or POST /fallback | fallback(): ResponseEntity<String> |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 207,
+    "section": "8. API Gateway",
+    "kind": "sentence",
+    "text": "The customer client exposes getOwner(int): Mono<OwnerDetails>.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 208,
+    "section": "8. API Gateway",
+    "kind": "sentence",
+    "text": "The visit client exposes getVisitsForPets(List<Integer>): Mono<Visits>, joining IDs with commas for /pets/visits.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 209,
+    "section": "8. API Gateway",
+    "kind": "sentence",
+    "text": "These are Java collaboration interfaces, not additional browser HTTP routes.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 210,
+    "section": "8. API Gateway",
+    "kind": "sentence",
+    "text": "The gateway build declares WebFlux Gateway, reactive Resilience4j, Eureka, Config and monitoring libraries.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 211,
+    "section": "8. API Gateway",
+    "kind": "sentence",
+    "text": "It also packages the UI's WebJars.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 212,
+    "section": "8. API Gateway",
+    "kind": "sentence",
+    "text": "Aggregation depends on customer and visit HTTP contracts, without using a gateway database.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 213,
+    "section": "8. API Gateway",
+    "kind": "sentence",
+    "text": "The Java default configuration sets a ten-second time limit.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 214,
+    "section": "8. API Gateway",
+    "kind": "sentence",
+    "text": "YAML adds a default circuit breaker and one retry for POST responses marked SERVICE_UNAVAILABLE.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 215,
+    "section": "8. API Gateway",
+    "kind": "sentence",
+    "text": "Test duplicate-write behavior rather than assuming that a retried POST is idempotent.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 216,
+    "section": "8. API Gateway",
+    "kind": "sentence",
+    "text": "The HTML handler serves the SPA entry page for eligible GET requests accepting a concrete HTML-compatible type.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 217,
+    "section": "8. API Gateway",
+    "kind": "sentence",
+    "text": "It excludes /api/**, /actuator/**, /webjars/** and /fallback.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 218,
+    "section": "8. API Gateway",
+    "kind": "sentence",
+    "text": "This lets browser screen refreshes work without turning API calls into HTML responses.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 219,
+    "section": "8. API Gateway",
+    "kind": "sentence",
+    "text": "Use /api/gateway/owners/1 with the shared base variable to request owner details including visits.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 220,
+    "section": "8. API Gateway",
+    "kind": "sentence",
+    "text": "An empty history may be the visits fallback, not proof that there are no stored visits.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 221,
+    "section": "8. API Gateway",
+    "kind": "sentence",
+    "text": "The source excerpt below shows the visit-only recovery within the reactive owner flow.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 222,
+    "section": "8. API Gateway",
+    "kind": "java",
+    "text": "return customersServiceClient.getOwner(ownerId)\n    .flatMap(owner ->\n        visitsServiceClient.getVisitsForPets(owner.getPetIds())\n            .transform(it -> {\n                ReactiveCircuitBreaker cb = cbFactory.create(\"getOwnerDetails\");\n                return cb.run(it, throwable -> emptyVisitsForPets());\n            })\n            .map(addVisitsToOwner(owner))\n    );",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 223,
+    "section": "9. Vue Web Interface",
+    "kind": "sentence",
+    "text": "The Vue interface is part of the gateway's static resources, not an independent Java module.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 224,
+    "section": "9. Vue Web Interface",
+    "kind": "sentence",
+    "text": "The HTML import map loads Vue, Vue Router, DOMPurify and marked from local WebJars.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 225,
+    "section": "9. Vue Web Interface",
+    "kind": "sentence",
+    "text": "Maven therefore packages the browser dependencies with the gateway.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 226,
+    "section": "9. Vue Web Interface",
+    "kind": "sentence",
+    "text": "The router selects page components for owners, pets, visits and vets.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 227,
+    "section": "9. Vue Web Interface",
+    "kind": "sentence",
+    "text": "The API helper centralizes fetch, decoding, cancellation and timeout errors.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 228,
+    "section": "9. Vue Web Interface",
+    "kind": "sentence",
+    "text": "ChatBox keeps browser history and sanitizes Markdown-derived HTML before display.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 229,
+    "section": "9. Vue Web Interface",
+    "kind": "plantuml",
+    "text": "@startuml\ncomponent \"HTML import map\" as Index\ncomponent \"Vue Router\" as Router\ncomponent \"Page components\" as Pages\ncomponent \"ChatBox\" as Chat\ncomponent \"api/client.js\" as Client\ncomponent \"Gateway API\" as API\nIndex --> Router\nRouter --> Pages\nPages --> Client\nChat --> Client\nClient --> API\n@enduml",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 230,
+    "section": "9. Vue Web Interface",
+    "kind": "sentence",
+    "text": "The browser helper exports request(url, options = {}), jsonRequest(method, body), requireArray(value, message) and requireObject(value, message).",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 231,
+    "section": "9. Vue Web Interface",
+    "kind": "sentence",
+    "text": "It exposes ApiError with status, payload, timeout and cancellation flags.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 232,
+    "section": "9. Vue Web Interface",
+    "kind": "sentence",
+    "text": "Requests time out after 15000 milliseconds; an empty body becomes null, while a JSON content type triggers JSON decoding.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 233,
+    "section": "9. Vue Web Interface",
+    "kind": "table_row",
+    "text": "| / | Welcome |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 234,
+    "section": "9. Vue Web Interface",
+    "kind": "table_row",
+    "text": "| /welcome | Redirect to / |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 235,
+    "section": "9. Vue Web Interface",
+    "kind": "table_row",
+    "text": "| /owners | Owner list |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 236,
+    "section": "9. Vue Web Interface",
+    "kind": "table_row",
+    "text": "| /owners/new | Owner creation |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 237,
+    "section": "9. Vue Web Interface",
+    "kind": "table_row",
+    "text": "| /owners/details/:ownerId | Owner aggregate |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 238,
+    "section": "9. Vue Web Interface",
+    "kind": "table_row",
+    "text": "| /owners/:ownerId/edit | Owner update |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 239,
+    "section": "9. Vue Web Interface",
+    "kind": "table_row",
+    "text": "| /owners/:ownerId/new-pet | Pet creation |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 240,
+    "section": "9. Vue Web Interface",
+    "kind": "table_row",
+    "text": "| /owners/:ownerId/pets/:petId | Pet update |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 241,
+    "section": "9. Vue Web Interface",
+    "kind": "table_row",
+    "text": "| /owners/:ownerId/pets/:petId/visits | Visit form and history |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 242,
+    "section": "9. Vue Web Interface",
+    "kind": "table_row",
+    "text": "| /vets | Veterinarian directory |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 243,
+    "section": "9. Vue Web Interface",
+    "kind": "sentence",
+    "text": "The WebJar configuration includes Vue 3.5.17 and resolves browser packages through Maven.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 244,
+    "section": "9. Vue Web Interface",
+    "kind": "sentence",
+    "text": "The version properties set Vue Router 4.5.1 and Bootstrap 5.3.3.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 245,
+    "section": "9. Vue Web Interface",
+    "kind": "sentence",
+    "text": "UI requests depend on HTTP contracts rather than shared Java model imports.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 246,
+    "section": "9. Vue Web Interface",
+    "kind": "sentence",
+    "text": "Serve the interface through gateway so root-relative API and WebJar paths resolve correctly.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 247,
+    "section": "9. Vue Web Interface",
+    "kind": "sentence",
+    "text": "Chat stores its history in localStorage under petclinic.chat.messages.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 248,
+    "section": "9. Vue Web Interface",
+    "kind": "sentence",
+    "text": "That local history is distinct from server chat memory and does not itself isolate server conversations.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 249,
+    "section": "9. Vue Web Interface",
+    "kind": "sentence",
+    "text": "Open /owners, choose an owner and navigate to the pet or visit form to follow the main clinic workflow.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 250,
+    "section": "9. Vue Web Interface",
+    "kind": "sentence",
+    "text": "Check browser network requests when the error banner appears.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 251,
+    "section": "9. Vue Web Interface",
+    "kind": "sentence",
+    "text": "For chat, the existing component calls the shared helper with a JSON string payload as shown here.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 252,
+    "section": "9. Vue Web Interface",
+    "kind": "javascript",
+    "text": "const answer = await request('/api/genai/chatclient',\n    jsonRequest('POST', 'List the pet owners'));",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 253,
+    "section": "10. Generative AI Service",
+    "kind": "sentence",
+    "text": "The org.springframework.samples.petclinic.genai package starts GenAIServiceApplication.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 254,
+    "section": "10. Generative AI Service",
+    "kind": "sentence",
+    "text": "PetclinicChatClient combines a system prompt, chat-memory advisor and tool callbacks.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 255,
+    "section": "10. Generative AI Service",
+    "kind": "sentence",
+    "text": "Its tools can change owner and pet records, so chat is not a read-only feature.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 256,
+    "section": "10. Generative AI Service",
+    "kind": "sentence",
+    "text": "AIBeanConfiguration creates the simple vector store and load-balanced WebClient builder.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 257,
+    "section": "10. Generative AI Service",
+    "kind": "sentence",
+    "text": "AIDataProvider connects tools to live customer HTTP calls and vector searches.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 258,
+    "section": "10. Generative AI Service",
+    "kind": "sentence",
+    "text": "The package-private PetclinicTools defines four annotated callbacks for the model.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 259,
+    "section": "10. Generative AI Service",
+    "kind": "plantuml",
+    "text": "@startuml\nstart\n:Receive ApplicationStartedEvent;\nif (classpath vectorstore.json exists?) then (yes)\n  :Load saved vector store;\nelse (no)\n  :Fetch vets through load-balanced WebClient;\n  :Read JSON documents;\n  :Add documents to vector store;\n  :Save temporary vector file;\nendif\nstop\n@enduml",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 260,
+    "section": "10. Generative AI Service",
+    "kind": "sentence",
+    "text": "Despite its name, VectorStoreController is a startup component rather than a REST controller.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 261,
+    "section": "10. Generative AI Service",
+    "kind": "sentence",
+    "text": "Its classpath snapshot avoids normal startup re-embedding but does not refresh with each veterinarian change.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 262,
+    "section": "10. Generative AI Service",
+    "kind": "sentence",
+    "text": "The rebuild branch uses POSIX permissions for a temporary file, which needs platform testing before relying on it on Windows.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 263,
+    "section": "10. Generative AI Service",
+    "kind": "sentence",
+    "text": "The .dto package holds transport records to avoid importing other services' persistence classes.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 264,
+    "section": "10. Generative AI Service",
+    "kind": "sentence",
+    "text": "These include OwnerDetails, PetDetails, PetRequest, PetType, VisitDetails, Vet and Specialty.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 265,
+    "section": "10. Generative AI Service",
+    "kind": "sentence",
+    "text": "Owner details carry pets, while pet details can carry visit details.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 266,
+    "section": "10. Generative AI Service",
+    "kind": "sentence",
+    "text": "exchange(String query): String handles POST /chatclient.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 267,
+    "section": "10. Generative AI Service",
+    "kind": "sentence",
+    "text": "Gateway exposes it at /api/genai/chatclient, and the browser posts a JSON string.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 268,
+    "section": "10. Generative AI Service",
+    "kind": "sentence",
+    "text": "If processing throws an exception, the method logs it and returns an unavailable message without assigning a distinct failure status.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 269,
+    "section": "10. Generative AI Service",
+    "kind": "table_row",
+    "text": "| listOwners(): List<OwnerDetails> | Read current owners from customers |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 270,
+    "section": "10. Generative AI Service",
+    "kind": "table_row",
+    "text": "| addOwnerToPetclinic(OwnerRequest): OwnerDetails | Create an owner through customers |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 271,
+    "section": "10. Generative AI Service",
+    "kind": "table_row",
+    "text": "| listVets(Vet vetRequest): List<String> | Search vet documents; request may be null |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 272,
+    "section": "10. Generative AI Service",
+    "kind": "table_row",
+    "text": "| addPetToOwner(int ownerId, PetRequest): PetDetails | Create a pet through customers |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 273,
+    "section": "10. Generative AI Service",
+    "kind": "sentence",
+    "text": "The provider selects the first discovered customers-service instance and has no explicit empty-instance fallback.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 274,
+    "section": "10. Generative AI Service",
+    "kind": "sentence",
+    "text": "Vet retrieval uses top K of 20, or 50 for a null request.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 275,
+    "section": "10. Generative AI Service",
+    "kind": "sentence",
+    "text": "The prompt mentions visits, but the registered tools do not implement visit lookup or creation.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 276,
+    "section": "10. Generative AI Service",
+    "kind": "sentence",
+    "text": "The startup signature loadVetDataToVectorStoreOnStartup(ApplicationStartedEvent): void can throw IOException.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 277,
+    "section": "10. Generative AI Service",
+    "kind": "sentence",
+    "text": "Its public helper convertListToJsonResource(List<Vet>): Resource returns null after a JSON serialization exception.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 278,
+    "section": "10. Generative AI Service",
+    "kind": "sentence",
+    "text": "Neither method is an HTTP endpoint.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 279,
+    "section": "10. Generative AI Service",
+    "kind": "sentence",
+    "text": "The POM selects the OpenAI model starter, vector store and Eureka/Config integration.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 280,
+    "section": "10. Generative AI Service",
+    "kind": "sentence",
+    "text": "Azure's model starter is commented out.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 281,
+    "section": "10. Generative AI Service",
+    "kind": "sentence",
+    "text": "Supplying Azure environment variables alone therefore does not replace the chosen OpenAI starter.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 282,
+    "section": "10. Generative AI Service",
+    "kind": "sentence",
+    "text": "The configuration names the reactive application genai-service and defaults to production.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 283,
+    "section": "10. Generative AI Service",
+    "kind": "sentence",
+    "text": "OpenAI reads OPENAI_API_KEY, falls back to demo, and configures gpt-4o-mini with temperature 0.7.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 284,
+    "section": "10. Generative AI Service",
+    "kind": "sentence",
+    "text": "Azure settings reference AZURE_OPENAI_KEY, AZURE_OPENAI_ENDPOINT and deployment gpt-4o for builds selecting that starter.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 285,
+    "section": "10. Generative AI Service",
+    "kind": "sentence",
+    "text": "The non-Docker configuration also permits an optional classpath creds.yaml.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 286,
+    "section": "10. Generative AI Service",
+    "kind": "sentence",
+    "text": "Keep actual credentials out of committed files and logs.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 287,
+    "section": "10. Generative AI Service",
+    "kind": "sentence",
+    "text": "The memory advisor's .order(10) controls advisor order; it does not enforce a ten-message memory window.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 288,
+    "section": "10. Generative AI Service",
+    "kind": "sentence",
+    "text": "Begin with a read-only question before testing owner or pet creation through tools.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 289,
+    "section": "10. Generative AI Service",
+    "kind": "sentence",
+    "text": "This request matches the JSON string body used by the browser.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 290,
+    "section": "10. Generative AI Service",
+    "kind": "sentence",
+    "text": "It needs working provider credentials and access to the relevant backing service.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 291,
+    "section": "10. Generative AI Service",
+    "kind": "powershell",
+    "text": "$query = 'List the pet owners' | ConvertTo-Json\nInvoke-RestMethod \"$base/api/genai/chatclient\" -Method Post -ContentType 'application/json' -Body $query",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 292,
+    "section": "10. Generative AI Service",
+    "kind": "sentence",
+    "text": "The provider uses bounded similarity search rather than an exhaustive veterinarian count.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 293,
+    "section": "10. Generative AI Service",
+    "kind": "sentence",
+    "text": "The source excerpt below shows its request-limit choice.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 294,
+    "section": "10. Generative AI Service",
+    "kind": "sentence",
+    "text": "Use the live vets HTTP endpoint when the task requires the persisted directory instead of a vector match.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 295,
+    "section": "10. Generative AI Service",
+    "kind": "java",
+    "text": "int topK = 20;\nif (vetRequest == null) {\n    topK = 50;\n}\nSearchRequest sr = SearchRequest.builder()\n    .query(vetAsJson)\n    .topK(topK)\n    .build();",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 296,
+    "section": "11. Admin Server",
+    "kind": "sentence",
+    "text": "The org.springframework.samples.petclinic.admin package contains SpringBootAdminApplication.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 297,
+    "section": "11. Admin Server",
+    "kind": "sentence",
+    "text": "Its annotations enable Spring Boot Admin and discovery.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 298,
+    "section": "11. Admin Server",
+    "kind": "sentence",
+    "text": "Operators use its framework UI to inspect applications rather than perform clinic CRUD actions.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 299,
+    "section": "11. Admin Server",
+    "kind": "sentence",
+    "text": "Admin uses discovery to find applications and management access to observe them.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 300,
+    "section": "11. Admin Server",
+    "kind": "sentence",
+    "text": "Its usefulness therefore depends on effective management configuration and reachable service addresses.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 301,
+    "section": "11. Admin Server",
+    "kind": "sentence",
+    "text": "The module does not add its own business-controller layer.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 302,
+    "section": "11. Admin Server",
+    "kind": "plantuml",
+    "text": "@startuml\nactor Operator\ncomponent \"Admin UI\" as Admin\ncomponent Eureka\ncomponent \"Application management endpoints\" as Apps\nOperator --> Admin\nAdmin --> Eureka : discovery\nAdmin --> Apps : monitor\n@enduml",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 303,
+    "section": "11. Admin Server",
+    "kind": "sentence",
+    "text": "The Java entry method is main(String[] args): void.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 304,
+    "section": "11. Admin Server",
+    "kind": "sentence",
+    "text": "Spring Boot Admin provides the UI endpoints, rather than a custom response model in this repository.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 305,
+    "section": "11. Admin Server",
+    "kind": "sentence",
+    "text": "Compose publishes the service on port 9090.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 306,
+    "section": "11. Admin Server",
+    "kind": "sentence",
+    "text": "The module POM selects Admin server and UI version 4.0.2.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 307,
+    "section": "11. Admin Server",
+    "kind": "sentence",
+    "text": "Config, Eureka client, Caffeine and Jolokia support its runtime integration.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 308,
+    "section": "11. Admin Server",
+    "kind": "sentence",
+    "text": "These dependencies do not couple Admin to the clinic's JPA entities.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 309,
+    "section": "11. Admin Server",
+    "kind": "sentence",
+    "text": "The application YAML uses name admin-server and imports Config Server.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 310,
+    "section": "11. Admin Server",
+    "kind": "sentence",
+    "text": "The Docker profile uses the configuration container hostname.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 311,
+    "section": "11. Admin Server",
+    "kind": "sentence",
+    "text": "If Admin cannot inspect an application, check its effective management exposure and service address first.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 312,
+    "section": "11. Admin Server",
+    "kind": "sentence",
+    "text": "Open localhost port 9090 after discovery and the application services have started.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 313,
+    "section": "11. Admin Server",
+    "kind": "sentence",
+    "text": "Correlate the Admin view with service logs when a business request fails.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 314,
+    "section": "11. Admin Server",
+    "kind": "sentence",
+    "text": "This command inspects the monitoring service without changing application state.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 315,
+    "section": "11. Admin Server",
+    "kind": "powershell",
+    "text": "docker compose logs admin-server",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 316,
+    "section": "12. Operations and Troubleshooting",
+    "kind": "sentence",
+    "text": "The Prometheus configuration scrapes at 15-second intervals.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 317,
+    "section": "12. Operations and Troubleshooting",
+    "kind": "sentence",
+    "text": "Its jobs cover Prometheus itself and gateway, customers, visits and vets at /actuator/prometheus.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 318,
+    "section": "12. Operations and Troubleshooting",
+    "kind": "sentence",
+    "text": "GenAI, Admin, discovery and Config Server are not separate scrape jobs in that file.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 319,
+    "section": "12. Operations and Troubleshooting",
+    "kind": "sentence",
+    "text": "The Compose monitoring services expose Zipkin on 9411, Grafana on 3030 and Prometheus on 9091.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 320,
+    "section": "12. Operations and Troubleshooting",
+    "kind": "sentence",
+    "text": "Tracing dependencies exist in several application POMs, but exporter behavior also depends on effective runtime configuration.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 321,
+    "section": "12. Operations and Troubleshooting",
+    "kind": "sentence",
+    "text": "Prometheus targets container DNS names, so check reachability carefully when mixing host JARs with monitoring containers.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 322,
+    "section": "12. Operations and Troubleshooting",
+    "kind": "sentence",
+    "text": "Start diagnosis at the layer nearest the symptom instead of changing business code immediately.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 323,
+    "section": "12. Operations and Troubleshooting",
+    "kind": "sentence",
+    "text": "Effective Config Server values can explain behavior not visible in a module's local YAML.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 324,
+    "section": "12. Operations and Troubleshooting",
+    "kind": "sentence",
+    "text": "The table distinguishes expected fallback behavior from startup or routing failures.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 325,
+    "section": "12. Operations and Troubleshooting",
+    "kind": "table_row",
+    "text": "| Config Server cannot load settings | Check backend URI, Git label and network access in server YAML |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 326,
+    "section": "12. Operations and Troubleshooting",
+    "kind": "table_row",
+    "text": "| Gateway returns unavailable | Check discovery registration, downstream logs and route prefixes |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 327,
+    "section": "12. Operations and Troubleshooting",
+    "kind": "table_row",
+    "text": "| Owner appears without visits | Inspect visits availability; aggregation fallback intentionally empties the visit result |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 328,
+    "section": "12. Operations and Troubleshooting",
+    "kind": "table_row",
+    "text": "| A local service uses the wrong port | Compare remote settings, the launcher and Compose; local YAML often omits the port |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 329,
+    "section": "12. Operations and Troubleshooting",
+    "kind": "table_row",
+    "text": "| Chat returns unavailable text | Inspect provider credentials and model access, then customers-service discovery |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 330,
+    "section": "12. Operations and Troubleshooting",
+    "kind": "table_row",
+    "text": "| Chat vet results are stale | Check the saved vector snapshot and startup loader |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 331,
+    "section": "12. Operations and Troubleshooting",
+    "kind": "table_row",
+    "text": "| Vector rebuild fails on Windows | Inspect the temporary file's POSIX attribute use; the normal snapshot branch skips that operation |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 332,
+    "section": "12. Operations and Troubleshooting",
+    "kind": "table_row",
+    "text": "| Container image extraction fails | Compare the JAR's supported extraction mode with the shared Dockerfile |",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 333,
+    "section": "12. Operations and Troubleshooting",
+    "kind": "sentence",
+    "text": "Several module POMs expose image port 8081 although Compose expects other listening ports.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 334,
+    "section": "12. Operations and Troubleshooting",
+    "kind": "sentence",
+    "text": "The visits build also spells its property docker.exposed.port, unlike the parent's docker.image.exposed.port.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 335,
+    "section": "12. Operations and Troubleshooting",
+    "kind": "sentence",
+    "text": "Compare image exposure metadata, published container port and Spring's actual listener separately when a running container cannot be reached.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 336,
+    "section": "12. Operations and Troubleshooting",
+    "kind": "sentence",
+    "text": "The run helper checks built JARs, kills matching Petclinic processes and removes existing Compose resources before starting.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 337,
+    "section": "12. Operations and Troubleshooting",
+    "kind": "sentence",
+    "text": "The stop helper also performs broad process matching and forced container removal.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 338,
+    "section": "12. Operations and Troubleshooting",
+    "kind": "sentence",
+    "text": "Read both before using them on a machine hosting other Petclinic work.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 339,
+    "section": "12. Operations and Troubleshooting",
+    "kind": "sentence",
+    "text": "Compose caps applications and Zipkin at 512M and Grafana/Prometheus at 256M.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": "339b",
+    "section": "12. Operations and Troubleshooting",
+    "kind": "sentence",
+    "text": "These values are configured limits, not measured production sizing.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 340,
+    "section": "12. Operations and Troubleshooting",
+    "kind": "sentence",
+    "text": "Load-test representative traffic before treating this demonstration topology as a capacity plan.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 341,
+    "section": "12. Operations and Troubleshooting",
+    "kind": "sentence",
+    "text": "The repository's chaos instructions describe exception, latency, memory and kill-application attacks.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 342,
+    "section": "12. Operations and Troubleshooting",
+    "kind": "sentence",
+    "text": "Consult their referenced Chaos Monkey configuration guide when changing experiments.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 343,
+    "section": "12. Operations and Troubleshooting",
+    "kind": "sentence",
+    "text": "Enable the intended Spring profile and run fault injection only in an isolated environment.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 344,
+    "section": "12. Operations and Troubleshooting",
+    "kind": "sentence",
+    "text": "Chat tools can write customer data, browser history persists in localStorage, and AI advisor debug logging is enabled in local configuration.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 345,
+    "section": "12. Operations and Troubleshooting",
+    "kind": "sentence",
+    "text": "Review authentication, retention, logs and provider data disclosure before exposing chat to real users.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 346,
+    "section": "12. Operations and Troubleshooting",
+    "kind": "sentence",
+    "text": "Gateway POST retries and shared chat-memory behavior also deserve explicit safety tests.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 347,
+    "section": "13. Testing and Extension",
+    "kind": "sentence",
+    "text": "The CI workflow builds pushes and pull requests targeting main on Ubuntu with Java 17.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 348,
+    "section": "13. Testing and Extension",
+    "kind": "sentence",
+    "text": "Use the full reactor to detect cross-module build problems, then narrow down a failing module.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 349,
+    "section": "13. Testing and Extension",
+    "kind": "sentence",
+    "text": "The commands below run tests rather than starting the application fleet.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 350,
+    "section": "13. Testing and Extension",
+    "kind": "powershell",
+    "text": ".\\mvnw.cmd test\n.\\mvnw.cmd -pl spring-petclinic-customers-service -am test\n.\\mvnw.cmd -pl spring-petclinic-api-gateway -am test",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 351,
+    "section": "13. Testing and Extension",
+    "kind": "sentence",
+    "text": "The checkout includes tests for pet, visit and vet controllers, plus gateway aggregation, fallback, HTML routing and visits-client behavior.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 352,
+    "section": "13. Testing and Extension",
+    "kind": "sentence",
+    "text": "The customers test settings disable Config/Eureka and select HSQLDB scripts.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 353,
+    "section": "13. Testing and Extension",
+    "kind": "sentence",
+    "text": "Do not infer from that one configuration that every module test is offline or has passed here.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 354,
+    "section": "13. Testing and Extension",
+    "kind": "sentence",
+    "text": "Put customer database queries in its repository interfaces and request copying in the mapper package.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 355,
+    "section": "13. Testing and Extension",
+    "kind": "sentence",
+    "text": "Preserve the visits batch endpoint for screens that need several pets' histories, avoiding one downstream request per pet.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 356,
+    "section": "13. Testing and Extension",
+    "kind": "sentence",
+    "text": "Keep gateway and GenAI transport records separate from domain JPA classes.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 357,
+    "section": "13. Testing and Extension",
+    "kind": "sentence",
+    "text": "Add gateway route changes in the existing WebFlux YAML and test prefix stripping and fallback behavior.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 358,
+    "section": "13. Testing and Extension",
+    "kind": "sentence",
+    "text": "The gateway's css profile unpacks Bootstrap resources and compiles SCSS into CSS.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 359,
+    "section": "13. Testing and Extension",
+    "kind": "sentence",
+    "text": "This profile writes CSS under source resources, so run it intentionally and review the resulting diff.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 360,
+    "section": "13. Testing and Extension",
+    "kind": "powershell",
+    "text": ".\\mvnw.cmd -pl spring-petclinic-api-gateway -Pcss generate-resources",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 361,
+    "section": "13. Testing and Extension",
+    "kind": "sentence",
+    "text": "Add AI operations through annotated tools and the data provider rather than relying on prompt wording alone.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 362,
+    "section": "13. Testing and Extension",
+    "kind": "sentence",
+    "text": "Decide how a changed veterinarian directory should refresh its vector snapshot.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 363,
+    "section": "13. Testing and Extension",
+    "kind": "sentence",
+    "text": "Validate tool payloads, duplicate-write handling and conversation isolation before broadening write access.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 364,
+    "section": "13. Testing and Extension",
+    "kind": "sentence",
+    "text": "Source links resolve from the final .opencode/generated_document.md, and their fragments mark the inspected line ranges.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 365,
+    "section": "13. Testing and Extension",
+    "kind": "sentence",
+    "text": "Iteration documents in the deeper temporary directory use that same final-location link base.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 366,
+    "section": "13. Testing and Extension",
+    "kind": "sentence",
+    "text": "PlantUML fences describe diagrams and need a suitable renderer for graphical display.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 367,
+    "section": "13. Testing and Extension",
+    "kind": "sentence",
+    "text": "The documentation structure records chapter-to-source dependencies.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 368,
+    "section": "13. Testing and Extension",
+    "kind": "sentence",
+    "text": "The guide describes the current working-tree sources, not deleted top-level documentation or unseen remote configuration contents.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  },
+  {
+    "id": 369,
+    "section": "13. Testing and Extension",
+    "kind": "sentence",
+    "text": "The project carries the Apache License; review that file before redistributing source or derivatives.",
+    "answer": "yes",
+    "evidence": "Fresh manual review of the current iteration against this chapter's cited Java bodies, YAML, POM, scripts, UI or generated source-map artifact; illustrative requests match the documented contracts."
+  }
+]

@@ -1,0 +1,1003 @@
+[
+  {
+    "file": "src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java",
+    "parse_errors": false,
+    "declarations": [
+      {
+        "kind": "class_declaration",
+        "name": "BaseEntity",
+        "start": 32,
+        "end": 51,
+        "signature": "@MappedSuperclass\npublic class BaseEntity implements Serializable"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "getId",
+        "start": 39,
+        "end": 41,
+        "signature": "public Integer getId()"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "setId",
+        "start": 43,
+        "end": 45,
+        "signature": "public void setId(Integer id)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "isNew",
+        "start": 47,
+        "end": 49,
+        "signature": "public boolean isNew()"
+      }
+    ]
+  },
+  {
+    "file": "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+    "parse_errors": false,
+    "declarations": [
+      {
+        "kind": "class_declaration",
+        "name": "NamedEntity",
+        "start": 30,
+        "end": 51,
+        "signature": "@MappedSuperclass\npublic class NamedEntity extends BaseEntity"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "getName",
+        "start": 37,
+        "end": 39,
+        "signature": "public String getName()"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "setName",
+        "start": 41,
+        "end": 43,
+        "signature": "public void setName(String name)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "toString",
+        "start": 45,
+        "end": 49,
+        "signature": "@Override\n\tpublic String toString()"
+      }
+    ]
+  },
+  {
+    "file": "src/main/java/org/springframework/samples/petclinic/model/package-info.java",
+    "parse_errors": false,
+    "declarations": []
+  },
+  {
+    "file": "src/main/java/org/springframework/samples/petclinic/model/Person.java",
+    "parse_errors": false,
+    "declarations": [
+      {
+        "kind": "class_declaration",
+        "name": "Person",
+        "start": 28,
+        "end": 57,
+        "signature": "@MappedSuperclass\npublic class Person extends BaseEntity"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "getFirstName",
+        "start": 41,
+        "end": 43,
+        "signature": "public String getFirstName()"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "setFirstName",
+        "start": 45,
+        "end": 47,
+        "signature": "public void setFirstName(String firstName)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "getLastName",
+        "start": 49,
+        "end": 51,
+        "signature": "public String getLastName()"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "setLastName",
+        "start": 53,
+        "end": 55,
+        "signature": "public void setLastName(String lastName)"
+      }
+    ]
+  },
+  {
+    "file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+    "parse_errors": false,
+    "declarations": [
+      {
+        "kind": "class_declaration",
+        "name": "Owner",
+        "start": 48,
+        "end": 188,
+        "signature": "@Entity\n@Table(name = \"owners\")\npublic class Owner extends Person"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "getAddress",
+        "start": 72,
+        "end": 74,
+        "signature": "public String getAddress()"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "setAddress",
+        "start": 76,
+        "end": 78,
+        "signature": "public void setAddress(String address)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "getCity",
+        "start": 80,
+        "end": 82,
+        "signature": "public String getCity()"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "setCity",
+        "start": 84,
+        "end": 86,
+        "signature": "public void setCity(String city)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "getTelephone",
+        "start": 88,
+        "end": 90,
+        "signature": "public String getTelephone()"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "setTelephone",
+        "start": 92,
+        "end": 94,
+        "signature": "public void setTelephone(String telephone)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "getPets",
+        "start": 96,
+        "end": 98,
+        "signature": "public List<Pet> getPets()"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "addPet",
+        "start": 100,
+        "end": 113,
+        "signature": "public void addPet(Pet pet)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "getPet",
+        "start": 120,
+        "end": 122,
+        "signature": "public Pet getPet(String name)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "getPet",
+        "start": 129,
+        "end": 139,
+        "signature": "public Pet getPet(Integer id)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "getPet",
+        "start": 147,
+        "end": 157,
+        "signature": "public Pet getPet(String name, boolean ignoreNew)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "toString",
+        "start": 159,
+        "end": 169,
+        "signature": "@Override\n\tpublic String toString()"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "addVisit",
+        "start": 176,
+        "end": 186,
+        "signature": "public void addVisit(Integer petId, Visit visit)"
+      }
+    ]
+  },
+  {
+    "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+    "parse_errors": false,
+    "declarations": [
+      {
+        "kind": "class_declaration",
+        "name": "OwnerController",
+        "start": 48,
+        "end": 188,
+        "signature": "@Controller\nclass OwnerController"
+      },
+      {
+        "kind": "constructor_declaration",
+        "name": "OwnerController",
+        "start": 55,
+        "end": 57,
+        "signature": "public OwnerController(OwnerRepository owners)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "setAllowedFields",
+        "start": 59,
+        "end": 62,
+        "signature": "@InitBinder\n\tpublic void setAllowedFields(WebDataBinder dataBinder)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "findOwner",
+        "start": 64,
+        "end": 70,
+        "signature": "@ModelAttribute(\"owner\")\n\tpublic Owner findOwner(@PathVariable(name = \"ownerId\", required = false) Integer ownerId)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "initCreationForm",
+        "start": 72,
+        "end": 75,
+        "signature": "@GetMapping(\"/owners/new\")\n\tpublic String initCreationForm()"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "processCreationForm",
+        "start": 77,
+        "end": 87,
+        "signature": "@PostMapping(\"/owners/new\")\n\tpublic String processCreationForm(@Valid Owner owner, BindingResult result, RedirectAttributes redirectAttributes)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "initFindForm",
+        "start": 89,
+        "end": 92,
+        "signature": "@GetMapping(\"/owners/find\")\n\tpublic String initFindForm()"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "processFindForm",
+        "start": 94,
+        "end": 130,
+        "signature": "@GetMapping(\"/owners\")\n\tpublic String processFindForm(@RequestParam(defaultValue = \"1\") int page, Owner owner, BindingResult result,\n\t\t\tModel model, RedirectAttributes redirectAttributes)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "addPaginationModel",
+        "start": 132,
+        "end": 139,
+        "signature": "private String addPaginationModel(int page, Model model, Page<Owner> paginated)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "findPaginatedForOwnersLastName",
+        "start": 141,
+        "end": 146,
+        "signature": "private Page<Owner> findPaginatedForOwnersLastName(int page, String lastname)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "initUpdateOwnerForm",
+        "start": 148,
+        "end": 151,
+        "signature": "@GetMapping(\"/owners/{ownerId}/edit\")\n\tpublic String initUpdateOwnerForm()"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "processUpdateOwnerForm",
+        "start": 153,
+        "end": 171,
+        "signature": "@PostMapping(\"/owners/{ownerId}/edit\")\n\tpublic String processUpdateOwnerForm(@Valid Owner owner, BindingResult result, @PathVariable(\"ownerId\") int ownerId,\n\t\t\tRedirectAttributes redirectAttributes)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "showOwner",
+        "start": 178,
+        "end": 186,
+        "signature": "@GetMapping(\"/owners/{ownerId}\")\n\tpublic ModelAndView showOwner(@PathVariable(\"ownerId\") int ownerId)"
+      }
+    ]
+  },
+  {
+    "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerRepository.java",
+    "parse_errors": false,
+    "declarations": [
+      {
+        "kind": "interface_declaration",
+        "name": "OwnerRepository",
+        "start": 36,
+        "end": 62,
+        "signature": "public interface OwnerRepository extends JpaRepository<Owner, Integer>"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "findByLastNameStartingWith",
+        "start": 45,
+        "end": 45,
+        "signature": "Page<Owner> findByLastNameStartingWith(String lastName, Pageable pageable);"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "findById",
+        "start": 60,
+        "end": 60,
+        "signature": "Optional<Owner> findById(Integer id);"
+      }
+    ]
+  },
+  {
+    "file": "src/main/java/org/springframework/samples/petclinic/owner/package-info.java",
+    "parse_errors": false,
+    "declarations": []
+  },
+  {
+    "file": "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+    "parse_errors": false,
+    "declarations": [
+      {
+        "kind": "class_declaration",
+        "name": "Pet",
+        "start": 44,
+        "end": 85,
+        "signature": "@Entity\n@Table(name = \"pets\")\npublic class Pet extends NamedEntity"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "setBirthDate",
+        "start": 61,
+        "end": 63,
+        "signature": "public void setBirthDate(LocalDate birthDate)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "getBirthDate",
+        "start": 65,
+        "end": 67,
+        "signature": "public LocalDate getBirthDate()"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "getType",
+        "start": 69,
+        "end": 71,
+        "signature": "public PetType getType()"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "setType",
+        "start": 73,
+        "end": 75,
+        "signature": "public void setType(PetType type)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "getVisits",
+        "start": 77,
+        "end": 79,
+        "signature": "public Collection<Visit> getVisits()"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "addVisit",
+        "start": 81,
+        "end": 83,
+        "signature": "public void addVisit(Visit visit)"
+      }
+    ]
+  },
+  {
+    "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+    "parse_errors": false,
+    "declarations": [
+      {
+        "kind": "class_declaration",
+        "name": "PetController",
+        "start": 47,
+        "end": 207,
+        "signature": "@Controller\n@RequestMapping(\"/owners/{ownerId}\")\nclass PetController"
+      },
+      {
+        "kind": "constructor_declaration",
+        "name": "PetController",
+        "start": 57,
+        "end": 60,
+        "signature": "public PetController(OwnerRepository owners, PetTypeRepository types)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "populatePetTypes",
+        "start": 62,
+        "end": 65,
+        "signature": "@ModelAttribute(\"types\")\n\tpublic Collection<PetType> populatePetTypes()"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "findOwner",
+        "start": 67,
+        "end": 73,
+        "signature": "@ModelAttribute(\"owner\")\n\tpublic Owner findOwner(@PathVariable(\"ownerId\") int ownerId)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "findPet",
+        "start": 75,
+        "end": 87,
+        "signature": "@ModelAttribute(\"pet\")\n\tpublic Pet findPet(@PathVariable(\"ownerId\") int ownerId,\n\t\t\t@PathVariable(name = \"petId\", required = false) Integer petId)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "initOwnerBinder",
+        "start": 89,
+        "end": 92,
+        "signature": "@InitBinder(\"owner\")\n\tpublic void initOwnerBinder(WebDataBinder dataBinder)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "initPetBinder",
+        "start": 94,
+        "end": 98,
+        "signature": "@InitBinder(\"pet\")\n\tpublic void initPetBinder(WebDataBinder dataBinder)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "initCreationForm",
+        "start": 100,
+        "end": 105,
+        "signature": "@GetMapping(\"/pets/new\")\n\tpublic String initCreationForm(Owner owner, ModelMap model)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "processCreationForm",
+        "start": 107,
+        "end": 137,
+        "signature": "@PostMapping(\"/pets/new\")\n\tpublic String processCreationForm(Owner owner, @Valid Pet pet, BindingResult result,\n\t\t\tRedirectAttributes redirectAttributes)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "initUpdateForm",
+        "start": 139,
+        "end": 142,
+        "signature": "@GetMapping(\"/pets/{petId}/edit\")\n\tpublic String initUpdateForm()"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "processUpdateForm",
+        "start": 144,
+        "end": 179,
+        "signature": "@PostMapping(\"/pets/{petId}/edit\")\n\tpublic String processUpdateForm(Owner owner, @Valid Pet pet, BindingResult result,\n\t\t\tRedirectAttributes redirectAttributes)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "updatePetDetails",
+        "start": 186,
+        "end": 200,
+        "signature": "private void updatePetDetails(Owner owner, Pet pet)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "isDuplicatePetNameViolation",
+        "start": 202,
+        "end": 205,
+        "signature": "private boolean isDuplicatePetNameViolation(DataIntegrityViolationException ex)"
+      }
+    ]
+  },
+  {
+    "file": "src/main/java/org/springframework/samples/petclinic/owner/PetType.java",
+    "parse_errors": false,
+    "declarations": [
+      {
+        "kind": "class_declaration",
+        "name": "PetType",
+        "start": 26,
+        "end": 30,
+        "signature": "@Entity\n@Table(name = \"types\")\npublic class PetType extends NamedEntity"
+      }
+    ]
+  },
+  {
+    "file": "src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java",
+    "parse_errors": false,
+    "declarations": [
+      {
+        "kind": "class_declaration",
+        "name": "PetTypeFormatter",
+        "start": 36,
+        "end": 62,
+        "signature": "@Component\npublic class PetTypeFormatter implements Formatter<PetType>"
+      },
+      {
+        "kind": "constructor_declaration",
+        "name": "PetTypeFormatter",
+        "start": 41,
+        "end": 43,
+        "signature": "public PetTypeFormatter(PetTypeRepository types)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "print",
+        "start": 45,
+        "end": 49,
+        "signature": "@Override\n\tpublic String print(PetType petType, Locale locale)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "parse",
+        "start": 51,
+        "end": 60,
+        "signature": "@Override\n\tpublic PetType parse(String text, Locale locale) throws ParseException"
+      }
+    ]
+  },
+  {
+    "file": "src/main/java/org/springframework/samples/petclinic/owner/PetTypeRepository.java",
+    "parse_errors": false,
+    "declarations": [
+      {
+        "kind": "interface_declaration",
+        "name": "PetTypeRepository",
+        "start": 30,
+        "end": 39,
+        "signature": "public interface PetTypeRepository extends JpaRepository<PetType, Integer>"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "findPetTypes",
+        "start": 36,
+        "end": 37,
+        "signature": "@Query(\"SELECT ptype FROM PetType ptype ORDER BY ptype.name\")\n\tList<PetType> findPetTypes();"
+      }
+    ]
+  },
+  {
+    "file": "src/main/java/org/springframework/samples/petclinic/owner/PetValidator.java",
+    "parse_errors": false,
+    "declarations": [
+      {
+        "kind": "class_declaration",
+        "name": "PetValidator",
+        "start": 32,
+        "end": 69,
+        "signature": "public class PetValidator implements Validator"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "validate",
+        "start": 38,
+        "end": 59,
+        "signature": "@Override\n\tpublic void validate(Object obj, Errors errors)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "supports",
+        "start": 64,
+        "end": 67,
+        "signature": "@Override\n\tpublic boolean supports(Class<?> clazz)"
+      }
+    ]
+  },
+  {
+    "file": "src/main/java/org/springframework/samples/petclinic/owner/Visit.java",
+    "parse_errors": false,
+    "declarations": [
+      {
+        "kind": "class_declaration",
+        "name": "Visit",
+        "start": 35,
+        "end": 70,
+        "signature": "@Entity\n@Table(name = \"visits\")\npublic class Visit extends BaseEntity"
+      },
+      {
+        "kind": "constructor_declaration",
+        "name": "Visit",
+        "start": 50,
+        "end": 52,
+        "signature": "public Visit()"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "getDate",
+        "start": 54,
+        "end": 56,
+        "signature": "public LocalDate getDate()"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "setDate",
+        "start": 58,
+        "end": 60,
+        "signature": "public void setDate(LocalDate date)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "getDescription",
+        "start": 62,
+        "end": 64,
+        "signature": "public String getDescription()"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "setDescription",
+        "start": 66,
+        "end": 68,
+        "signature": "public void setDescription(String description)"
+      }
+    ]
+  },
+  {
+    "file": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+    "parse_errors": false,
+    "declarations": [
+      {
+        "kind": "class_declaration",
+        "name": "VisitController",
+        "start": 42,
+        "end": 114,
+        "signature": "@Controller\nclass VisitController"
+      },
+      {
+        "kind": "constructor_declaration",
+        "name": "VisitController",
+        "start": 47,
+        "end": 49,
+        "signature": "public VisitController(OwnerRepository owners)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "setAllowedFields",
+        "start": 51,
+        "end": 54,
+        "signature": "@InitBinder\n\tpublic void setAllowedFields(WebDataBinder dataBinder)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "loadPetWithVisit",
+        "start": 63,
+        "end": 81,
+        "signature": "@ModelAttribute(\"visit\")\n\tpublic Visit loadPetWithVisit(@PathVariable(\"ownerId\") int ownerId, @PathVariable(\"petId\") int petId,\n\t\t\tMap<String, Object> model)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "minVisitDate",
+        "start": 83,
+        "end": 86,
+        "signature": "@ModelAttribute(\"minVisitDate\")\n\tpublic LocalDate minVisitDate()"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "initNewVisitForm",
+        "start": 90,
+        "end": 93,
+        "signature": "@GetMapping(\"/owners/{ownerId}/pets/{petId}/visits/new\")\n\tpublic String initNewVisitForm()"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "processNewVisitForm",
+        "start": 97,
+        "end": 112,
+        "signature": "@PostMapping(\"/owners/{ownerId}/pets/{petId}/visits/new\")\n\tpublic String processNewVisitForm(@ModelAttribute Owner owner, @PathVariable int petId, @Valid Visit visit,\n\t\t\tBindingResult result, RedirectAttributes redirectAttributes)"
+      }
+    ]
+  },
+  {
+    "file": "src/main/java/org/springframework/samples/petclinic/package-info.java",
+    "parse_errors": false,
+    "declarations": []
+  },
+  {
+    "file": "src/main/java/org/springframework/samples/petclinic/PetClinicApplication.java",
+    "parse_errors": false,
+    "declarations": [
+      {
+        "kind": "class_declaration",
+        "name": "PetClinicApplication",
+        "start": 28,
+        "end": 36,
+        "signature": "@SpringBootApplication\n@ImportRuntimeHints(PetClinicRuntimeHints.class)\npublic class PetClinicApplication"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "main",
+        "start": 32,
+        "end": 34,
+        "signature": "public static void main(String[] args)"
+      }
+    ]
+  },
+  {
+    "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+    "parse_errors": false,
+    "declarations": [
+      {
+        "kind": "class_declaration",
+        "name": "PetClinicRuntimeHints",
+        "start": 25,
+        "end": 38,
+        "signature": "public class PetClinicRuntimeHints implements RuntimeHintsRegistrar"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "registerHints",
+        "start": 27,
+        "end": 36,
+        "signature": "@Override\n\tpublic void registerHints(RuntimeHints hints, ClassLoader classLoader)"
+      }
+    ]
+  },
+  {
+    "file": "src/main/java/org/springframework/samples/petclinic/system/CacheConfiguration.java",
+    "parse_errors": false,
+    "declarations": [
+      {
+        "kind": "class_declaration",
+        "name": "CacheConfiguration",
+        "start": 31,
+        "end": 53,
+        "signature": "@Configuration(proxyBeanMethods = false)\n@EnableCaching\nclass CacheConfiguration"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "petclinicCacheConfigurationCustomizer",
+        "start": 35,
+        "end": 38,
+        "signature": "@Bean\n\tpublic JCacheManagerCustomizer petclinicCacheConfigurationCustomizer()"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "cacheConfiguration",
+        "start": 49,
+        "end": 51,
+        "signature": "private javax.cache.configuration.Configuration<Object, Object> cacheConfiguration()"
+      }
+    ]
+  },
+  {
+    "file": "src/main/java/org/springframework/samples/petclinic/system/CrashController.java",
+    "parse_errors": false,
+    "declarations": [
+      {
+        "kind": "class_declaration",
+        "name": "CrashController",
+        "start": 28,
+        "end": 37,
+        "signature": "@Controller\nclass CrashController"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "triggerException",
+        "start": 31,
+        "end": 35,
+        "signature": "@GetMapping(\"/oups\")\n\tpublic String triggerException()"
+      }
+    ]
+  },
+  {
+    "file": "src/main/java/org/springframework/samples/petclinic/system/package-info.java",
+    "parse_errors": false,
+    "declarations": []
+  },
+  {
+    "file": "src/main/java/org/springframework/samples/petclinic/system/WebConfiguration.java",
+    "parse_errors": false,
+    "declarations": [
+      {
+        "kind": "class_declaration",
+        "name": "WebConfiguration",
+        "start": 23,
+        "end": 60,
+        "signature": "@Configuration\n@SuppressWarnings(\"unused\")\npublic class WebConfiguration implements WebMvcConfigurer"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "localeResolver",
+        "start": 32,
+        "end": 37,
+        "signature": "@Bean\n\tpublic LocaleResolver localeResolver()"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "localeChangeInterceptor",
+        "start": 44,
+        "end": 49,
+        "signature": "@Bean\n\tpublic LocaleChangeInterceptor localeChangeInterceptor()"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "addInterceptors",
+        "start": 55,
+        "end": 58,
+        "signature": "@Override\n\tpublic void addInterceptors(InterceptorRegistry registry)"
+      }
+    ]
+  },
+  {
+    "file": "src/main/java/org/springframework/samples/petclinic/system/WelcomeController.java",
+    "parse_errors": false,
+    "declarations": [
+      {
+        "kind": "class_declaration",
+        "name": "WelcomeController",
+        "start": 22,
+        "end": 30,
+        "signature": "@Controller\nclass WelcomeController"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "welcome",
+        "start": 25,
+        "end": 28,
+        "signature": "@GetMapping(\"/\")\n\tpublic String welcome()"
+      }
+    ]
+  },
+  {
+    "file": "src/main/java/org/springframework/samples/petclinic/vet/package-info.java",
+    "parse_errors": false,
+    "declarations": []
+  },
+  {
+    "file": "src/main/java/org/springframework/samples/petclinic/vet/Specialty.java",
+    "parse_errors": false,
+    "declarations": [
+      {
+        "kind": "class_declaration",
+        "name": "Specialty",
+        "start": 28,
+        "end": 32,
+        "signature": "@Entity\n@Table(name = \"specialties\")\npublic class Specialty extends NamedEntity"
+      }
+    ]
+  },
+  {
+    "file": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+    "parse_errors": false,
+    "declarations": [
+      {
+        "kind": "class_declaration",
+        "name": "Vet",
+        "start": 43,
+        "end": 74,
+        "signature": "@Entity\n@Table(name = \"vets\")\npublic class Vet extends Person"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "getSpecialtiesInternal",
+        "start": 52,
+        "end": 57,
+        "signature": "protected Set<Specialty> getSpecialtiesInternal()"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "getSpecialties",
+        "start": 59,
+        "end": 64,
+        "signature": "@XmlElement\n\tpublic List<Specialty> getSpecialties()"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "getNrOfSpecialties",
+        "start": 66,
+        "end": 68,
+        "signature": "public int getNrOfSpecialties()"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "addSpecialty",
+        "start": 70,
+        "end": 72,
+        "signature": "public void addSpecialty(Specialty specialty)"
+      }
+    ]
+  },
+  {
+    "file": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+    "parse_errors": false,
+    "declarations": [
+      {
+        "kind": "class_declaration",
+        "name": "VetController",
+        "start": 36,
+        "end": 81,
+        "signature": "@Controller\nclass VetController"
+      },
+      {
+        "kind": "constructor_declaration",
+        "name": "VetController",
+        "start": 41,
+        "end": 43,
+        "signature": "public VetController(VetRepository vetRepository)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "showVetList",
+        "start": 45,
+        "end": 54,
+        "signature": "@GetMapping(\"/vets.html\")\n\tpublic String showVetList(@RequestParam(defaultValue = \"1\") int page, Model model,\n\t\t\tRedirectAttributes redirectAttributes)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "addPaginationModel",
+        "start": 56,
+        "end": 63,
+        "signature": "private String addPaginationModel(int page, Page<Vet> paginated, Model model)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "findPaginated",
+        "start": 65,
+        "end": 70,
+        "signature": "private Page<Vet> findPaginated(int page)"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "showResourcesVetList",
+        "start": 72,
+        "end": 79,
+        "signature": "@GetMapping({ \"/vets\" })\n\tpublic @ResponseBody Vets showResourcesVetList()"
+      }
+    ]
+  },
+  {
+    "file": "src/main/java/org/springframework/samples/petclinic/vet/VetRepository.java",
+    "parse_errors": false,
+    "declarations": [
+      {
+        "kind": "interface_declaration",
+        "name": "VetRepository",
+        "start": 38,
+        "end": 58,
+        "signature": "public interface VetRepository extends Repository<Vet, Integer>"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "findAll",
+        "start": 44,
+        "end": 46,
+        "signature": "@Transactional(readOnly = true)\n\t@Cacheable(\"vets\")\n\tCollection<Vet> findAll() throws DataAccessException;"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "findAll",
+        "start": 54,
+        "end": 56,
+        "signature": "@Transactional(readOnly = true)\n\t@Cacheable(\"vets\")\n\tPage<Vet> findAll(Pageable pageable) throws DataAccessException;"
+      }
+    ]
+  },
+  {
+    "file": "src/main/java/org/springframework/samples/petclinic/vet/Vets.java",
+    "parse_errors": false,
+    "declarations": [
+      {
+        "kind": "class_declaration",
+        "name": "Vets",
+        "start": 30,
+        "end": 43,
+        "signature": "@XmlRootElement\npublic class Vets"
+      },
+      {
+        "kind": "method_declaration",
+        "name": "getVetList",
+        "start": 35,
+        "end": 41,
+        "signature": "@XmlElement\n\tpublic List<Vet> getVetList()"
+      }
+    ]
+  }
+]

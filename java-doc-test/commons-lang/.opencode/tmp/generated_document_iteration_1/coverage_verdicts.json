@@ -1,0 +1,92 @@
+[
+  {
+    "package": "org.apache.commons.lang3",
+    "answer": "yes",
+    "reason": "Dedicated chapter explains package purpose and main types"
+  },
+  {
+    "package": "org.apache.commons.lang3.arch",
+    "answer": "yes",
+    "reason": "Dedicated chapter explains package purpose and main types"
+  },
+  {
+    "package": "org.apache.commons.lang3.builder",
+    "answer": "yes",
+    "reason": "Dedicated chapter explains package purpose and main types"
+  },
+  {
+    "package": "org.apache.commons.lang3.compare",
+    "answer": "yes",
+    "reason": "Dedicated chapter explains package purpose and main types"
+  },
+  {
+    "package": "org.apache.commons.lang3.concurrent",
+    "answer": "yes",
+    "reason": "Dedicated chapter explains package purpose and main types"
+  },
+  {
+    "package": "org.apache.commons.lang3.concurrent.locks",
+    "answer": "yes",
+    "reason": "Dedicated chapter explains package purpose and main types"
+  },
+  {
+    "package": "org.apache.commons.lang3.event",
+    "answer": "yes",
+    "reason": "Dedicated chapter explains package purpose and main types"
+  },
+  {
+    "package": "org.apache.commons.lang3.exception",
+    "answer": "yes",
+    "reason": "Dedicated chapter explains package purpose and main types"
+  },
+  {
+    "package": "org.apache.commons.lang3.function",
+    "answer": "yes",
+    "reason": "Dedicated chapter explains package purpose and main types"
+  },
+  {
+    "package": "org.apache.commons.lang3.math",
+    "answer": "yes",
+    "reason": "Dedicated chapter explains package purpose and main types"
+  },
+  {
+    "package": "org.apache.commons.lang3.mutable",
+    "answer": "yes",
+    "reason": "Dedicated chapter explains package purpose and main types"
+  },
+  {
+    "package": "org.apache.commons.lang3.reflect",
+    "answer": "yes",
+    "reason": "Dedicated chapter explains package purpose and main types"
+  },
+  {
+    "package": "org.apache.commons.lang3.stream",
+    "answer": "yes",
+    "reason": "Dedicated chapter explains package purpose and main types"
+  },
+  {
+    "package": "org.apache.commons.lang3.text",
+    "answer": "yes",
+    "reason": "Dedicated chapter explains package purpose and main types"
+  },
+  {
+    "package": "org.apache.commons.lang3.text.translate",
+    "answer": "yes",
+    "reason": "Dedicated chapter explains package purpose and main types"
+  },
+  {
+    "package": "org.apache.commons.lang3.time",
+    "answer": "yes",
+    "reason": "Dedicated chapter explains package purpose and main types"
+  },
+  {
+    "package": "org.apache.commons.lang3.tuple",
+    "answer": "yes",
+    "reason": "Dedicated chapter explains package purpose and main types"
+  },
+  {
+    "package": "org.apache.commons.lang3.util",
+    "answer": "yes",
+    "reason": "Dedicated chapter explains package purpose and main types"
+  }
+]

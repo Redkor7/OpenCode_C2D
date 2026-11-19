@@ -1,0 +1,1017 @@
+[
+  {
+    "id": 1,
+    "claim": "1. Project and Quick Start",
+    "kind": "list_item"
+  },
+  {
+    "id": 2,
+    "claim": "2. Application Bootstrap Module: Overview, Architecture, Public API, Dependencies, Configuration, Usage Examples",
+    "kind": "list_item"
+  },
+  {
+    "id": 3,
+    "claim": "3. Shared Model Module: Overview, Architecture, Public API, Dependencies, Configuration, Usage Examples",
+    "kind": "list_item"
+  },
+  {
+    "id": 4,
+    "claim": "4. Owner and Pet Module: Overview, Architecture, Public API, Dependencies, Configuration, Usage Examples",
+    "kind": "list_item"
+  },
+  {
+    "id": 5,
+    "claim": "5. Veterinarian Directory Module: Overview, Architecture, Public API, Dependencies, Configuration, Usage Examples",
+    "kind": "list_item"
+  },
+  {
+    "id": 6,
+    "claim": "6. System and Web Module: Overview, Architecture, Public API, Dependencies, Configuration, Usage Examples",
+    "kind": "list_item"
+  },
+  {
+    "id": 7,
+    "claim": "7. Persistence and Configuration",
+    "kind": "list_item"
+  },
+  {
+    "id": 8,
+    "claim": "8. Templates and User Workflows",
+    "kind": "list_item"
+  },
+  {
+    "id": 9,
+    "claim": "9. Tests and Development",
+    "kind": "list_item"
+  },
+  {
+    "id": 10,
+    "claim": "10. Deployment and Troubleshooting",
+    "kind": "list_item"
+  },
+  {
+    "id": 11,
+    "claim": "Spring Petclinic demonstrates a server-rendered clinic application for managing owners, pets and visits, and browsing veterinarians.",
+    "kind": "sentence"
+  },
+  {
+    "id": 12,
+    "claim": "Its navigation exposes owner search, the veterinarian directory and a deliberate error demonstration (layout.html:L39-L60).",
+    "kind": "sentence"
+  },
+  {
+    "id": 13,
+    "claim": "The project is a Spring MVC monolith with controllers calling Spring Data repositories directly, rather than a separate service implementation.",
+    "kind": "sentence"
+  },
+  {
+    "id": 14,
+    "claim": "The owner request flow and repository inheritance show this boundary (OwnerController.java:L48-L86, OwnerRepository.java:L36-L60).",
+    "kind": "sentence"
+  },
+  {
+    "id": 15,
+    "claim": "| Runtime/build | Java 17, Spring Boot 4.1.0, project 4.0.0-SNAPSHOT | pom.xml:L5-L20 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 16,
+    "claim": "| Web and validation | Spring MVC, Thymeleaf, Jakarta Validation | pom.xml:L50-L65 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 17,
+    "claim": "| Persistence | Spring Data JPA, H2, MySQL, PostgreSQL | pom.xml:L50-L53, pom.xml:L76-L95 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 18,
+    "claim": "| Cache and operations | Spring Cache, Caffeine, JCache API, Actuator | pom.xml:L40-L70, pom.xml:L81-L85 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 19,
+    "claim": "| Front end | Bootstrap 5.3.8, Font Awesome 4.7.0, SCSS | pom.xml:L25-L33, pom.xml:L351-L367 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 20,
+    "claim": "| Build alternatives | Maven and Gradle wrappers; Gradle Java 17 toolchain | build.gradle:L1-L25 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 21,
+    "claim": "Use a JDK matching the declared build requirement and allow the wrapper to download its build tool and dependencies.",
+    "kind": "sentence"
+  },
+  {
+    "id": 22,
+    "claim": "The following commands are usage instructions, not a claim that this checkout has been built successfully (pom.xml:L185-L203).",
+    "kind": "sentence"
+  },
+  {
+    "id": 23,
+    "claim": "Run from the repository root on Windows PowerShell:",
+    "kind": "sentence"
+  },
+  {
+    "id": 24,
+    "claim": "```powershell\njava -version\n.\\mvnw.cmd spring-boot:run\n# Alternative build tool:\n.\\gradlew.bat bootRun\n```",
+    "kind": "code"
+  },
+  {
+    "id": 25,
+    "claim": "On POSIX shells, the equivalent entry points are ./mvnw spring-boot:run and ./gradlew bootRun.",
+    "kind": "sentence"
+  },
+  {
+    "id": 26,
+    "claim": "Start with the default H2 configuration; the property file selects database scripts without requiring an external database profile (application.properties:L1-L13).",
+    "kind": "sentence"
+  },
+  {
+    "id": 27,
+    "claim": "| src/main/java | Bootstrap and the model, owner, vet, system packages described below |",
+    "kind": "table_row"
+  },
+  {
+    "id": 28,
+    "claim": "| src/main/resources | Database scripts, templates, message bundles and static assets |",
+    "kind": "table_row"
+  },
+  {
+    "id": 29,
+    "claim": "| src/main/scss | Stylesheet sources compiled through the Maven css profile |",
+    "kind": "table_row"
+  },
+  {
+    "id": 30,
+    "claim": "| src/test/java | Unit, MVC, JPA, full-context and external-database tests |",
+    "kind": "table_row"
+  },
+  {
+    "id": 31,
+    "claim": "| src/test/jmeter | JMeter test plan |",
+    "kind": "table_row"
+  },
+  {
+    "id": 32,
+    "claim": "| src/checkstyle | NoHTTP Checkstyle configuration |",
+    "kind": "table_row"
+  },
+  {
+    "id": 33,
+    "claim": "| .github/workflows | Maven, Gradle and Kubernetes CI jobs |",
+    "kind": "table_row"
+  },
+  {
+    "id": 34,
+    "claim": "| k8s | Application and PostgreSQL manifests |",
+    "kind": "table_row"
+  },
+  {
+    "id": 35,
+    "claim": "The org.springframework.samples.petclinic package owns application startup and native runtime hints.",
+    "kind": "sentence"
+  },
+  {
+    "id": 36,
+    "claim": "PetClinicApplication imports PetClinicRuntimeHints, keeping deployment metadata close to the entry point.",
+    "kind": "sentence"
+  },
+  {
+    "id": 37,
+    "claim": "Startup delegates to Spring Boot rather than manually constructing controllers or repositories.",
+    "kind": "sentence"
+  },
+  {
+    "id": 38,
+    "claim": "The imported hints register database and message resources plus serialization metadata for selected domain types (PetClinicRuntimeHints.java:L27-L35).",
+    "kind": "sentence"
+  },
+  {
+    "id": 39,
+    "claim": "```plantuml\n@startuml\nclass PetClinicApplication\nclass PetClinicRuntimeHints\ninterface RuntimeHintsRegistrar\nPetClinicApplication --> PetClinicRuntimeHints : imports hints\nPetClinicRuntimeHints ..|> RuntimeHintsRegistrar\nPetClinicApplication --> SpringApplication : run\n@enduml\n```",
+    "kind": "code"
+  },
+  {
+    "id": 40,
+    "claim": "| static void main(String[] args) | Passes startup arguments to Spring Boot; returns no value | PetClinicApplication.java:L32-L34 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 41,
+    "claim": "| void registerHints(RuntimeHints hints, ClassLoader classLoader) | Adds resource patterns and Java serialization hints to the supplied registry | PetClinicRuntimeHints.java:L27-L36 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 42,
+    "claim": "The bootstrap depends on Spring Boot and Spring AOT APIs.",
+    "kind": "sentence"
+  },
+  {
+    "id": 43,
+    "claim": "The hint registrar also references the shared identity/person types and veterinarian entity to register serialization support (PetClinicRuntimeHints.java:L19-L35).",
+    "kind": "sentence"
+  },
+  {
+    "id": 44,
+    "claim": "The application imports its hints with @ImportRuntimeHints, while the build declares GraalVM native tooling.",
+    "kind": "sentence"
+  },
+  {
+    "id": 45,
+    "claim": "The hints include db/, db//, messages/ and mysql-default-conf; these are registrations, not proof that every matching resource exists (PetClinicApplication.java:L28-L30, PetClinicRuntimeHints.java:L29-L35, pom.xml:L251-L254).",
+    "kind": "sentence"
+  },
+  {
+    "id": 46,
+    "claim": "Use the wrapper command in Chapter 1 for normal startup.",
+    "kind": "sentence"
+  },
+  {
+    "id": 47,
+    "claim": "The entry point below is the actual delegation in PetClinicApplication.java:L28-L34, shown without its annotations or imports:",
+    "kind": "sentence"
+  },
+  {
+    "id": 48,
+    "claim": "```java\npublic class PetClinicApplication {\n\n    public static void main(String[] args) {\n        SpringApplication.run(PetClinicApplication.class, args);\n    }\n}\n```",
+    "kind": "code"
+  },
+  {
+    "id": 49,
+    "claim": "The org.springframework.samples.petclinic.model package supplies reusable mapped superclasses rather than standalone business tables.",
+    "kind": "sentence"
+  },
+  {
+    "id": 50,
+    "claim": "BaseEntity, NamedEntity and Person centralize identifiers, display names and person names.",
+    "kind": "sentence"
+  },
+  {
+    "id": 51,
+    "claim": "Identity uses an Integer field generated with the IDENTITY strategy, and a null identifier marks an object as new.",
+    "kind": "sentence"
+  },
+  {
+    "id": 52,
+    "claim": "The two subclasses add different name shapes so pet/type/specialty records and owner/vet records can share only the fields they need (BaseEntity.java:L35-L49, NamedEntity.java:L30-L35, Person.java:L28-L39).",
+    "kind": "sentence"
+  },
+  {
+    "id": 53,
+    "claim": "```plantuml\n@startuml\nclass BaseEntity { Integer id }\nclass NamedEntity { String name }\nclass Person { String firstName; String lastName }\nBaseEntity <|-- NamedEntity\nBaseEntity <|-- Person\nNamedEntity <|-- Pet\nNamedEntity <|-- PetType\nNamedEntity <|-- Specialty\nPerson <|-- Owner\nPerson <|-- Vet\nBaseEntity <|-- Visit\n@enduml\n```",
+    "kind": "code"
+  },
+  {
+    "id": 54,
+    "claim": "| Identity superclass | Integer getId(), void setId(Integer id), boolean isNew(); new means null ID | BaseEntity.java:L39-L49 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 55,
+    "claim": "| Named superclass | String getName(), void setName(String name), String toString(); string form substitutes \"<null>\" for null | NamedEntity.java:L37-L49 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 56,
+    "claim": "| Person superclass | String getFirstName(), void setFirstName(String firstName), String getLastName(), void setLastName(String lastName) | Person.java:L41-L55 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 57,
+    "claim": "These types depend on Jakarta Persistence and Jakarta Validation, not on controllers or repositories.",
+    "kind": "sentence"
+  },
+  {
+    "id": 58,
+    "claim": "Business entities inherit them, keeping shared fields independent of individual request workflows (BaseEntity.java:L18-L33, Person.java:L18-L29).",
+    "kind": "sentence"
+  },
+  {
+    "id": 59,
+    "claim": "Person first and last names must be nonblank and at most 30 characters long.",
+    "kind": "sentence"
+  },
+  {
+    "id": 60,
+    "claim": "The named superclass requires a nonblank name, while pet-specific maximum length validation lives in the owner package (Person.java:L31-L39, NamedEntity.java:L33-L35, PetValidator.java:L34-L48).",
+    "kind": "sentence"
+  },
+  {
+    "id": 61,
+    "claim": "Check the new-object contract before writing persistence-dependent logic.",
+    "kind": "sentence"
+  },
+  {
+    "id": 62,
+    "claim": "The implementation of BaseEntity.isNew is a null-ID test; setting a name alone does not persist an entity.",
+    "kind": "sentence"
+  },
+  {
+    "id": 63,
+    "claim": "```java\nclass EntityStateExample {\n    boolean isUnsaved() {\n        NamedEntity entity = new NamedEntity();\n        entity.setName(\"cat\");\n        return entity.isNew();\n    }\n}\n```",
+    "kind": "code"
+  },
+  {
+    "id": 64,
+    "claim": "The org.springframework.samples.petclinic.owner package owns owner lookup, owner updates, pet editing and visit booking.",
+    "kind": "sentence"
+  },
+  {
+    "id": 65,
+    "claim": "Owner, Pet, PetType and Visit model the data used by these workflows.",
+    "kind": "sentence"
+  },
+  {
+    "id": 66,
+    "claim": "Controllers are package-private Spring components with constructor-injected repositories, while entities, repository interfaces, the formatter and validator form the public Java surface.",
+    "kind": "sentence"
+  },
+  {
+    "id": 67,
+    "claim": "The controllers save pet and visit changes through the owner aggregate instead of dedicated pet or visit repositories (OwnerController.java:L48-L57, PetController.java:L47-L60, VisitController.java:L97-L111).",
+    "kind": "sentence"
+  },
+  {
+    "id": 68,
+    "claim": "The owner-to-pets and pet-to-visits associations use eager fetching and cascade all operations.",
+    "kind": "sentence"
+  },
+  {
+    "id": 69,
+    "claim": "Pet names sort within an owner, and visit dates sort ascending within a pet (Owner.java:L67-L70, Pet.java:L56-L59).",
+    "kind": "sentence"
+  },
+  {
+    "id": 70,
+    "claim": "```plantuml\n@startuml\nactor Browser\nparticipant PetController\nparticipant PetValidator\nparticipant OwnerRepository\ndatabase SQL\nBrowser -> PetController : POST /owners/{ownerId}/pets/new\nPetController -> OwnerRepository : findById(ownerId)\nPetController -> PetValidator : validate(pet, errors)\nPetController -> PetController : check duplicate name and birth date\nalt validation errors\n  PetController --> Browser : pets/createOrUpdatePetForm\nelse valid\n  PetController -> OwnerRepository : saveAndFlush(owner)\n  OwnerRepository -> SQL : persist aggregate\n  alt unique_owner_pet_name violation\n    PetController --> Browser : form with duplicate name error\n  else saved\n    PetController --> Browser : redirect to owner details\n  end\nend\n@enduml\n```",
+    "kind": "code"
+  },
+  {
+    "id": 71,
+    "claim": "| Page<Owner> findByLastNameStartingWith(String lastName, Pageable pageable) | Prefix search with Spring Data pagination | OwnerRepository.java:L36-L45 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 72,
+    "claim": "| Optional<Owner> findById(Integer id) | Empty result when no owner exists | OwnerRepository.java:L47-L60 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 73,
+    "claim": "| List<PetType> findPetTypes() | Returns types ordered by name; interface also inherits JPA operations | PetTypeRepository.java:L30-L37 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 74,
+    "claim": "| PetTypeFormatter(PetTypeRepository types) | Injects the type lookup repository | PetTypeFormatter.java:L36-L43 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 75,
+    "claim": "| String print(PetType petType, Locale locale) | Returns the type name or \"<null>\" | PetTypeFormatter.java:L45-L49 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 76,
+    "claim": "| PetType parse(String text, Locale locale) | Exact name match; throws ParseException if absent | PetTypeFormatter.java:L51-L60 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 77,
+    "claim": "| void validate(Object obj, Errors errors) | Adds field errors for a pet; boolean supports(Class<?> clazz) accepts pet-compatible classes | PetValidator.java:L38-L67 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 78,
+    "claim": "| Owner contact properties | String getter/setter pairs for address, city and telephone | Owner.java:L72-L94 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 79,
+    "claim": "| List<Pet> getPets(), void addPet(Pet pet) | Returns the backing list; ignores null, repeated object and repeated persisted ID additions | Owner.java:L96-L113 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 80,
+    "claim": "| Pet getPet(String name), Pet getPet(Integer id), Pet getPet(String name, boolean ignoreNew) | Returns a matching pet or null; name match ignores case; the flag can exclude unsaved pets | Owner.java:L120-L157 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 81,
+    "claim": "| String toString(), void addVisit(Integer petId, Visit visit) | String form includes owner details; visit attachment asserts nonnull identifiers, visit and matching pet | Owner.java:L159-L186 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 82,
+    "claim": "| Pet properties and visits | LocalDate getBirthDate()/void setBirthDate(LocalDate birthDate), PetType getType()/void setType(PetType type), Collection<Visit> getVisits(), void addVisit(Visit visit) | Pet.java:L61-L83 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 83,
+    "claim": "| Visit constructor and properties | Visit() defaults to tomorrow; LocalDate getDate()/void setDate(LocalDate date) and String getDescription()/void setDescription(String description) | Visit.java:L50-L68 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 84,
+    "claim": "These HTTP routes are MVC form/view interfaces, not a JSON CRUD API.",
+    "kind": "sentence"
+  },
+  {
+    "id": 85,
+    "claim": "Successful writes redirect to owner details, while field errors normally return the corresponding form view (OwnerController.java:L77-L87, PetController.java:L107-L137).",
+    "kind": "sentence"
+  },
+  {
+    "id": 86,
+    "claim": "| GET/POST /owners/new | New-owner form; POST binds validated owner fields | OwnerController.java:L72-L87 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 87,
+    "claim": "| GET /owners/find | Returns owners/findOwners | OwnerController.java:L89-L92 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 88,
+    "claim": "| GET /owners | lastName prefix and page (default 1); find form, detail redirect or owners/ownersList | OwnerController.java:L94-L145 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 89,
+    "claim": "| GET/POST /owners/{ownerId}/edit | Owner edit form; validated save or ID mismatch handling | OwnerController.java:L148-L171 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 90,
+    "claim": "| GET /owners/{ownerId} | ModelAndView for owners/ownerDetails; absent owner throws IllegalArgumentException | OwnerController.java:L178-L185 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 91,
+    "claim": "| GET/POST /owners/{ownerId}/pets/new | Pet form; POST accepts name, birthDate and type | PetController.java:L48-L49, PetController.java:L100-L137 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 92,
+    "claim": "| GET/POST /owners/{ownerId}/pets/{petId}/edit | Pet edit form and aggregate save | PetController.java:L139-L199 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 93,
+    "claim": "| GET/POST /owners/{ownerId}/pets/{petId}/visits/new | Visit form and booking with date and description | VisitController.java:L90-L111 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 94,
+    "claim": "Owner search trims surrounding whitespace and treats an omitted last name as an empty prefix.",
+    "kind": "sentence"
+  },
+  {
+    "id": 95,
+    "claim": "It uses five records per page, redirects invalid pages to page 1, reports no match on the search form, and redirects directly when exactly one owner matches (OwnerController.java:L94-L145).",
+    "kind": "sentence"
+  },
+  {
+    "id": 96,
+    "claim": "The package uses the shared model, Spring MVC binding/validation and Spring Data JPA.",
+    "kind": "sentence"
+  },
+  {
+    "id": 97,
+    "claim": "PetTypeFormatter converts form type names through PetTypeRepository, while the pet controller installs PetValidator explicitly (PetController.java:L94-L98).",
+    "kind": "sentence"
+  },
+  {
+    "id": 98,
+    "claim": "Owners require nonblank address, city and telephone, with maximum address length 255, city length 80 and exactly ten telephone digits.",
+    "kind": "sentence"
+  },
+  {
+    "id": 99,
+    "claim": "All three controllers block binding of id and nested .id, so request forms cannot freely overwrite aggregate identifiers (Owner.java:L52-L65, OwnerController.java:L59-L62, PetController.java:L89-L98, VisitController.java:L51-L54).",
+    "kind": "sentence"
+  },
+  {
+    "id": 100,
+    "claim": "Pet validation requires a nonblank name of at most 30 characters, a type for new pets and a birth date.",
+    "kind": "sentence"
+  },
+  {
+    "id": 101,
+    "claim": "The controller additionally rejects future birth dates and duplicate names within an owner, then catches only integrity failures whose message identifies uniqueownerpetname; unrelated integrity failures propagate (PetValidator.java:L38-L59, PetController.java:L107-L136, PetController.java:L144-L205).",
+    "kind": "sentence"
+  },
+  {
+    "id": 102,
+    "claim": "Visit descriptions must be nonblank and no longer than 255 characters.",
+    "kind": "sentence"
+  },
+  {
+    "id": 103,
+    "claim": "The constructor and form minimum date use tomorrow, and the POST handler rejects a nonnull date that is today or earlier; the date field itself has no @NotNull annotation, so this is not a blanket guarantee that every missing-date case is rejected (Visit.java:L39-L52, VisitController.java:L83-L111).",
+    "kind": "sentence"
+  },
+  {
+    "id": 104,
+    "claim": "Open /owners/find, submit a last-name prefix, then use owner details to add or edit a pet.",
+    "kind": "sentence"
+  },
+  {
+    "id": 105,
+    "claim": "The details template links directly to pet editing and visit booking, so those flows retain the owner context (ownerDetails.html:L36-L39, ownerDetails.html:L71-L74).",
+    "kind": "sentence"
+  },
+  {
+    "id": 106,
+    "claim": "The example below illustrates the in-memory attachment API, not a database write.",
+    "kind": "sentence"
+  },
+  {
+    "id": 107,
+    "claim": "It uses Owner.addPet and Pet.setBirthDate; a request must also supply a valid type and save the owner to persist a new pet.",
+    "kind": "sentence"
+  },
+  {
+    "id": 108,
+    "claim": "```java\nclass PetAttachmentExample {\n    void attach(Owner owner) {\n        Pet pet = new Pet();\n        pet.setName(\"Milo\");\n        pet.setBirthDate(java.time.LocalDate.of(2020, 1, 1));\n        owner.addPet(pet);\n    }\n}\n```",
+    "kind": "code"
+  },
+  {
+    "id": 109,
+    "claim": "The org.springframework.samples.petclinic.vet package provides veterinarian listing rather than editing workflows.",
+    "kind": "sentence"
+  },
+  {
+    "id": 110,
+    "claim": "Vet, Specialty, Vets and VetRepository supply the records, response wrapper and read access.",
+    "kind": "sentence"
+  },
+  {
+    "id": 111,
+    "claim": "The package-private VetController supports a paginated HTML directory and a response-body list.",
+    "kind": "sentence"
+  },
+  {
+    "id": 112,
+    "claim": "The entity eagerly fetches its many-to-many specialties through vetspecialties and returns them sorted by name (Vet.java:L47-L64).",
+    "kind": "sentence"
+  },
+  {
+    "id": 113,
+    "claim": "```plantuml\n@startuml\nclass VetController\ninterface VetRepository\nclass Vet\nclass Specialty\nclass Vets\nVetController --> VetRepository\nVetController --> Vets : wraps body response\nVets o-- \"*\" Vet\nVet \"*\" -- \"*\" Specialty : vet_specialties\n@enduml\n```",
+    "kind": "code"
+  },
+  {
+    "id": 114,
+    "claim": "| Collection<Vet> findAll() throws DataAccessException | Read-only transaction, cached as vets | VetRepository.java:L44-L46 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 115,
+    "claim": "| Page<Vet> findAll(Pageable pageable) throws DataAccessException | Same read-only/cache annotations, paginated output | VetRepository.java:L54-L56 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 116,
+    "claim": "| List<Specialty> getSpecialties() | Sorted list; internal set access remains protected | Vet.java:L52-L64 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 117,
+    "claim": "| int getNrOfSpecialties(), void addSpecialty(Specialty specialty) | Count or extend the specialty set | Vet.java:L66-L72 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 118,
+    "claim": "| List<Vet> getVetList() | Lazily initializes and returns the wrapper's list | Vets.java:L30-L41 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 119,
+    "claim": "| GET /vets.html?page=1 | Five items per page; invalid page redirects to page 1; view vets/vetList | VetController.java:L45-L69 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 120,
+    "claim": "| GET /vets | Response body of wrapper type, containing the complete repository list | VetController.java:L72-L79 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 121,
+    "claim": "The directory uses shared person/named superclasses and Spring Data's repository abstraction.",
+    "kind": "sentence"
+  },
+  {
+    "id": 122,
+    "claim": "Its methods explicitly declare read-only transactions and cache use, making caching a repository concern rather than controller-owned state (Vet.java:L24-L45, VetRepository.java:L18-L56).",
+    "kind": "sentence"
+  },
+  {
+    "id": 123,
+    "claim": "The repository names the cache vets, and the system package enables caching and supplies a JCache customizer for that name.",
+    "kind": "sentence"
+  },
+  {
+    "id": 124,
+    "claim": "The dependency list includes Caffeine, but the customizer does not specify a size limit, expiry policy or distributed cache (CacheConfiguration.java:L31-L50, pom.xml:L81-L85).",
+    "kind": "sentence"
+  },
+  {
+    "id": 125,
+    "claim": "Browse /vets.html for the human-facing list, or request /vets with JSON content negotiation for the wrapper response.",
+    "kind": "sentence"
+  },
+  {
+    "id": 126,
+    "claim": "These paths share repository data but differ in pagination and rendering (VetController.java:L45-L79).",
+    "kind": "sentence"
+  },
+  {
+    "id": 127,
+    "claim": "```bash\n# Replace HOST with the running application's base address.\ncurl -H 'Accept: application/json' \"$HOST/vets\"\ncurl \"$HOST/vets.html?page=1\"\n```",
+    "kind": "code"
+  },
+  {
+    "id": 128,
+    "claim": "The org.springframework.samples.petclinic.system package groups cross-cutting web behavior.",
+    "kind": "sentence"
+  },
+  {
+    "id": 129,
+    "claim": "WebConfiguration manages locale selection, while CacheConfiguration, WelcomeController and CrashController handle caching and demonstration routes.",
+    "kind": "sentence"
+  },
+  {
+    "id": 130,
+    "claim": "The locale resolver stores the chosen locale in the HTTP session and defaults to English.",
+    "kind": "sentence"
+  },
+  {
+    "id": 131,
+    "claim": "A locale-change interceptor watches the lang request parameter, allowing translated pages without separate locale-specific routes (WebConfiguration.java:L32-L58).",
+    "kind": "sentence"
+  },
+  {
+    "id": 132,
+    "claim": "```plantuml\n@startuml\nstart\n:Receive request;\nif (lang parameter supplied?) then (yes)\n  :LocaleChangeInterceptor updates session locale;\nendif\n:Resolve session locale, default English;\n:Dispatch MVC handler;\n:Render view using messages/messages;\nstop\n@enduml\n```",
+    "kind": "code"
+  },
+  {
+    "id": 133,
+    "claim": "| LocaleResolver localeResolver() | Creates an English-default session resolver | WebConfiguration.java:L32-L37 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 134,
+    "claim": "| LocaleChangeInterceptor localeChangeInterceptor() | Creates an interceptor for lang | WebConfiguration.java:L44-L49 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 135,
+    "claim": "| void addInterceptors(InterceptorRegistry registry) | Registers the locale-change interceptor | WebConfiguration.java:L55-L58 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 136,
+    "claim": "| JCacheManagerCustomizer petclinicCacheConfigurationCustomizer() | Bean method on package-private cache configuration; creates vets with statistics enabled | CacheConfiguration.java:L35-L50 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 137,
+    "claim": "| GET / | String welcome() returns welcome view | WelcomeController.java:L25-L28 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 138,
+    "claim": "| GET /oups | String triggerException() deliberately throws a runtime exception | CrashController.java:L31-L35 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 139,
+    "claim": "Locale support uses Spring MVC's resolver, interceptor and configuration APIs.",
+    "kind": "sentence"
+  },
+  {
+    "id": 140,
+    "claim": "Cache support uses Spring Cache and the JCache API; the configuration class explains that provider-specific mechanisms must supply meaningful limits such as size (WebConfiguration.java:L3-L11, CacheConfiguration.java:L40-L50).",
+    "kind": "sentence"
+  },
+  {
+    "id": 141,
+    "claim": "Message bundles use the basename messages/messages, and Spring logging defaults to INFO.",
+    "kind": "sentence"
+  },
+  {
+    "id": 142,
+    "claim": "The property file also exposes all Actuator web endpoints with an explicit development/testing warning, so this exposure is not a production-ready default (application.properties:L15-L26).",
+    "kind": "sentence"
+  },
+  {
+    "id": 143,
+    "claim": "Open /?lang=de to switch the session to German, or use /?lang=es for Spanish.",
+    "kind": "sentence"
+  },
+  {
+    "id": 144,
+    "claim": "Visit /oups only when checking the demonstration error flow; its exception is intentional rather than evidence of a database failure (WebConfiguration.java:L39-L58, CrashController.java:L21-L35).",
+    "kind": "sentence"
+  },
+  {
+    "id": 145,
+    "claim": "The base property file selects H2 scripts, disables Hibernate DDL generation and disables Open EntityManager in View.",
+    "kind": "sentence"
+  },
+  {
+    "id": 146,
+    "claim": "It also applies snake-case physical naming and a batch fetch size of 16, so SQL initialization and entity mappings must stay aligned (application.properties:L1-L13).",
+    "kind": "sentence"
+  },
+  {
+    "id": 147,
+    "claim": "| Default H2 | No explicit datasource URL in the base file | No explicit credentials in the base file | application.properties:L1-L13 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 148,
+    "claim": "| mysql | MYSQLURL, default jdbc:mysql://localhost/petclinic | MYSQLUSER / MYSQLPASS, both default petclinic | application-mysql.properties:L1-L7 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 149,
+    "claim": "| postgres | POSTGRESURL, default jdbc:postgresql://localhost/petclinic | POSTGRESUSER / POSTGRESPASS, both default petclinic | application-postgres.properties:L1-L7 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 150,
+    "claim": "For PostgreSQL development, start only its Compose service and activate the matching Spring profile.",
+    "kind": "sentence"
+  },
+  {
+    "id": 151,
+    "claim": "The image and credentials below come from docker-compose.yml:L14-L21; the application override variables above are distinct from container-side settings such as POSTGRESPASSWORD.",
+    "kind": "sentence"
+  },
+  {
+    "id": 152,
+    "claim": "```powershell\ndocker compose up -d postgres\n$env:SPRING_PROFILES_ACTIVE = 'postgres'\n$env:POSTGRES_USER = 'petclinic'\n$env:POSTGRES_PASS = 'petclinic'\n.\\mvnw.cmd spring-boot:run\n```",
+    "kind": "code"
+  },
+  {
+    "id": 153,
+    "claim": "For MySQL, start the mysql Compose service and activate mysql instead.",
+    "kind": "sentence"
+  },
+  {
+    "id": 154,
+    "claim": "Compose declares mysql:9.7 on port 3306 and postgres:18.4 on port 5432; these are checked-in image tags, not a guarantee of availability in a particular registry or environment (docker-compose.yml:L1-L21).",
+    "kind": "sentence"
+  },
+  {
+    "id": 155,
+    "claim": "The H2 schema drops its tables before recreating them, so its initialization is unsuitable for preserving data across restarts.",
+    "kind": "sentence"
+  },
+  {
+    "id": 156,
+    "claim": "External profiles force SQL initialization with spring.sql.init.mode=always; inspect the selected scripts before connecting this demonstration to a database with valuable data (schema.sql:L1-L7, application-mysql.properties:L6-L7, application-postgres.properties:L6-L7).",
+    "kind": "sentence"
+  },
+  {
+    "id": 157,
+    "claim": "```plantuml\n@startuml\nentity owners\nentity pets\nentity types\nentity visits\nentity vets\nentity specialties\nentity vet_specialties\nowners ||--o{ pets : owner_id\ntypes ||--o{ pets : type_id\npets ||--o{ visits : pet_id\nvets ||--o{ vet_specialties : vet_id\nspecialties ||--o{ vet_specialties : specialty_id\nnote right of pets\n  UNIQUE(owner_id, name)\nend note\n@enduml\n```",
+    "kind": "code"
+  },
+  {
+    "id": 158,
+    "claim": "The diagram summarizes the H2 schema's foreign-key structure rather than nullable-column rules.",
+    "kind": "sentence"
+  },
+  {
+    "id": 159,
+    "claim": "The uniqueownerpetname constraint protects concurrent writes, complementing the controller's pre-save duplicate check (schema.sql:L23-L28, schema.sql:L46-L65, PetController.java:L124-L133).",
+    "kind": "sentence"
+  },
+  {
+    "id": 160,
+    "claim": "Thymeleaf composes pages through the shared layout, which includes navigation, Font Awesome, compiled clinic CSS and Bootstrap JavaScript.",
+    "kind": "sentence"
+  },
+  {
+    "id": 161,
+    "claim": "The owner details page renders owner contact fields, pets and their visits, then links to contextual edit and booking forms (layout.html:L3-L14, layout.html:L39-L84, ownerDetails.html:L17-L74).",
+    "kind": "sentence"
+  },
+  {
+    "id": 162,
+    "claim": "| Find an owner | /owners/find, then /owners?lastName=... | Search errors, paginated results or a single-owner redirect |",
+    "kind": "table_row"
+  },
+  {
+    "id": 163,
+    "claim": "| Create an owner | /owners/new | Validated form and owner detail redirect |",
+    "kind": "table_row"
+  },
+  {
+    "id": 164,
+    "claim": "| Add a pet | Owner detail link to /owners/{ownerId}/pets/new | Name/type/date checks and owner aggregate save |",
+    "kind": "table_row"
+  },
+  {
+    "id": 165,
+    "claim": "| Book a visit | Pet link to /owners/{ownerId}/pets/{petId}/visits/new | Description/date checks and owner aggregate save |",
+    "kind": "table_row"
+  },
+  {
+    "id": 166,
+    "claim": "| Browse veterinarians | /vets.html | Paginated read-only directory |",
+    "kind": "table_row"
+  },
+  {
+    "id": 167,
+    "claim": "Successful form submissions use redirects and flash messages, which separates the write from the subsequent detail-page request.",
+    "kind": "sentence"
+  },
+  {
+    "id": 168,
+    "claim": "Owner details displays both success and error attributes, while validation failures remain associated with the form (OwnerController.java:L77-L86, ownerDetails.html:L9-L15).",
+    "kind": "sentence"
+  },
+  {
+    "id": 169,
+    "claim": "Use the Maven css profile when regenerating styles from SCSS rather than editing generated CSS alone.",
+    "kind": "sentence"
+  },
+  {
+    "id": 170,
+    "claim": "It unpacks Bootstrap assets and compiles the stylesheet sources into the static CSS directory (pom.xml:L323-L367).",
+    "kind": "sentence"
+  },
+  {
+    "id": 171,
+    "claim": "```powershell\n.\\mvnw.cmd -Pcss generate-resources\n```",
+    "kind": "code"
+  },
+  {
+    "id": 172,
+    "claim": "The test tree covers MVC slices, repository persistence and full application requests rather than a production service layer.",
+    "kind": "sentence"
+  },
+  {
+    "id": 173,
+    "claim": "Despite its name, ClinicServiceTests is a JPA test using repository operations, not evidence of a main-source clinic service implementation.",
+    "kind": "sentence"
+  },
+  {
+    "id": 174,
+    "claim": "| MVC controllers | Form rendering, owner search, validation, redirects and pagination | OwnerControllerTests.java:L106-L235, VetControllerTests.java:L84-L104 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 175,
+    "claim": "| Formatter and validator | Pet-type printing/parsing and required/length field rules | PetTypeFormatterTests.java:L55-L71, PetValidatorTests.java:L65-L126 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 176,
+    "claim": "| JPA | Owner/pet/visit writes, reads and duplicate-name constraint behavior | ClinicServiceTests.java:L89-L281 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 177,
+    "claim": "| Concurrent requests | Two simultaneous submissions for the same owner's pet name | PetClinicConcurrencyTests.java:L40-L80 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 178,
+    "claim": "| MySQL integration | Random-port application, MySQL Testcontainer, service connection | MySqlIntegrationTests.java:L41-L71 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 179,
+    "claim": "| PostgreSQL integration | postgres profile with Docker Compose and repeated cached reads | PostgresIntegrationTests.java:L51-L91 |",
+    "kind": "table_row"
+  },
+  {
+    "id": 180,
+    "claim": "MySQL integration disables itself without Docker and is excluded in native-image and AOT modes.",
+    "kind": "sentence"
+  },
+  {
+    "id": 181,
+    "claim": "PostgreSQL integration assumes Docker availability and is disabled in native images, so a green run without Docker does not establish external-database coverage (MySqlIntegrationTests.java:L41-L45, PostgresIntegrationTests.java:L51-L69).",
+    "kind": "sentence"
+  },
+  {
+    "id": 182,
+    "claim": "Run the full Maven verification command to match its CI job, or Gradle build to match the alternative CI path.",
+    "kind": "sentence"
+  },
+  {
+    "id": 183,
+    "claim": "Maven binds Spring Java Format validation and NoHTTP checks to validation, and JaCoCo reporting to prepare-package (maven-build.yml:L27-L28, gradle-build.yml:L29-L30, pom.xml:L205-L249, pom.xml:L276-L293).",
+    "kind": "sentence"
+  },
+  {
+    "id": 184,
+    "claim": "```powershell\n.\\mvnw.cmd verify\n# Alternative complete build:\n.\\gradlew.bat build\n# Focused MVC test:\n.\\mvnw.cmd '-Dtest=OwnerControllerTests' test\n```",
+    "kind": "code"
+  },
+  {
+    "id": 185,
+    "claim": "The Kubernetes application manifest uses a single replica, a NodePort service mapping port 80 to container port 8080, and the external image dsyer/petclinic.",
+    "kind": "sentence"
+  },
+  {
+    "id": 186,
+    "claim": "It activates postgres, mounts the demo-db binding secret and configures /livez and /readyz probes; applying it does not build an image from this checkout (petclinic.yml:L1-L64).",
+    "kind": "sentence"
+  },
+  {
+    "id": 187,
+    "claim": "The database manifest defines a PostgreSQL service, deployment and binding secret with demonstration credentials.",
+    "kind": "sentence"
+  },
+  {
+    "id": 188,
+    "claim": "The cluster workflow applies the manifests and waits for both workloads, but the source alone does not establish that this environment can pull the images or resolve the binding (db.yml:L1-L80, deploy-and-test-cluster.yml:L23-L29).",
+    "kind": "sentence"
+  },
+  {
+    "id": 189,
+    "claim": "Apply the checked-in examples only to an appropriate test cluster.",
+    "kind": "sentence"
+  },
+  {
+    "id": 190,
+    "claim": "These commands reproduce the deployment and readiness checks in the workflow:",
+    "kind": "sentence"
+  },
+  {
+    "id": 191,
+    "claim": "```bash\nkubectl apply -f k8s/\nkubectl wait --for=condition=ready pod -l app=demo-db --timeout=180s\nkubectl wait --for=condition=ready pod -l app=petclinic --timeout=180s\n```",
+    "kind": "code"
+  },
+  {
+    "id": 192,
+    "claim": "| Java requirement error | Check the active JVM against declared Java 17 and the enforcer rule (pom.xml:L185-L203) |",
+    "kind": "table_row"
+  },
+  {
+    "id": 193,
+    "claim": "| External DB connection fails | Check active profile, URL and application credential variables against the profile file and Compose ports (application-postgres.properties:L1-L7, docker-compose.yml:L1-L21) |",
+    "kind": "table_row"
+  },
+  {
+    "id": 194,
+    "claim": "| Owner or pet cannot be loaded | Check identifiers and ownership; model loaders throw IllegalArgumentException for missing records (VisitController.java:L63-L74) |",
+    "kind": "table_row"
+  },
+  {
+    "id": 195,
+    "claim": "| Pet name already exists | Choose a different name for that owner; pre-save checks and the named database constraint both enforce uniqueness (PetController.java:L107-L133) |",
+    "kind": "table_row"
+  },
+  {
+    "id": 196,
+    "claim": "| Pet type cannot be parsed | Submit an existing type name; formatter matching is exact and throws on unknown text (PetTypeFormatter.java:L51-L59) |",
+    "kind": "table_row"
+  },
+  {
+    "id": 197,
+    "claim": "| Visit form rejects date | Choose a date after today; the controller rejects current/past dates (VisitController.java:L97-L105) |",
+    "kind": "table_row"
+  },
+  {
+    "id": 198,
+    "claim": "| Deliberate exception at /oups | This is the error demonstration, not a health endpoint (CrashController.java:L31-L35) |",
+    "kind": "table_row"
+  },
+  {
+    "id": 199,
+    "claim": "| Cache growth needs control | Check provider configuration; the JCache helper enables statistics but sets no size bound (CacheConfiguration.java:L40-L50) |",
+    "kind": "table_row"
+  },
+  {
+    "id": 200,
+    "claim": "Do not treat the demonstration's management exposure and sample database passwords as production security settings.",
+    "kind": "sentence"
+  },
+  {
+    "id": 201,
+    "claim": "The base properties explicitly warn about exposing every Actuator endpoint, and Compose uses development credentials including an empty MySQL root password (application.properties:L18-L21, docker-compose.yml:L6-L11).",
+    "kind": "sentence"
+  },
+  {
+    "id": 202,
+    "claim": "For framework API context, consult the repository-linked Spring Data query method reference.",
+    "kind": "sentence"
+  },
+  {
+    "id": 203,
+    "claim": "The project license is Apache License 2.0, as declared in pom.xml:L315-L319.",
+    "kind": "sentence"
+  }
+]

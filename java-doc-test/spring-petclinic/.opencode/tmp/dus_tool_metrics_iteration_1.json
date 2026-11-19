@@ -1,0 +1,713 @@
+{
+  "titles_stats": [
+    {
+      "title_length": 4
+    },
+    {
+      "title_length": 3
+    },
+    {
+      "title_length": 6
+    },
+    {
+      "title_length": 4
+    },
+    {
+      "title_length": 5
+    },
+    {
+      "title_length": 1
+    },
+    {
+      "title_length": 1
+    },
+    {
+      "title_length": 2
+    },
+    {
+      "title_length": 1
+    },
+    {
+      "title_length": 1
+    },
+    {
+      "title_length": 2
+    },
+    {
+      "title_length": 5
+    },
+    {
+      "title_length": 1
+    },
+    {
+      "title_length": 1
+    },
+    {
+      "title_length": 2
+    },
+    {
+      "title_length": 1
+    },
+    {
+      "title_length": 1
+    },
+    {
+      "title_length": 2
+    },
+    {
+      "title_length": 6
+    },
+    {
+      "title_length": 1
+    },
+    {
+      "title_length": 1
+    },
+    {
+      "title_length": 2
+    },
+    {
+      "title_length": 1
+    },
+    {
+      "title_length": 1
+    },
+    {
+      "title_length": 2
+    },
+    {
+      "title_length": 5
+    },
+    {
+      "title_length": 1
+    },
+    {
+      "title_length": 1
+    },
+    {
+      "title_length": 2
+    },
+    {
+      "title_length": 1
+    },
+    {
+      "title_length": 1
+    },
+    {
+      "title_length": 2
+    },
+    {
+      "title_length": 10
+    },
+    {
+      "title_length": 6
+    },
+    {
+      "title_length": 1
+    },
+    {
+      "title_length": 1
+    },
+    {
+      "title_length": 2
+    },
+    {
+      "title_length": 1
+    },
+    {
+      "title_length": 1
+    },
+    {
+      "title_length": 2
+    },
+    {
+      "title_length": 5
+    },
+    {
+      "title_length": 6
+    },
+    {
+      "title_length": 5
+    },
+    {
+      "title_length": 4
+    },
+    {
+      "title_length": 4
+    },
+    {
+      "title_length": 5
+    }
+  ],
+  "texts_stats": [
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    },
+    {
+      "ratio": 0.0
+    }
+  ],
+  "paragraphs_stats": [
+    {
+      "paragraph_flesch_reading_ease": 2.670000000000016,
+      "avg_sentences_len": 21.5,
+      "sentences_count": 2,
+      "count_of_long_sents": 0,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 36.51000000000002,
+      "avg_sentences_len": 23.0,
+      "sentences_count": 2,
+      "count_of_long_sents": 0,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 56.1296428571429,
+      "avg_sentences_len": 22.5,
+      "sentences_count": 2,
+      "count_of_long_sents": 0,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 50.66500000000002,
+      "avg_sentences_len": 9.0,
+      "sentences_count": 1,
+      "count_of_long_sents": 0,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 53.430000000000035,
+      "avg_sentences_len": 23.0,
+      "sentences_count": 2,
+      "count_of_long_sents": 0,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 10.564999999999998,
+      "avg_sentences_len": 12.0,
+      "sentences_count": 2,
+      "count_of_long_sents": 0,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 20.79916666666668,
+      "avg_sentences_len": 18.0,
+      "sentences_count": 2,
+      "count_of_long_sents": 0,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 36.465833333333364,
+      "avg_sentences_len": 18.5,
+      "sentences_count": 2,
+      "count_of_long_sents": 0,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 61.890000000000015,
+      "avg_sentences_len": 31.0,
+      "sentences_count": 2,
+      "count_of_long_sents": 1,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 50.130000000000024,
+      "avg_sentences_len": 16.5,
+      "sentences_count": 2,
+      "count_of_long_sents": 0,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 26.470000000000027,
+      "avg_sentences_len": 13.5,
+      "sentences_count": 2,
+      "count_of_long_sents": 0,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 52.57714285714289,
+      "avg_sentences_len": 33.5,
+      "sentences_count": 2,
+      "count_of_long_sents": 1,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 21.18615384615387,
+      "avg_sentences_len": 21.5,
+      "sentences_count": 2,
+      "count_of_long_sents": 0,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 60.10895161290327,
+      "avg_sentences_len": 27.5,
+      "sentences_count": 2,
+      "count_of_long_sents": 1,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 55.265833333333376,
+      "avg_sentences_len": 17.0,
+      "sentences_count": 2,
+      "count_of_long_sents": 0,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 64.22999999999999,
+      "avg_sentences_len": 15.5,
+      "sentences_count": 2,
+      "count_of_long_sents": 0,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 20.954329268292696,
+      "avg_sentences_len": 33.5,
+      "sentences_count": 2,
+      "count_of_long_sents": 1,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 56.25000000000003,
+      "avg_sentences_len": 25.0,
+      "sentences_count": 2,
+      "count_of_long_sents": 0,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 62.70357142857142,
+      "avg_sentences_len": 23.0,
+      "sentences_count": 2,
+      "count_of_long_sents": 0,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 64.28603658536586,
+      "avg_sentences_len": 27.0,
+      "sentences_count": 2,
+      "count_of_long_sents": 1,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 26.446428571428584,
+      "avg_sentences_len": 20.0,
+      "sentences_count": 2,
+      "count_of_long_sents": 0,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 55.4412837837838,
+      "avg_sentences_len": 35.5,
+      "sentences_count": 2,
+      "count_of_long_sents": 1,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 27.95750000000001,
+      "avg_sentences_len": 35.0,
+      "sentences_count": 2,
+      "count_of_long_sents": 1,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 48.66423076923081,
+      "avg_sentences_len": 36.5,
+      "sentences_count": 2,
+      "count_of_long_sents": 1,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 68.21535714285717,
+      "avg_sentences_len": 28.0,
+      "sentences_count": 2,
+      "count_of_long_sents": 0,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 64.4693181818182,
+      "avg_sentences_len": 20.0,
+      "sentences_count": 2,
+      "count_of_long_sents": 0,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 38.00636363636366,
+      "avg_sentences_len": 14.0,
+      "sentences_count": 2,
+      "count_of_long_sents": 0,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 41.005725806451636,
+      "avg_sentences_len": 22.0,
+      "sentences_count": 2,
+      "count_of_long_sents": 0,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 31.97,
+      "avg_sentences_len": 26.0,
+      "sentences_count": 2,
+      "count_of_long_sents": 1,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 50.38096153846158,
+      "avg_sentences_len": 28.5,
+      "sentences_count": 2,
+      "count_of_long_sents": 0,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 45.86583333333337,
+      "avg_sentences_len": 20.0,
+      "sentences_count": 2,
+      "count_of_long_sents": 0,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 6.834642857142882,
+      "avg_sentences_len": 13.5,
+      "sentences_count": 2,
+      "count_of_long_sents": 0,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 37.25750000000002,
+      "avg_sentences_len": 22.0,
+      "sentences_count": 2,
+      "count_of_long_sents": 0,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 40.2858823529412,
+      "avg_sentences_len": 26.5,
+      "sentences_count": 2,
+      "count_of_long_sents": 1,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 37.149391891891895,
+      "avg_sentences_len": 25.5,
+      "sentences_count": 2,
+      "count_of_long_sents": 0,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 58.4075,
+      "avg_sentences_len": 27.0,
+      "sentences_count": 2,
+      "count_of_long_sents": 0,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 45.06578947368425,
+      "avg_sentences_len": 26.0,
+      "sentences_count": 2,
+      "count_of_long_sents": 0,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 38.16500000000002,
+      "avg_sentences_len": 23.5,
+      "sentences_count": 2,
+      "count_of_long_sents": 0,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 54.61500000000001,
+      "avg_sentences_len": 27.0,
+      "sentences_count": 2,
+      "count_of_long_sents": 1,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 27.144573170731718,
+      "avg_sentences_len": 34.5,
+      "sentences_count": 2,
+      "count_of_long_sents": 1,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 37.455384615384645,
+      "avg_sentences_len": 27.0,
+      "sentences_count": 2,
+      "count_of_long_sents": 1,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 53.97105263157897,
+      "avg_sentences_len": 32.0,
+      "sentences_count": 2,
+      "count_of_long_sents": 1,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 37.79764705882354,
+      "avg_sentences_len": 26.0,
+      "sentences_count": 2,
+      "count_of_long_sents": 0,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 53.430000000000035,
+      "avg_sentences_len": 19.5,
+      "sentences_count": 2,
+      "count_of_long_sents": 0,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 29.481578947368433,
+      "avg_sentences_len": 22.0,
+      "sentences_count": 2,
+      "count_of_long_sents": 0,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 31.70789473684212,
+      "avg_sentences_len": 28.0,
+      "sentences_count": 2,
+      "count_of_long_sents": 1,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 48.2117307692308,
+      "avg_sentences_len": 35.5,
+      "sentences_count": 2,
+      "count_of_long_sents": 1,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 37.357500000000016,
+      "avg_sentences_len": 32.0,
+      "sentences_count": 2,
+      "count_of_long_sents": 1,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 45.55521739130438,
+      "avg_sentences_len": 33.0,
+      "sentences_count": 2,
+      "count_of_long_sents": 1,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 53.388181818181835,
+      "avg_sentences_len": 12.5,
+      "sentences_count": 2,
+      "count_of_long_sents": 0,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 14.284527027027053,
+      "avg_sentences_len": 27.5,
+      "sentences_count": 2,
+      "count_of_long_sents": 1,
+      "count_of_short_sents": 0
+    },
+    {
+      "paragraph_flesch_reading_ease": 64.9245454545455,
+      "avg_sentences_len": 16.5,
+      "sentences_count": 2,
+      "count_of_long_sents": 0,
+      "count_of_short_sents": 0
+    }
+  ],
+  "code_snippets_stats": [
+    {
+      "lines_count": 7,
+      "tokens_count": 28,
+      "cyclomatic_complexity": 1,
+      "error_count": 0,
+      "has_syntax_errors": false,
+      "has_codestyle_errors": false,
+      "syntax_error_count": 0,
+      "codestyle_error_count": 0,
+      "error_rules": []
+    },
+    {
+      "lines_count": 8,
+      "tokens_count": 34,
+      "cyclomatic_complexity": 1,
+      "error_count": 0,
+      "has_syntax_errors": false,
+      "has_codestyle_errors": false,
+      "syntax_error_count": 0,
+      "codestyle_error_count": 0,
+      "error_rules": []
+    },
+    {
+      "lines_count": 9,
+      "tokens_count": 56,
+      "cyclomatic_complexity": 1,
+      "error_count": 0,
+      "has_syntax_errors": false,
+      "has_codestyle_errors": false,
+      "syntax_error_count": 0,
+      "codestyle_error_count": 0,
+      "error_rules": []
+    }
+  ],
+  "correct_urls_percent": 1.0,
+  "correct_filepaths_percent": 1.0,
+  "network_available_status": true,
+  "code_errors_summary": {
+    "total_syntax_errors": 0,
+    "total_codestyle_errors": 0,
+    "total_errors": 0,
+    "snippets_with_syntax_errors": 0,
+    "snippets_with_codestyle_errors": 0,
+    "syntax_error_rate": 0.0,
+    "codestyle_error_rate": 0.0
+  }
+}

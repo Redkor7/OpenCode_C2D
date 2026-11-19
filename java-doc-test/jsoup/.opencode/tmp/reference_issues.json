@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://github.com/jhy/jsoup/blob/HEAD/src/main/java/org/jsoup/HttpStatusException.java#L1-L35",
+    "actual_lines": 25
+  },
+  {
+    "url": "https://github.com/jhy/jsoup/blob/HEAD/src/main/java/org/jsoup/examples/ListLinks.java#L1-L65",
+    "actual_lines": 60
+  },
+  {
+    "url": "https://github.com/jhy/jsoup/blob/HEAD/src/main/java/org/jsoup/examples/Wikipedia.java#L1-L60",
+    "actual_lines": 30
+  }
+]

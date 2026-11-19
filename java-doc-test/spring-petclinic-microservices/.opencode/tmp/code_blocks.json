@@ -1,0 +1,338 @@
+[
+  {
+    "package_id": "P001",
+    "package_name": "spring-petclinic-admin-server.src.main.java.org.springframework.samples.petclinic.admin",
+    "key_indicator": "package_directory",
+    "info": [
+      {
+        "type": "class",
+        "name": "SpringBootAdminApplication",
+        "file": "spring-petclinic-admin-server\\src\\main\\java\\org\\springframework\\samples\\petclinic\\admin\\SpringBootAdminApplication.java",
+        "key_indicator": "public class",
+        "block_id": "B001"
+      }
+    ]
+  },
+  {
+    "package_id": "P002",
+    "package_name": "spring-petclinic-api-gateway.src.main.java.org.springframework.samples.petclinic.api",
+    "key_indicator": "package_directory",
+    "info": [
+      {
+        "type": "class",
+        "name": "ApiGatewayApplication",
+        "file": "spring-petclinic-api-gateway\\src\\main\\java\\org\\springframework\\samples\\petclinic\\api\\ApiGatewayApplication.java",
+        "key_indicator": "public class",
+        "block_id": "B002"
+      }
+    ]
+  },
+  {
+    "package_id": "P003",
+    "package_name": "spring-petclinic-api-gateway.src.main.java.org.springframework.samples.petclinic.api.application",
+    "key_indicator": "package_directory",
+    "info": [
+      {
+        "type": "class",
+        "name": "CustomersServiceClient",
+        "file": "spring-petclinic-api-gateway\\src\\main\\java\\org\\springframework\\samples\\petclinic\\api\\application\\CustomersServiceClient.java",
+        "key_indicator": "public class",
+        "block_id": "B003"
+      },
+      {
+        "type": "class",
+        "name": "VisitsServiceClient",
+        "file": "spring-petclinic-api-gateway\\src\\main\\java\\org\\springframework\\samples\\petclinic\\api\\application\\VisitsServiceClient.java",
+        "key_indicator": "public class",
+        "block_id": "B004"
+      }
+    ]
+  },
+  {
+    "package_id": "P004",
+    "package_name": "spring-petclinic-api-gateway.src.main.java.org.springframework.samples.petclinic.api.boundary.web",
+    "key_indicator": "package_directory",
+    "info": [
+      {
+        "type": "class",
+        "name": "ApiGatewayController",
+        "file": "spring-petclinic-api-gateway\\src\\main\\java\\org\\springframework\\samples\\petclinic\\api\\boundary\\web\\ApiGatewayController.java",
+        "key_indicator": "public class",
+        "block_id": "B005"
+      },
+      {
+        "type": "class",
+        "name": "FallbackController",
+        "file": "spring-petclinic-api-gateway\\src\\main\\java\\org\\springframework\\samples\\petclinic\\api\\boundary\\web\\FallbackController.java",
+        "key_indicator": "public class",
+        "block_id": "B006"
+      }
+    ]
+  },
+  {
+    "package_id": "P005",
+    "package_name": "spring-petclinic-config-server.src.main.java.org.springframework.samples.petclinic.config",
+    "key_indicator": "package_directory",
+    "info": [
+      {
+        "type": "class",
+        "name": "ConfigServerApplication",
+        "file": "spring-petclinic-config-server\\src\\main\\java\\org\\springframework\\samples\\petclinic\\config\\ConfigServerApplication.java",
+        "key_indicator": "public class",
+        "block_id": "B007"
+      }
+    ]
+  },
+  {
+    "package_id": "P006",
+    "package_name": "spring-petclinic-customers-service.src.main.java.org.springframework.samples.petclinic.customers",
+    "key_indicator": "package_directory",
+    "info": [
+      {
+        "type": "class",
+        "name": "CustomersServiceApplication",
+        "file": "spring-petclinic-customers-service\\src\\main\\java\\org\\springframework\\samples\\petclinic\\customers\\CustomersServiceApplication.java",
+        "key_indicator": "public class",
+        "block_id": "B008"
+      }
+    ]
+  },
+  {
+    "package_id": "P007",
+    "package_name": "spring-petclinic-customers-service.src.main.java.org.springframework.samples.petclinic.customers.config",
+    "key_indicator": "package_directory",
+    "info": [
+      {
+        "type": "class",
+        "name": "MetricConfig",
+        "file": "spring-petclinic-customers-service\\src\\main\\java\\org\\springframework\\samples\\petclinic\\customers\\config\\MetricConfig.java",
+        "key_indicator": "public class",
+        "block_id": "B009"
+      }
+    ]
+  },
+  {
+    "package_id": "P008",
+    "package_name": "spring-petclinic-customers-service.src.main.java.org.springframework.samples.petclinic.customers.model",
+    "key_indicator": "package_directory",
+    "info": [
+      {
+        "type": "class",
+        "name": "Owner",
+        "file": "spring-petclinic-customers-service\\src\\main\\java\\org\\springframework\\samples\\petclinic\\customers\\model\\Owner.java",
+        "key_indicator": "public class",
+        "block_id": "B010"
+      },
+      {
+        "type": "interface",
+        "name": "OwnerRepository",
+        "file": "spring-petclinic-customers-service\\src\\main\\java\\org\\springframework\\samples\\petclinic\\customers\\model\\OwnerRepository.java",
+        "key_indicator": "public interface",
+        "block_id": "B011"
+      },
+      {
+        "type": "class",
+        "name": "Pet",
+        "file": "spring-petclinic-customers-service\\src\\main\\java\\org\\springframework\\samples\\petclinic\\customers\\model\\Pet.java",
+        "key_indicator": "public class",
+        "block_id": "B012"
+      },
+      {
+        "type": "interface",
+        "name": "PetRepository",
+        "file": "spring-petclinic-customers-service\\src\\main\\java\\org\\springframework\\samples\\petclinic\\customers\\model\\PetRepository.java",
+        "key_indicator": "public interface",
+        "block_id": "B013"
+      },
+      {
+        "type": "class",
+        "name": "PetType",
+        "file": "spring-petclinic-customers-service\\src\\main\\java\\org\\springframework\\samples\\petclinic\\customers\\model\\PetType.java",
+        "key_indicator": "public class",
+        "block_id": "B014"
+      }
+    ]
+  },
+  {
+    "package_id": "P009",
+    "package_name": "spring-petclinic-customers-service.src.main.java.org.springframework.samples.petclinic.customers.web",
+    "key_indicator": "package_directory",
+    "info": [
+      {
+        "type": "class",
+        "name": "ResourceNotFoundException",
+        "file": "spring-petclinic-customers-service\\src\\main\\java\\org\\springframework\\samples\\petclinic\\customers\\web\\ResourceNotFoundException.java",
+        "key_indicator": "public class",
+        "block_id": "B015"
+      }
+    ]
+  },
+  {
+    "package_id": "P010",
+    "package_name": "spring-petclinic-customers-service.src.main.java.org.springframework.samples.petclinic.customers.web.mapper",
+    "key_indicator": "package_directory",
+    "info": [
+      {
+        "type": "interface",
+        "name": "Mapper",
+        "file": "spring-petclinic-customers-service\\src\\main\\java\\org\\springframework\\samples\\petclinic\\customers\\web\\mapper\\Mapper.java",
+        "key_indicator": "public interface",
+        "block_id": "B016"
+      },
+      {
+        "type": "class",
+        "name": "OwnerEntityMapper",
+        "file": "spring-petclinic-customers-service\\src\\main\\java\\org\\springframework\\samples\\petclinic\\customers\\web\\mapper\\OwnerEntityMapper.java",
+        "key_indicator": "public class",
+        "block_id": "B017"
+      }
+    ]
+  },
+  {
+    "package_id": "P011",
+    "package_name": "spring-petclinic-discovery-server.src.main.java.org.springframework.samples.petclinic.discovery",
+    "key_indicator": "package_directory",
+    "info": [
+      {
+        "type": "class",
+        "name": "DiscoveryServerApplication",
+        "file": "spring-petclinic-discovery-server\\src\\main\\java\\org\\springframework\\samples\\petclinic\\discovery\\DiscoveryServerApplication.java",
+        "key_indicator": "public class",
+        "block_id": "B018"
+      }
+    ]
+  },
+  {
+    "package_id": "P012",
+    "package_name": "spring-petclinic-genai-service.src.main.java.org.springframework.samples.petclinic.genai",
+    "key_indicator": "package_directory",
+    "info": [
+      {
+        "type": "class",
+        "name": "AIBeanConfiguration",
+        "file": "spring-petclinic-genai-service\\src\\main\\java\\org\\springframework\\samples\\petclinic\\genai\\AIBeanConfiguration.java",
+        "key_indicator": "public class",
+        "block_id": "B019"
+      },
+      {
+        "type": "class",
+        "name": "AIDataProvider",
+        "file": "spring-petclinic-genai-service\\src\\main\\java\\org\\springframework\\samples\\petclinic\\genai\\AIDataProvider.java",
+        "key_indicator": "public class",
+        "block_id": "B020"
+      },
+      {
+        "type": "class",
+        "name": "GenAIServiceApplication",
+        "file": "spring-petclinic-genai-service\\src\\main\\java\\org\\springframework\\samples\\petclinic\\genai\\GenAIServiceApplication.java",
+        "key_indicator": "public class",
+        "block_id": "B021"
+      },
+      {
+        "type": "class",
+        "name": "PetclinicChatClient",
+        "file": "spring-petclinic-genai-service\\src\\main\\java\\org\\springframework\\samples\\petclinic\\genai\\PetclinicChatClient.java",
+        "key_indicator": "public class",
+        "block_id": "B022"
+      },
+      {
+        "type": "class",
+        "name": "VectorStoreController",
+        "file": "spring-petclinic-genai-service\\src\\main\\java\\org\\springframework\\samples\\petclinic\\genai\\VectorStoreController.java",
+        "key_indicator": "public class",
+        "block_id": "B023"
+      }
+    ]
+  },
+  {
+    "package_id": "P013",
+    "package_name": "spring-petclinic-vets-service.src.main.java.org.springframework.samples.petclinic.vets",
+    "key_indicator": "package_directory",
+    "info": [
+      {
+        "type": "class",
+        "name": "VetsServiceApplication",
+        "file": "spring-petclinic-vets-service\\src\\main\\java\\org\\springframework\\samples\\petclinic\\vets\\VetsServiceApplication.java",
+        "key_indicator": "public class",
+        "block_id": "B024"
+      }
+    ]
+  },
+  {
+    "package_id": "P014",
+    "package_name": "spring-petclinic-vets-service.src.main.java.org.springframework.samples.petclinic.vets.model",
+    "key_indicator": "package_directory",
+    "info": [
+      {
+        "type": "class",
+        "name": "Specialty",
+        "file": "spring-petclinic-vets-service\\src\\main\\java\\org\\springframework\\samples\\petclinic\\vets\\model\\Specialty.java",
+        "key_indicator": "public class",
+        "block_id": "B025"
+      },
+      {
+        "type": "class",
+        "name": "Vet",
+        "file": "spring-petclinic-vets-service\\src\\main\\java\\org\\springframework\\samples\\petclinic\\vets\\model\\Vet.java",
+        "key_indicator": "public class",
+        "block_id": "B026"
+      },
+      {
+        "type": "interface",
+        "name": "VetRepository",
+        "file": "spring-petclinic-vets-service\\src\\main\\java\\org\\springframework\\samples\\petclinic\\vets\\model\\VetRepository.java",
+        "key_indicator": "public interface",
+        "block_id": "B027"
+      }
+    ]
+  },
+  {
+    "package_id": "P015",
+    "package_name": "spring-petclinic-visits-service.src.main.java.org.springframework.samples.petclinic.visits",
+    "key_indicator": "package_directory",
+    "info": [
+      {
+        "type": "class",
+        "name": "VisitsServiceApplication",
+        "file": "spring-petclinic-visits-service\\src\\main\\java\\org\\springframework\\samples\\petclinic\\visits\\VisitsServiceApplication.java",
+        "key_indicator": "public class",
+        "block_id": "B028"
+      }
+    ]
+  },
+  {
+    "package_id": "P016",
+    "package_name": "spring-petclinic-visits-service.src.main.java.org.springframework.samples.petclinic.visits.config",
+    "key_indicator": "package_directory",
+    "info": [
+      {
+        "type": "class",
+        "name": "MetricConfig",
+        "file": "spring-petclinic-visits-service\\src\\main\\java\\org\\springframework\\samples\\petclinic\\visits\\config\\MetricConfig.java",
+        "key_indicator": "public class",
+        "block_id": "B029"
+      }
+    ]
+  },
+  {
+    "package_id": "P017",
+    "package_name": "spring-petclinic-visits-service.src.main.java.org.springframework.samples.petclinic.visits.model",
+    "key_indicator": "package_directory",
+    "info": [
+      {
+        "type": "class",
+        "name": "Visit",
+        "file": "spring-petclinic-visits-service\\src\\main\\java\\org\\springframework\\samples\\petclinic\\visits\\model\\Visit.java",
+        "key_indicator": "public class",
+        "block_id": "B030"
+      },
+      {
+        "type": "interface",
+        "name": "VisitRepository",
+        "file": "spring-petclinic-visits-service\\src\\main\\java\\org\\springframework\\samples\\petclinic\\visits\\model\\VisitRepository.java",
+        "key_indicator": "public interface",
+        "block_id": "B031"
+      }
+    ]
+  }
+]

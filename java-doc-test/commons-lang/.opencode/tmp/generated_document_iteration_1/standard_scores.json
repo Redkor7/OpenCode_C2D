@@ -1,0 +1,9 @@
+{
+  "MD_to_Code_Score": 0.97143,
+  "Code_to_MD_Score": 1.0,
+  "F_Quality_Score": 0.9815251828102399,
+  "total_claims": 350,
+  "unsupported": 10,
+  "packages": 18,
+  "entities": 229
+}

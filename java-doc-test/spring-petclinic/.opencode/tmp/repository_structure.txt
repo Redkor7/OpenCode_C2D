@@ -1,0 +1,33 @@
+Repository Structure:
+├── .devcontainer/
+├── .git/
+  ├── gk/
+  ├── hooks/
+  ├── info/
+  ├── logs/
+    ├── refs/
+      ├── heads/
+  ├── objects/
+    ├── info/
+      ├── commit-graphs/
+    ├── pack/
+  ├── refs/
+    ├── heads/
+    ├── remotes/
+      ├── origin/
+├── .github/
+  ├── workflows/
+├── .mvn/
+  ├── wrapper/
+├── gradle/
+  ├── wrapper/
+├── k8s/
+├── src/
+  ├── checkstyle/
+  ├── main/
+    ├── resources/
+      ├── messages/
+      ├── templates/
+    ├── scss/
+  ├── test/
+    ├── jmeter/

@@ -1,0 +1,1446 @@
+{
+  "extraction_summary": {
+    "titles_count": 61,
+    "paragraphs_count": 82,
+    "code_snippets_count": 8,
+    "urls_count": 115,
+    "files_count": 54
+  },
+  "tool_metrics": {
+    "correct_urls_percent": 0.8,
+    "correct_filepaths_percent": 0.8703703703703703
+  },
+  "item_scores": {
+    "titles": [
+      {
+        "text": "jsoup Developer Guide",
+        "score": 1.0,
+        "reason": "3 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Table of Contents",
+        "score": 1.0,
+        "reason": "3 tokens; fixed module labels retained."
+      },
+      {
+        "text": "1. Project Overview",
+        "score": 1.0,
+        "reason": "4 tokens; fixed module labels retained."
+      },
+      {
+        "text": "2. Getting Started",
+        "score": 1.0,
+        "reason": "4 tokens; fixed module labels retained."
+      },
+      {
+        "text": "3. Facade and Connections",
+        "score": 1.0,
+        "reason": "5 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Overview",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Architecture",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "API",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Dependencies",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Setup",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Examples",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "4. DOM Nodes",
+        "score": 1.0,
+        "reason": "4 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Overview",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Architecture",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "API",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Dependencies",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Setup",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Examples",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "5. Parsing and Streaming",
+        "score": 1.0,
+        "reason": "5 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Overview",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Architecture",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "API",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Dependencies",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Setup",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Examples",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "6. Selection and Traversal",
+        "score": 1.0,
+        "reason": "5 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Overview",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Architecture",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "API",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Dependencies",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Setup",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Examples",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "7. HTML Safety",
+        "score": 1.0,
+        "reason": "4 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Overview",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Architecture",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "API",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Dependencies",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Setup",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Examples",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "8. Integration Helpers",
+        "score": 1.0,
+        "reason": "4 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Overview",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Architecture",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "API",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Dependencies",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Setup",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Examples",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "9. Internal Utilities",
+        "score": 1.0,
+        "reason": "4 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Overview",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Architecture",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "API",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Dependencies",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Setup",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Examples",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "10. Example Applications",
+        "score": 1.0,
+        "reason": "4 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Overview",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Architecture",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "API",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Dependencies",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Setup",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "Examples",
+        "score": 0.0,
+        "reason": "1 tokens; fixed module labels retained."
+      },
+      {
+        "text": "11. Development and Troubleshooting",
+        "score": 1.0,
+        "reason": "5 tokens; fixed module labels retained."
+      }
+    ],
+    "paragraphs": [
+      {
+        "text": "jsoup is a Java library for fetching, parsing, querying, changing,",
+        "score": 0.8333333333333334,
+        "reason": "FRE=68.2960483870968; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "The main entry point is Jsoup, while the returned DOM",
+        "score": 0.9166666666666666,
+        "reason": "FRE=52.265000000000015; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "The following sequence follows the facade's HTTP entry point and",
+        "score": 0.75,
+        "reason": "FRE=46.2554310344828; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 0.5,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "The Java 11 module exports the facade, helper, nodes, parser,",
+        "score": 0.8333333333333334,
+        "reason": "FRE=49.54272727272729; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "Use Maven and either JDK 8 or JDK 11+ to",
+        "score": 0.8333333333333334,
+        "reason": "FRE=66.36500000000001; long_sentences=1; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "Run the following commands from the repository root to compile",
+        "score": 0.9166666666666666,
+        "reason": "FRE=58.09579268292684; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "Use the coordinates below after installation, or substitute an intentionally",
+        "score": 0.8333333333333334,
+        "reason": "FRE=24.94750000000002; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "Start with an offline document so that network errors cannot",
+        "score": 1.0,
+        "reason": "FRE=63.613552631578955; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 1.0,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "The base URI supplies a location for resolving relative links;",
+        "score": 0.9166666666666666,
+        "reason": "FRE=58.54678571428573; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "These scopes matter when embedding the library: test servers are",
+        "score": 0.9166666666666666,
+        "reason": "FRE=47.12035714285716; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "org.jsoup provides the public facade and HTTP interfaces so that",
+        "score": 0.9166666666666666,
+        "reason": "FRE=39.901250000000005; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "The facade delegates string parsing to the parser and file",
+        "score": 0.6666666666666666,
+        "reason": "FRE=55.21529411764709; long_sentences=1; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 0.5
+        }
+      },
+      {
+        "text": "The overload signatures and stream ownership comments are in Jsoup.java:L125-L333.",
+        "score": 0.9166666666666666,
+        "reason": "FRE=40.7092307692308; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "The request contract includes URL and proxy selection, user agent,",
+        "score": 0.6666666666666666,
+        "reason": "FRE=28.182500000000033; long_sentences=1; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 0.5,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "The nested response contract exposes status, content type, charset, body",
+        "score": 0.9166666666666666,
+        "reason": "FRE=39.52506097560976; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "The package also defines Progress for response progress callbacks, HttpStatusException",
+        "score": 0.6666666666666666,
+        "reason": "FRE=0.4886538461538521; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 0.5,
+          "density": 0.5
+        }
+      },
+      {
+        "text": "The facade uses the parser, nodes, safety, and helper packages.",
+        "score": 0.8333333333333334,
+        "reason": "FRE=45.25150000000002; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "The default request timeout is 30,000 milliseconds, and zero means",
+        "score": 0.9166666666666666,
+        "reason": "FRE=35.54766129032262; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "Share a configured session across threads only by creating a",
+        "score": 0.9166666666666666,
+        "reason": "FRE=52.13250000000002; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "This fetch example gives each execution an independent request while",
+        "score": 1.0,
+        "reason": "FRE=57.92439655172416; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 1.0,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "org.jsoup.nodes holds the mutable tree used by parsers, selectors, and",
+        "score": 0.8333333333333334,
+        "reason": "FRE=53.655; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "The document is a specialized element with output settings and",
+        "score": 0.8333333333333334,
+        "reason": "FRE=53.430000000000035; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "The following ownership view describes in-memory relationships, not database tables.",
+        "score": 0.6666666666666666,
+        "reason": "FRE=18.77909090909094; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 0.5,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "The DOM method families are anchored in Node.java:L124-L538, Element.java:L818-L1089, and",
+        "score": 0.6666666666666666,
+        "reason": "FRE=80.30636363636367; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 0.5,
+          "density": 0.5
+        }
+      },
+      {
+        "text": "Use text methods when the goal is plain text, and",
+        "score": 0.9166666666666666,
+        "reason": "FRE=75.32035714285716; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "Nodes use parser tags and settings for markup insertion, selectors",
+        "score": 0.9166666666666666,
+        "reason": "FRE=36.1605263157895; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "Configure a document's output settings to choose HTML/XML syntax, charset,",
+        "score": 0.9166666666666666,
+        "reason": "FRE=35.5107142857143; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "Enable parser position tracking before parsing when source coordinates are",
+        "score": 0.8333333333333334,
+        "reason": "FRE=55.21529411764709; long_sentences=1; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "Use the text setter for untrusted text that should not",
+        "score": 1.0,
+        "reason": "FRE=50.61785714285716; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 1.0,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "org.jsoup.parser turns input characters into the node tree and controls",
+        "score": 0.8333333333333334,
+        "reason": "FRE=36.465833333333364; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "The parser's tree builder reads tokens and constructs nodes using",
+        "score": 0.75,
+        "reason": "FRE=47.792; long_sentences=1; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "These signatures come from Parser.java:L98-L265, Parser.java:L272-L398, and TagSet.java:L26-L219. Keep lower-level",
+        "score": 0.8333333333333334,
+        "reason": "FRE=53.889852941176486; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 0.5
+        }
+      },
+      {
+        "text": "The progressive parser accepts string or reader input, document or",
+        "score": 0.6666666666666666,
+        "reason": "FRE=35.39823170731708; long_sentences=1; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 0.5,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "Use selectNext(String/Evaluator) to advance to the next completed match, or",
+        "score": 0.9166666666666666,
+        "reason": "FRE=50.562857142857155; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "Parsing constructs nodes and uses internal readers, source-position maps, and",
+        "score": 0.75,
+        "reason": "FRE=17.66583333333338; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "Configure parser options before supplying input so that error and",
+        "score": 0.9166666666666666,
+        "reason": "FRE=43.73475806451617; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "Use one progressive parser per concurrent input, and close it",
+        "score": 0.9166666666666666,
+        "reason": "FRE=53.430000000000035; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "Do not evaluate sibling-final selectors such as :last-child or :only-child",
+        "score": 0.9166666666666666,
+        "reason": "FRE=59.07000000000002; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "This loop extracts completed list items and removes them after",
+        "score": 1.0,
+        "reason": "FRE=68.74642857142858; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 1.0,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "org.jsoup.select finds nodes and walks trees without requiring manual recursion.",
+        "score": 0.9166666666666666,
+        "reason": "FRE=41.8518181818182; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "Query parsing builds evaluators that collection and traversal helpers apply",
+        "score": 0.8333333333333334,
+        "reason": "FRE=37.149391891891895; long_sentences=1; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "The element-side signatures are in Element.java:L502-L726. Traversal/filter contracts live in",
+        "score": 0.6666666666666666,
+        "reason": "FRE=59.745000000000005; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 0.5,
+          "density": 0.5
+        }
+      },
+      {
+        "text": "The selector syntax reference distinguishes one-based CSS child positions from",
+        "score": 0.9166666666666666,
+        "reason": "FRE=44.35380434782613; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "Result collection mutation can affect the DOM: removing entries through",
+        "score": 0.8333333333333334,
+        "reason": "FRE=31.142045454545467; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "Selectors operate on nodes and use parser token utilities and",
+        "score": 0.8333333333333334,
+        "reason": "FRE=47.79000000000002; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "The current implementation reads jsoup.queryMode as legacy, web, or check,",
+        "score": 0.8333333333333334,
+        "reason": "FRE=52.08991379310348; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "Treat this property as a migration control for this source",
+        "score": 0.9166666666666666,
+        "reason": "FRE=50.610000000000014; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "Compile a query when applying the same extraction rule repeatedly.",
+        "score": 1.0,
+        "reason": "FRE=37.455384615384645; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 1.0,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "org.jsoup.safety filters untrusted body HTML through an explicit allow-list. Cleaner",
+        "score": 0.8333333333333334,
+        "reason": "FRE=36.997282608695684; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "Cleaning copies allowed nodes into a new shell and applies",
+        "score": 0.9166666666666666,
+        "reason": "FRE=43.33818965517244; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "Policy customization is implemented in Safelist.java:L254-L552. The facade's cleaning and",
+        "score": 0.5833333333333334,
+        "reason": "FRE=31.037500000000023; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 0.5,
+          "density": 0.5
+        }
+      },
+      {
+        "text": "Cleaning uses nodes, parser fragment handling, and traversal callbacks. Protocol",
+        "score": 0.8333333333333334,
+        "reason": "FRE=42.150000000000034; long_sentences=1; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "Configure a safelist before sharing a cleaner across threads, and",
+        "score": 0.9166666666666666,
+        "reason": "FRE=49.087500000000006; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "Always use cleaned output even if validation succeeds, because enforced",
+        "score": 0.8333333333333334,
+        "reason": "FRE=52.265000000000015; long_sentences=1; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "Clean a body fragment before reusing it as HTML. This",
+        "score": 1.0,
+        "reason": "FRE=63.486153846153854; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 1.0,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "org.jsoup.helper connects the DOM API to HTTP, streams/files, W3C DOM,",
+        "score": 0.9166666666666666,
+        "reason": "FRE=60.10895161290327; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "The Java 8 base contains the connection implementation and URLConnection",
+        "score": 0.75,
+        "reason": "FRE=36.45500000000001; long_sentences=1; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "The conversion API is in W3CDom.java:L187-L337, file/stream methods in DataUtil.java:L57-L194,",
+        "score": 0.6666666666666666,
+        "reason": "FRE=49.192822580645185; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 0.5,
+          "density": 0.5
+        }
+      },
+      {
+        "text": "W3C integration depends on Java XML APIs, and the module",
+        "score": 0.75,
+        "reason": "FRE=36.51000000000002; long_sentences=1; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "Set -Djsoup.useHttpClient=false to force the URLConnection transport. Set -Djsoup.useRe2j=false to",
+        "score": 0.8333333333333334,
+        "reason": "FRE=58.78750000000002; long_sentences=1; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "Explicit JDK pattern instances keep JDK matching semantics, so engine",
+        "score": 0.8333333333333334,
+        "reason": "FRE=32.818629032258116; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "Use the element XPath API when the desired result should",
+        "score": 1.0,
+        "reason": "FRE=64.66583333333335; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 1.0,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "org.jsoup.internal shares implementation machinery across production packages. A public declaration",
+        "score": 0.8333333333333334,
+        "reason": "FRE=40.515000000000015; long_sentences=1; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "Internal utilities support I/O limits, character handling, source coordinates, and",
+        "score": 0.8333333333333334,
+        "reason": "FRE=25.795000000000044; long_sentences=1; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "The source inventory for this package is under src/main/java/org/jsoup/internal. Representative",
+        "score": 0.5833333333333334,
+        "reason": "FRE=32.44513157894738; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 0.5,
+          "density": 0.5
+        }
+      },
+      {
+        "text": "The internal package is consumed by parsing, selection, nodes, and",
+        "score": 0.8333333333333334,
+        "reason": "FRE=43.96022727272728; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "No separate installation step is required for these implementation classes.",
+        "score": 0.6666666666666666,
+        "reason": "FRE=28.00344594594597; long_sentences=1; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 0.5,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "Prefer public parser/DOM operations instead of calling internal position helpers.",
+        "score": 1.0,
+        "reason": "FRE=41.86750000000001; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 1.0,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "org.jsoup.examples demonstrates complete command-line workflows rather than production framework integrations.",
+        "score": 0.8333333333333334,
+        "reason": "FRE=38.960441176470624; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "The example programs combine the same facade, DOM, selector, and",
+        "score": 0.75,
+        "reason": "FRE=51.74473684210528; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 0.5,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "Use these files as small integration examples rather than a",
+        "score": 0.9166666666666666,
+        "reason": "FRE=46.52386363636364; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "Examples depend on jsoup production packages and Java standard APIs.",
+        "score": 0.75,
+        "reason": "FRE=30.870000000000033; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "Build the package phase to produce the examples classifier artifact.",
+        "score": 0.8333333333333334,
+        "reason": "FRE=43.33818965517244; long_sentences=1; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "Run the examples JAR's default main class to convert a",
+        "score": 0.9166666666666666,
+        "reason": "FRE=70.35000000000002; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "The source tree separates baseline production code, Java 11 additions,",
+        "score": 0.6666666666666666,
+        "reason": "FRE=25.230000000000047; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 0.5,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "The multi-release build compiles Java 8 package metadata and baseline",
+        "score": 0.6666666666666666,
+        "reason": "FRE=49.842134146341465; long_sentences=1; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 0.5,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "Use the test phase for unit tests and verify for",
+        "score": 0.9166666666666666,
+        "reason": "FRE=49.192822580645185; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "The CI workflow tests JDK 8, 17, and 25 on",
+        "score": 0.75,
+        "reason": "FRE=23.45113636363638; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "To focus on progressive parser regressions, run the named test",
+        "score": 0.9166666666666666,
+        "reason": "FRE=56.77840909090912; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "For repeated selection, reuse a compiled evaluator; for very large",
+        "score": 0.8333333333333334,
+        "reason": "FRE=31.97; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "Security fixes are not back-ported, and the security policy asks",
+        "score": 0.8333333333333334,
+        "reason": "FRE=11.037500000000023; long_sentences=1; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 1.0,
+          "code_frequency": 0.5,
+          "readability": 0.5,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      },
+      {
+        "text": "The project uses the MIT license, which is also included",
+        "score": 0.8333333333333334,
+        "reason": "FRE=45.80302631578948; long_sentences=0; sentences=2; prose-only tool ratio=0; adjacent examples reviewed separately.",
+        "criteria": {
+          "intent": 0.5,
+          "code_frequency": 0.5,
+          "readability": 1.0,
+          "sizing": 1.0,
+          "voice": 1.0,
+          "density": 1.0
+        }
+      }
+    ],
+    "code_snippets": [
+      {
+        "text": "import org.jsoup.Jsoup;",
+        "score": 1.0,
+        "reason": "lines=14; tokens=99; CC=1; syntax=0; style=0"
+      },
+      {
+        "text": "org.jsoup.Connection session = org.jsoup.Jsoup.newSession()",
+        "score": 1.0,
+        "reason": "lines=8; tokens=68; CC=1; syntax=0; style=0"
+      },
+      {
+        "text": "org.jsoup.nodes.Document doc = org.jsoup.Jsoup.parse(\"<ul id='items'></ul>\");",
+        "score": 1.0,
+        "reason": "lines=7; tokens=89; CC=1; syntax=0; style=0"
+      },
+      {
+        "text": "try (org.jsoup.parser.StreamParser stream = new org.jsoup.parser.StreamParser(",
+        "score": 1.0,
+        "reason": "lines=10; tokens=94; CC=2; syntax=0; style=0"
+      },
+      {
+        "text": "org.jsoup.select.Evaluator rule = org.jsoup.select.Selector.evaluatorOf(\"a[href]\");",
+        "score": 1.0,
+        "reason": "lines=7; tokens=96; CC=2; syntax=0; style=0"
+      },
+      {
+        "text": "String input = \"<p>Hello <b>reader</b><script>alert(1)</script></p>\";",
+        "score": 1.0,
+        "reason": "lines=7; tokens=90; CC=1; syntax=0; style=0"
+      },
+      {
+        "text": "org.jsoup.nodes.Document doc = org.jsoup.Jsoup.parse(",
+        "score": 1.0,
+        "reason": "lines=7; tokens=68; CC=2; syntax=0; style=0"
+      },
+      {
+        "text": "org.jsoup.parser.Parser parser = org.jsoup.parser.Parser.htmlParser()",
+        "score": 1.0,
+        "reason": "lines=8; tokens=92; CC=2; syntax=0; style=0"
+      }
+    ],
+    "contextual_anchors": {
+      "raw_url_score": 0.8,
+      "raw_filepath_score": 0.8703703703703703,
+      "network_available_status": "unavailable",
+      "reason": "Exact tool values; network unavailable, so URL metric is not proof of HTTP reachability. Local reference-range audit found three overlong line ranges."
+    }
+  },
+  "aggregate_averages": {
+    "avg_title_score": 0.21311475409836064,
+    "avg_paragraph_score": 0.8394308943089431,
+    "avg_code_score": 1.0
+  },
+  "final_dus_score": 0.7445832037555349,
+  "penalty_score": 0.0,
+  "architect_summary": "Actionable package coverage and clean examples pass, but mandated one-word labels, dense reference prose, three overlong source ranges and unavailable network validation limit documentation usefulness."
+}

@@ -1,0 +1,9 @@
+{
+  "MD_to_Code_Score": 0.98777,
+  "Code_to_MD_Score": 1.0,
+  "F_Quality_Score": 0.9921381860053443,
+  "claims_count": 327,
+  "yes": 323,
+  "no": 4,
+  "package_count": 8
+}
