@@ -1,8 +1,0 @@
-{
-  "iteration": 1,
-  "composite_score": 4.7865788156288165,
-  "tool": "metrics.calculate_composite_score",
-  "md_to_code": 0.99507,
-  "code_to_md": 1.0,
-  "dus": 0.8768772893772894
-}

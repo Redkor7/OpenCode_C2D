@@ -1,4 +1,0 @@
-{
-  "max_depth": 5,
-  "structure": "Repository Structure:\n\u251c\u2500\u2500 .git/\n  \u251c\u2500\u2500 gk/\n  \u251c\u2500\u2500 hooks/\n  \u251c\u2500\u2500 info/\n  \u251c\u2500\u2500 logs/\n    \u251c\u2500\u2500 refs/\n      \u251c\u2500\u2500 heads/\n  \u251c\u2500\u2500 objects/\n    \u251c\u2500\u2500 info/\n      \u251c\u2500\u2500 commit-graphs/\n    \u251c\u2500\u2500 pack/\n  \u251c\u2500\u2500 refs/\n    \u251c\u2500\u2500 heads/\n    \u251c\u2500\u2500 remotes/\n      \u251c\u2500\u2500 origin/\n\u251c\u2500\u2500 .github/\n  \u251c\u2500\u2500 workflows/\n\u251c\u2500\u2500 src/\n  \u251c\u2500\u2500 main/\n    \u251c\u2500\u2500 java11/\n  \u251c\u2500\u2500 test/\n    \u251c\u2500\u2500 resources/\n      \u251c\u2500\u2500 bomtests/\n      \u251c\u2500\u2500 fuzztests/\n      \u251c\u2500\u2500 htmltests/\n      \u251c\u2500\u2500 local-cert/\n      \u251c\u2500\u2500 printertests/"
-}
