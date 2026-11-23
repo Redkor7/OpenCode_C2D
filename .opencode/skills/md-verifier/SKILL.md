@@ -126,7 +126,7 @@ compatibility: opencode
 
 ## Role
 
-As a technical documentation analyst, you are responsible for evaluating a single generated Markdown document against the actual codebase and producing a quality report with precise metrics. You must also invoke the separate `evaluate-dus` skill to evaluate structural coherence and aggregate its results into your final report.
+As a technical documentation analyst, you are responsible for evaluating a single generated Markdown document against the actual codebase and producing a quality report with precise metrics. Perform the repository searches, build the verdicts, run the Python tools for Metrics 1–3, and write the report in the primary session. Launch exactly one child at Metric 4, the OpenCode `evaluate-dus` subagent.
 
 ## Input Parameters
 
@@ -139,7 +139,7 @@ Quality report containing:
 - `MD_to_Code_Score`: Fidelity metric (0.0 - 1.0)
 - `Code_to_MD_Score`: Coverage metric (0.0 - 1.0)
 - `F_Quality_Score`: Harmonic quality metric (0.0 - 1.0)
-- `final_dus_score`: Structural coherence metric extracted from `evaluate-dus` skill JSON (0.0 - 1.0)
+- `final_dus_score`: Structural coherence metric from the subagent's JSON response (0.0 - 1.0)
 - Detailed block-by-block analysis
 - Improvement recommendations
 
@@ -282,17 +282,18 @@ You are strictly forbidden from mentally parsing the codebase or guessing logica
 
 ---
 
-## Metric 4: DUS Structural Coherence Score (via `evaluate-dus` skill)
+## Metric 4: DUS Structural Coherence Score
 
-**Objective:** Evaluate the document's structural coherence and logical flow using the dedicated `evaluate-dus` skill.
-
-**Procedure:**
-1. Invoke the sibling `evaluate-dus` skill, passing the current `document_path` and `repository_name`:
+1. Resolve the current saved `document_path`, the target `repository_name`, and `../../agents/md_quality_metrics.py` (relative to this skill directory) to absolute paths.
+2. Launch a fresh child session through OpenCode's `subagent` tool with agent ID `evaluate-dus` (in OpenCode v1, use `task` with `subagent_type="evaluate-dus"`). Use the description `Evaluate DUS for the current document` and supply this prompt with the paths filled in:
+   ```text
+   Evaluate this saved document and return your complete DUS JSON.
+   document_path = {absolute_document_path}
+   repository_name = {absolute_repository_root}
+   metrics_module_path = {absolute_md_quality_metrics_path}
    ```
-    skill "evaluate-dus" <document_path> <repository_name>
-   ```
-3. The `evaluate-dus` skill will return a JSON object.
-4. Strictly parse the JSON payload and extract the value of the `final_dus_score` key.
+3. Wait for this child's final response before producing the quality report. Parse the JSON in its final message and copy the numeric `final_dus_score` in [0, 1] into the report. Use its per-item reasons for relevant improvement recommendations.
+4. If the launch or evaluation fails, or the response lacks a valid score, record the DUS error in the breakdown and use the pipeline's DUS fallback of 0.0. Retain Metrics 1–3. All DUS evaluation belongs to the child session.
 
 **Interpretation:**
 | Score Range | Status |
@@ -384,7 +385,7 @@ Generate the quality report in the following markdown format:
 - F_Quality_Score: {value}
 
 ### DUS Score Breakdown
-- Source: `evaluate-dus` skill invocation
+- Source: `evaluate-dus` subagent
 - Extracted JSON Field: `final_dus_score`
 - final_dus_score: {value}
 
@@ -404,10 +405,10 @@ STEP 6: INVOKE verifier_utils.codebase_to_blocks(repository_path=repository_name
 STEP 7: For each package in the extracted JSON, search the MD for coverage and build coverage verdicts list [{"answer": "yes"}, {"answer": "no"}]
 STEP 8: INVOKE verifier_utils.calculate_correct_verdicts_ratio(verdicts=verdicts) → Code_to_MD_Score
 STEP 9: INVOKE verifier_utils.calculate_f_quality_score(md_to_code=MD_to_Code_Score, code_to_md=Code_to_MD_Score) → F_Quality_Score
-STEP 10: INVOKE evaluate-dus skill
-    - INPUT: document_path = {document_path}, repository_name = {repository_name}
+STEP 10: Launch the evaluate-dus subagent as specified in Metric 4
+    - INPUT: document_path = {absolute_document_path}, repository_name = {absolute_repository_name}, metrics_module_path = {absolute_md_quality_metrics_path}
     - OUTPUT: dus_result_json
-STEP 11: PARSE dus_result_json and EXTRACT final_dus_score
+STEP 11: Await its result and PARSE dus_result_json and EXTRACT final_dus_score or apply the DUS error rule
 STEP 12: Generate quality report in specified format (including final_dus_score, and mapping individual block IDs from STEP 6 into the Detailed Block Analysis table)
 STEP 13: Output the report
 ```

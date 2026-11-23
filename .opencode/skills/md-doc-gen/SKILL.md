@@ -9,12 +9,14 @@ compatibility: opencode
 
 ## Overview
 
-This skill orchestrates the complete documentation generation pipeline by coordinating two specialized skills:
+Run this pipeline in the primary OpenCode session. At every `INVOKE SKILL` step, call OpenCode's `skill` tool with the named skill and execute its procedure in this same session on the current inputs. If the skill cannot be loaded or executed, follow its failure rule in Error Handling.
+
+The only child session in a verification pass is `evaluate-dus`, launched at Metric 4 of `md-verifier` for the saved document. This applies to the entire pipeline, including individual subtasks and retries. If the DUS call fails, apply the verifier's DUS error rule.
 
 | Skill | Name | Responsibility |
 |-------|------|----------------|
 | Generator | `code-summarizer` | Produces documentation (Phases 1-4) |
-| Verifier | `md-verifier` | Evaluates documentation quality (3 standard metrics + internal DUS metric) |
+| Verifier | `md-verifier` | Calculates 3 standard metrics and delegates DUS to the `evaluate-dus` subagent |
 
 This orchestrator manages the iteration loop, tracks the best document across multiple dimensions, and makes final selection decisions.
 
@@ -57,7 +59,7 @@ STEP 2: INITIALIZE all state variables
 ### Phase 1: First Generation
 
 ```
-STEP 3: INVOKE code-summarizer
+STEP 3: INVOKE SKILL code-summarizer in the primary session
     - INPUT: repository_name = {{repository_name}}, quality_reports = null
     - OUTPUT: generated document
 
@@ -80,7 +82,7 @@ STEP 6: SET iteration_counter = 1
 ```
 STEP 7: WHILE iteration_counter <= 5:
 
-    STEP 7.1: INVOKE md-verifier
+    STEP 7.1: INVOKE SKILL md-verifier in the primary session
         - INPUT: document_path = current_document_path, repository_name = {{repository_name}}
         - OUTPUT: quality_report
 
@@ -102,7 +104,7 @@ STEP 7: WHILE iteration_counter <= 5:
         - MD_to_Code_Score
         - Code_to_MD_Score
         - F_Quality_Score
-        - final_dus_score (extracted from internal DUS JSON output)
+        - final_dus_score (from the DUS subagent via md-verifier)
 
         [VALIDATION] If quality_report is missing any of these four fields, 
         do NOT invent values. Treat as "Verifier produces invalid standard 
@@ -144,7 +146,7 @@ STEP 7: WHILE iteration_counter <= 5:
 
     STEP 7.9: INCREMENT iteration_counter
 
-    STEP 7.10: INVOKE code-summarizer
+    STEP 7.10: INVOKE SKILL code-summarizer in the primary session
         - INPUT: repository_name = {{repository_name}}, quality_reports = quality_reports
         - OUTPUT: regenerated document
 
@@ -205,7 +207,6 @@ STEP 11: LOG "Pipeline complete. Final document: {{repository_name}}/.opencode/g
 
 ```
 SKILL_ID: code-summarizer
-TRIGGER_PHRASE: "Generate documentation for repository {repository_name}"
 CONTEXT:
     - repository_name: string (required)
     - quality_reports: array of previous reports (optional, null on first run)
@@ -218,14 +219,13 @@ EXPECTED_OUTPUT:
 
 ```
 SKILL_ID: md-verifier
-TRIGGER_PHRASE: "Evaluate documentation at {document_path} against repository {repository_name}"
 CONTEXT:
     - document_path: string (required)
     - repository_name: string (required)
 EXPECTED_OUTPUT:
     - Quality report in specified markdown format
     - Must contain: MD_to_Code_Score, Code_to_MD_Score, F_Quality_Score
-    - Must contain parsed JSON field: final_dus_score (from internal `dus` skill execution)
+    - Must contain final_dus_score from the verifier's DUS subagent result or its documented error fallback
 ```
 
 ### Utility Tool Invocation Protocol
@@ -350,7 +350,7 @@ After successful pipeline execution:
 3. **Context Passing:** Quality reports from previous iterations are passed to generator as improvement context
 4. **Statelessness:** Generator and Verifier are stateless — all state is managed by orchestrator
 5. **File Ownership:** Orchestrator owns all file naming and storage decisions
-6. **DUS Integration:** The `md-verifier` skill handles the internal invocation of the `dus` skill and parsing of its JSON payload to expose `final_dus_score` to this orchestrator.
+6. **DUS Integration:** On each verification, `md-verifier` launches one fresh `evaluate-dus` subagent for the saved document and waits for its result. Use the `final_dus_score` in the verifier's report for the composite score and threshold checks.
 
 ---
 
@@ -361,7 +361,7 @@ These are non-negotiable properties that MUST hold at all times during execution
 ### INV-1: Skill Monopoly
 **Rule:** Documentation content MUST be produced ONLY by invoking the `code-summarizer` skill. Scores MUST be produced ONLY by invoking the `md-verifier` skill. Composite scores MUST be produced ONLY by the `metrics.calculate_composite_score` tool.
 **Reason:** Replacing skill invocations with hand-written scripts bypasses the quality logic, scoring logic, and DUS integration embedded in those skills, producing invalid outputs.
-**Detection:** If any `.md` file in `.opencode/tmp/` was NOT created as direct OUTPUT of an `INVOKE code-summarizer` step, INV-1 is violated.
+**Detection:** Each generated iteration document must come from the primary session following `code-summarizer`. Each successful DUS evaluation must correspond to one `evaluate-dus` child session for that document. A child session for any other task violates INV-1.
 
 ### INV-2: Strict Sequentiality
 **Rule:** Within each iteration, the order MUST be: generate → save → verify → score → decide → (next generate). No two of these phases may overlap or run in parallel.

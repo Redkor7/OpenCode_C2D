@@ -1,39 +1,9 @@
 ---
-name: evaluate-dus
-description: >
-  Evaluates Markdown documentation using the Developer Usefulness Score (DUS).
-  Extracts structural elements (Java/Python code only), calls a unified metric tool
-  for stats, URL validation, and Filepath validation, then scores linguistic/structural dimensions.
-  User calls it with <path/to/repo> and <path/to/md>.
-triggers:
-  - "evaluate documentation with DUS"
-  - "calculate DUS"
-  - "score markdown"
-tools:
-  - name: md_quality_metrics
-    path: ".md_quality_metrics.py"
-    function: get_total_info
-    input_schema:
-      repo_path: str
-      titles: list[str]
-      texts: list[str]
-      paragraphs: list[str]
-      code_snippets: list[str]
-      links: list[str]
-      files: list[str]
-    output_schema:
-      titles_stats: list[dict]
-      texts_stats: list[dict]
-      paragraphs_stats: list[dict]
-      code_snippets_stats: list[dict]
-      correct_urls_percent: float
-      correct_filepaths_percent: float
-      code_errors_summary: dict[str, float]
-license: MIT
-compatibility: opencode
+description: "Evaluates a Markdown document against a repository using the Developer Usefulness Score (DUS) and returns the full JSON evaluation. Extracts structural elements (Java/Python code only), calls a unified metric tool for stats, URL validation, and Filepath validation, then scores linguistic/structural dimensions. User calls it with <path/to/repo> and <path/to/md>."
+mode: subagent
 ---
 
-# Skill Instruction: Developer Usefulness Score (DUS)
+# Developer Usefulness Score (DUS)
 
 ## Role & Objective
 You are an uncompromising Senior Software Engineer and Documentation Architect. Your task is to calculate the **Developer Usefulness Score (DUS)** for a provided Markdown document relative to a specific codebase. 
@@ -54,18 +24,23 @@ Dissect the document, extract atomic components, run statistical and filesystem 
 Ensure all dependences are installed before analysis. Use for it one of these commands: `pip install`, `pip3 install` or `uv pip install`.
 
 ### Step 1: Atomic Extraction
-Read the Markdown and extract distinct data points.
+Read the saved Markdown at `document_path` and extract distinct data points. Use `repository_name` as the reference codebase. Leave the document and repository sources untouched.
+
+Identify the opening and closing fences of all fenced code blocks before finding headings or splitting the document into sections. Use a Markdown parser or track fence state while scanning lines. Only lines outside a fenced block can be headings or section boundaries. A line such as `# Run the tests` inside a shell example belongs to that block.
+
 **CRITICAL RULES:**
-1. **Titles:** All headers (H1-H6) as plain text.
-2. **Code Snippets:** Code blocks are located between "```" markdown quotes **ONLY IF** language is `java` or `python`. Ignore all other languages.
+1. **Titles:** All Markdown headings (H1–H6) outside fenced blocks, as plain text.
+2. **Code Snippets:** Include only backtick-fenced blocks labeled `java` or `python` in `code_snippets`. Track fences for all languages during extraction, including unlabeled blocks.
 3. **Texts:** Blocks with natural language prose. Suppose that all paragraphs are between H3 headers.
    **Paragraphs:** Exclude or remove from paragraphs code blocks, titles, lists, and tables. Clean text from any markdown.
-4. **Links (URLs):** Extract strings starting strictly with `http://` or `https://`.
+4. **Links (URLs):** Extract strings starting strictly with `http://` or `https://`.  
 5. **Files (Paths):** Extract relative/absolute local paths (e.g., `src/main/java/Engine.java`, `./config.yaml`). Strip any preceding `../` or absolute roots if they appear malformed, leaving the core file path (e.g., `Engine.java` or `src/main/java/Engine.java`).
 
+Before calling `get_total_info`, verify that titles and section boundaries are outside fenced blocks. For every extracted text block, preserve any embedded code blocks intact in `texts` and omit them from the corresponding `paragraphs` entry. Correct extraction errors before invoking the tool.
+
 ### Step 2: Unified Tool Invocation
-Call `md_quality_metrics.get_total_info` exactly once. 
-**REQUIRED INPUTS:** You must provide the `repo_path` (the root directory of the project being documented), along with the 5 extracted lists: `titles`, `paragraphs`, `code_snippets`, `links`, and `files`. Wait for the JSON response.
+
+Use the shell to run Python. Import the supplied `md_quality_metrics.py` from `metrics_module_path` and call its `get_total_info(repo_path=repository_name, titles=titles, texts=texts, paragraphs=paragraphs, code_snippets=code_snippets, links=links, files=files)` exactly once. For a direct invocation, the bundled module is at `.opencode/agents/md_quality_metrics.py` in the OpenCode project. Supply whole text blocks, including embedded code, in `texts` for the code-to-prose ratio and their cleaned prose in `paragraphs`. Use the returned statistics in Step 3. If temporary scripts are needed, place them under `{repository_name}/.opencode/tmp/scripts/`.
 
 ### Step 3: Per-Item Evaluation
 Score every item from `0.0` to `1.0`.
