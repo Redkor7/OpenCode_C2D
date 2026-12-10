@@ -1,19 +1,19 @@
 ---
-name: md-doc-gen
-description: "Create comprehensive code repository documentation with iterative quality improvement. Use when the user asks to summarize code or generate documentation for the project by path <path/to/repo> with the best quality."
-license: MIT
-compatibility: opencode
+description: "Entry point for repository documentation requests. Generate or summarize documentation for a repository path with iterative quality improvement."
+mode: subagent
+permissions:
+  - { action: subagent, resource: "*", effect: deny }
+  - { action: subagent, resource: code-summarizer, effect: allow }
+  - { action: subagent, resource: md-verifier, effect: allow }
 ---
 
 # Documentation Pipeline Orchestrator
 
 ## Overview
 
-Run this pipeline in the primary OpenCode session. At every `INVOKE SKILL` step, call OpenCode's `skill` tool with the named skill and execute its procedure in this same session on the current inputs. If the skill cannot be loaded or executed, follow its failure rule in Error Handling.
+Run the iteration loop in this md-doc-gen session. For each INVOKE SUBAGENT step, start a fresh child using OpenCode's `subagent` tool with the specified agent ID. Supply the listed inputs in the prompt, resolve paths to absolute paths, and wait for completion. On failure, apply Error Handling below. Only md-verifier delegates further, to evaluate-dus at Metric 4.
 
-The only child session in a verification pass is `evaluate-dus`, launched at Metric 4 of `md-verifier` for the saved document. This applies to the entire pipeline, including individual subtasks and retries. If the DUS call fails, apply the verifier's DUS error rule.
-
-| Skill | Name | Responsibility |
+| Subagent | Name | Responsibility |
 |-------|------|----------------|
 | Generator | `code-summarizer` | Produces documentation (Phases 1-4) |
 | Verifier | `md-verifier` | Calculates 3 standard metrics and delegates DUS to the `evaluate-dus` subagent |
@@ -59,16 +59,16 @@ STEP 2: INITIALIZE all state variables
 ### Phase 1: First Generation
 
 ```
-STEP 3: INVOKE SKILL code-summarizer in the primary session
+STEP 3: INVOKE SUBAGENT code-summarizer
     - INPUT: repository_name = {{repository_name}}, quality_reports = null
-    - OUTPUT: generated document
+    - OUTPUT: path of the generated document saved by the child
 
     [SOLE_METHOD] This INVOKE is the ONLY valid way to produce documentation 
     content. Do NOT write documentation manually or generate it via a script.
 
 STEP 4: SET current_document_path = "{{repository_name}}/.opencode/tmp/generated_document_iteration_1.md"
 
-STEP 5: SAVE generated document to current_document_path
+STEP 5: COPY the freshly generated document from the returned path to current_document_path
 
     [VALIDATION] After saving, verify the file exists and is non-empty before 
     proceeding. If empty or missing, treat as "Generator produces empty 
@@ -82,7 +82,7 @@ STEP 6: SET iteration_counter = 1
 ```
 STEP 7: WHILE iteration_counter <= 5:
 
-    STEP 7.1: INVOKE SKILL md-verifier in the primary session
+    STEP 7.1: INVOKE SUBAGENT md-verifier
         - INPUT: document_path = current_document_path, repository_name = {{repository_name}}
         - OUTPUT: quality_report
 
@@ -146,9 +146,9 @@ STEP 7: WHILE iteration_counter <= 5:
 
     STEP 7.9: INCREMENT iteration_counter
 
-    STEP 7.10: INVOKE SKILL code-summarizer in the primary session
+    STEP 7.10: INVOKE SUBAGENT code-summarizer
         - INPUT: repository_name = {{repository_name}}, quality_reports = quality_reports
-        - OUTPUT: regenerated document
+        - OUTPUT: path of the regenerated document saved by the child
 
         [SERIALIZATION] This step MUST NOT start until Steps 7.1–7.9 of the 
         CURRENT iteration are complete. Do NOT pre-generate the next 
@@ -164,7 +164,7 @@ STEP 7: WHILE iteration_counter <= 5:
 
     STEP 7.11: SET current_document_path = "{{repository_name}}/.opencode/tmp/generated_document_iteration_{iteration_counter}.md"
 
-    STEP 7.12: SAVE regenerated document to current_document_path
+    STEP 7.12: COPY the freshly regenerated document from the returned path to current_document_path
 
         [VALIDATION] After saving, verify the file exists and is non-empty 
         before proceeding to Step 7.1 of the next iteration. If empty or 
@@ -196,29 +196,29 @@ STEP 9: GENERATE pipeline_summary.md (see format below)
 
 STEP 10: SAVE pipeline_summary.md to {{repository_name}}/.opencode/pipeline_summary.md
 
-STEP 11: LOG "Pipeline complete. Final document: {{repository_name}}/.opencode/generated_document.md"
+STEP 11: RETURN to the caller "Pipeline complete. Final document: {{repository_name}}/.opencode/generated_document.md"
 ```
 
 ---
 
-## Skill Invocation Protocol
+## Subagent Invocation Protocol
 
 ### Generator Invocation
 
 ```
-SKILL_ID: code-summarizer
+AGENT_ID: code-summarizer
 CONTEXT:
     - repository_name: string (required)
     - quality_reports: array of previous reports (optional, null on first run)
 EXPECTED_OUTPUT:
-    - Complete Markdown document content
+    - Absolute path to the complete Markdown document saved at {repository_name}/.opencode/generated_document.md
     - JSON structure file at {repository_name}/.opencode/tmp/documentation_structure.json
 ```
 
 ### Verifier Invocation
 
 ```
-SKILL_ID: md-verifier
+AGENT_ID: md-verifier
 CONTEXT:
     - document_path: string (required)
     - repository_name: string (required)
@@ -230,7 +230,7 @@ EXPECTED_OUTPUT:
 
 ### Utility Tool Invocation Protocol
 
-In addition to skills, this orchestrator has access to deterministic Python utility tools for calculations. 
+Use the shell to import the supplied `.opencode/scripts/md-doc-gen/metrics.py` from the OpenCode project and call its composite score function. 
 
 **Tool 1: Composite Score Calculator**
 ```
@@ -308,8 +308,8 @@ Generate `pipeline_summary.md` in the following format:
 
 | Error Condition | Action |
 |-----------------|--------|
-| Generator skill fails | Log error, retry once, then abort with current best document |
-| Verifier skill fails | Log error, assume all scores = 0.0, continue to next iteration |
+| Generator subagent fails | Log error, retry once, then abort with current best document |
+| Verifier subagent fails | Log error, assume all scores = 0.0, continue to next iteration |
 | Verifier fails to extract `final_dus_score` from DUS JSON | Log error, assume `final_dus_score` = 0.0, continue to next iteration |
 | Generator produces empty document | Log error, skip iteration, continue with next |
 | Verifier produces invalid standard scores | Log error, assume all scores = 0.0, continue to next iteration |
@@ -345,8 +345,8 @@ After successful pipeline execution:
 
 ## Integration Notes
 
-1. **Entry Point:** This orchestrator skill is the ONLY entry point for documentation generation requests
-2. **Skill Dependency:** Generator and Verifier skills should NOT be invoked directly by users
+1. **Entry Point:** This orchestrator subagent is the ONLY entry point for documentation generation requests
+2. **Subagent Dependency:** Generator and Verifier subagents should NOT be invoked directly by users
 3. **Context Passing:** Quality reports from previous iterations are passed to generator as improvement context
 4. **Statelessness:** Generator and Verifier are stateless — all state is managed by orchestrator
 5. **File Ownership:** Orchestrator owns all file naming and storage decisions
@@ -358,10 +358,10 @@ After successful pipeline execution:
 
 These are non-negotiable properties that MUST hold at all times during execution. Each invariant exists because violating it produces a specific failure mode.
 
-### INV-1: Skill Monopoly
-**Rule:** Documentation content MUST be produced ONLY by invoking the `code-summarizer` skill. Scores MUST be produced ONLY by invoking the `md-verifier` skill. Composite scores MUST be produced ONLY by the `metrics.calculate_composite_score` tool.
-**Reason:** Replacing skill invocations with hand-written scripts bypasses the quality logic, scoring logic, and DUS integration embedded in those skills, producing invalid outputs.
-**Detection:** Each generated iteration document must come from the primary session following `code-summarizer`. Each successful DUS evaluation must correspond to one `evaluate-dus` child session for that document. A child session for any other task violates INV-1.
+### INV-1: Subagent Monopoly
+**Rule:** Documentation content MUST be produced ONLY by invoking the `code-summarizer` subagent. Scores MUST be produced ONLY by invoking the `md-verifier` subagent. Composite scores MUST be produced ONLY by the `metrics.calculate_composite_score` tool.
+**Reason:** Replacing subagent invocations with hand-written scripts bypasses the quality logic, scoring logic, and DUS integration embedded in those subagents, producing invalid outputs.
+**Detection:** Each generated iteration document must come from a fresh `code-summarizer` child session. Each successful DUS evaluation must correspond to one `evaluate-dus` child session for that document. Only the generator, verifier, and DUS calls specified above are permitted.
 
 ### INV-2: Strict Sequentiality
 **Rule:** Within each iteration, the order MUST be: generate → save → verify → score → decide → (next generate). No two of these phases may overlap or run in parallel.
@@ -384,6 +384,6 @@ These are non-negotiable properties that MUST hold at all times during execution
 **Detection:** If any new `.py`, `.sh`, `.txt`, or `.log` file exists outside `.opencode/` after pipeline completion, INV-5 is violated.
 
 ### INV-6: No Pipeline Script Substitution
-**Rule:** It is PROHIBITED to create any Python script whose purpose is to orchestrate, run, validate, coordinate, or otherwise replace the logic described in this skill's algorithm (Phases 0–3). This includes but is not limited to files named or described as: `pipeline_orchestrator.py`, `runner.py`, `validator.py`, `doc_pipeline.py`, `iterative_generator.py`, `score_aggregator.py`, or any script that performs looping, skill invocation routing, score comparison, or document selection.
-**Reason:** This entire skill IS the orchestrator. Its algorithm is executed by the agent step-by-step via skill invocations and tool calls. A Python script that re-implements this loop bypasses the agent's skill dispatch mechanism, breaks context passing between skills, eliminates error handling granularity, and makes the pipeline opaque and undebuggable. The agent must REMAIN the orchestrator — not delegate orchestration to a script.
-**Detection:** If any `.py` file under `.opencode/tmp/scripts/` (or anywhere else) contains loop constructs (`while`, `for`) combined with skill-triggering phrases (e.g., `"Generate documentation"`, `"Evaluate documentation"`, `"Calculate composite score`), file I/O to `.opencode/tmp/generated_document_iteration_*.md`, or score comparison logic (`if score > best`), INV-6 is violated.
+**Rule:** It is PROHIBITED to create any Python script whose purpose is to orchestrate, run, validate, coordinate, or otherwise replace the logic described in this subagent's algorithm (Phases 0–3). This includes but is not limited to files named or described as: `pipeline_orchestrator.py`, `runner.py`, `validator.py`, `doc_pipeline.py`, `iterative_generator.py`, `score_aggregator.py`, or any script that performs looping, subagent invocation routing, score comparison, or document selection.
+**Reason:** This entire subagent IS the orchestrator. Its algorithm is executed by the agent step-by-step via subagent invocations and tool calls. A Python script that re-implements this loop bypasses the agent's subagent dispatch mechanism, breaks context passing between subagents, eliminates error handling granularity, and makes the pipeline opaque and undebuggable. The agent must REMAIN the orchestrator — not delegate orchestration to a script.
+**Detection:** If any `.py` file under `.opencode/tmp/scripts/` (or anywhere else) contains loop constructs (`while`, `for`) combined with subagent-triggering phrases (e.g., `"Generate documentation"`, `"Evaluate documentation"`, `"Calculate composite score`), file I/O to `.opencode/tmp/generated_document_iteration_*.md`, or score comparison logic (`if score > best`), INV-6 is violated.

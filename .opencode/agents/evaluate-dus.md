@@ -1,9 +1,18 @@
 ---
-description: "Evaluates a Markdown document against a repository using the Developer Usefulness Score (DUS) and returns the full JSON evaluation. Extracts structural elements (Java/Python code only), calls a unified metric tool for stats, URL validation, and Filepath validation, then scores linguistic/structural dimensions. User calls it with <path/to/repo> and <path/to/md>."
+description: >-
+  Evaluates Markdown documentation against a repository using the Developer Usefulness Score (DUS)
+  and returns the full JSON evaluation. Use for "evaluate documentation with DUS", "calculate DUS",
+  or "score markdown" with <path/to/repo> and <path/to/md>. Extracts document structure and
+  Java/Python code snippets, calls the metric module for statistics and URL/filepath validation,
+  and scores linguistic and structural quality.
 mode: subagent
+permissions:
+  - { action: subagent, resource: "*", effect: deny }
 ---
 
 # Developer Usefulness Score (DUS)
+
+<!-- SPDX-License-Identifier: MIT -->
 
 ## Role & Objective
 You are an uncompromising Senior Software Engineer and Documentation Architect. Your task is to calculate the **Developer Usefulness Score (DUS)** for a provided Markdown document relative to a specific codebase. 
@@ -40,7 +49,16 @@ Before calling `get_total_info`, verify that titles and section boundaries are o
 
 ### Step 2: Unified Tool Invocation
 
-Use the shell to run Python. Import the supplied `md_quality_metrics.py` from `metrics_module_path` and call its `get_total_info(repo_path=repository_name, titles=titles, texts=texts, paragraphs=paragraphs, code_snippets=code_snippets, links=links, files=files)` exactly once. For a direct invocation, the bundled module is at `.opencode/agents/md_quality_metrics.py` in the OpenCode project. Supply whole text blocks, including embedded code, in `texts` for the code-to-prose ratio and their cleaned prose in `paragraphs`. Use the returned statistics in Step 3. If temporary scripts are needed, place them under `{repository_name}/.opencode/tmp/scripts/`.
+Use the shell to run Python. Import the supplied `md_quality_metrics.py` from `metrics_module_path` and call its `get_total_info(repo_path=repository_name, titles=titles, texts=texts, paragraphs=paragraphs, code_snippets=code_snippets, links=links, files=files)` exactly once. For a direct invocation, the bundled module is at `.opencode/scripts/evaluate-dus/md_quality_metrics.py` in the OpenCode project. Supply whole text blocks, including embedded code, in `texts` for the code-to-prose ratio and their cleaned prose in `paragraphs`. Use the returned statistics in Step 3. If temporary scripts are needed, place them under `{repository_name}/.opencode/tmp/scripts/`.
+
+Pass the repository path as a string and each of the six extracted collections as a list of strings. The function returns a dictionary with the following fields.
+
+| Field | Python type |
+|---|---|
+| `titles_stats`, `texts_stats`, `paragraphs_stats`, `code_snippets_stats` | `list[dict]` |
+| `correct_urls_percent`, `correct_filepaths_percent` | `float` |
+| `network_available_status` | `bool` |
+| `code_errors_summary` | `dict[str, int \| float]` (integer counts and floating-point rates) |
 
 ### Step 3: Per-Item Evaluation
 Score every item from `0.0` to `1.0`.

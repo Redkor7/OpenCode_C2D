@@ -1,132 +1,18 @@
 ---
-name: md-verifier
-description: "Evaluate quality of a generated MD document against the codebase, including structural coherence via DUS. Use when the user asks to verify documentation for the project by path <path/to/repo>/.opencode/generated_documentation.md."
-triggers:
-  - "validate documentation"
-  - "calculate quality of MD"
-  - "estimate markdown quality"
-tools:
-  - name: verifier_utils
-    path: ".verifier_utils.py"
-    functions:
-      - name: calculate_correct_verdicts_ratio
-        description: "Calculates the ratio of 'yes' answers in a list of verdicts. Each verdict is a dict with an 'answer' key equal to 'yes' or 'no'. Use when evaluating how many documentation blocks passed verification."
-        input_schema:
-          type: object
-          properties:
-            verdicts:
-              type: array
-              items:
-                type: object
-                properties:
-                  answer:
-                    type: string
-                    description: "Either 'yes' or 'no'."
-          required:
-            - verdicts
-        output_schema:
-          type: object
-          properties:
-            ratio:
-              type: number
-   
-      - name: calculate_coverage_adjusted_fidelity
-        description: "Calculates the coverage-adjusted fidelity score for MD-to-Code evaluation. Computes the ratio of 'yes' answers in a list of verdicts, adjusting based on the document's properties. Use in Metric 1 (MD-to-Code Fidelity) specifically for evaluating how many documentation claims are grounded in the codebase."
-        input_schema:
-          type: object
-          properties:
-            verdicts:
-              type: array
-              items:
-                type: object
-                properties:
-                  answer:
-                    type: string
-                    description: "Either 'yes' or 'no'."
-            md_doc_path:
-              type: string
-              description: "Absolute path to the generated Markdown documentation file being evaluated."
-          required:
-            - verdicts
-            - md_doc_path
-        output_schema:
-          type: object
-          properties:
-            ratio:
-              type: number
-              description: "The calculated fidelity score (0.0 to 1.0)."
-
-      - name: calculate_f_quality_score
-        description: "Computes F-beta score (beta=0.75) balancing precision (md_to_code: grounded truthness) and recall (code_to_md: documentation completeness). Beta below 1 slightly favors precision. Use when combining both metrics into a single quality score."
-        input_schema:
-          type: object
-          properties:
-            md_to_code:
-              type: number
-              description: "Precision — grounded truthness score (0.0 to 1.0)."
-            code_to_md:
-              type: number
-              description: "Recall — documentation completeness score (0.0 to 1.0)."
-          required:
-            - md_to_code
-            - code_to_md
-        output_schema:
-          type: object
-          properties:
-            f_score:
-              type: number
-   
-      - name: codebase_to_blocks
-        description: "Deterministically extracts key architectural Java blocks (packages, public top-level classes/interfaces/enums, and @Override/main methods) grouped by package namespace. Use in Phase 2 of Code-to-MD evaluation."
-        input_schema:
-          type: object
-          properties:
-            repository_path:
-              type: string
-              description: "The root directory path of the repository to analyze."
-          required:
-            - repository_path
-        output_schema:
-          type: array
-          items:
-            type: object
-            properties:
-              package_id:
-                type: string
-                description: "Unique ID for the package, e.g., P001"
-              package_name:
-                type: string
-                description: "Java package identifier, e.g., io.github.jbellis.jvector.vector"
-              key_indicator:
-                type: string
-                description: "Always 'package_directory' for top-level items"
-              info:
-                type: array
-                description: "List of key components (classes, interfaces, key methods) inside this package."
-                items:
-                  type: object
-                  properties:
-                    block_id:
-                      type: string
-                    type:
-                      type: string
-                      description: "class, interface, enum, or method"
-                    name:
-                      type: string
-                    file:
-                      type: string
-                    key_indicator:
-                      type: string
-                      description: "e.g., 'public class', 'public interface', '@Override'"
-license: MIT
-compatibility: opencode
+description: "Evaluate a saved Markdown document against its repository and return the full quality report including DUS. Called by md-doc-gen during documentation generation."
+mode: subagent
+permissions:
+  - { action: subagent, resource: "*", effect: deny }
+  - { action: subagent, resource: evaluate-dus, effect: allow }
 ---
 
 # Documentation Quality Evaluator
 
 ## Role
 
-As a technical documentation analyst, you are responsible for evaluating a single generated Markdown document against the actual codebase and producing a quality report with precise metrics. Perform the repository searches, build the verdicts, run the Python tools for Metrics 1–3, and write the report in the primary session. Launch exactly one child at Metric 4, the OpenCode `evaluate-dus` subagent.
+As a technical documentation analyst, you are responsible for evaluating a single generated Markdown document against the actual codebase and producing a quality report with precise metrics. Perform the repository searches, build the verdicts, run the Python tools for Metrics 1–3, and write the report in this md-verifier session. Launch exactly one child at Metric 4, the OpenCode `evaluate-dus` subagent.
+
+Use the shell to import the supplied `.opencode/scripts/md-verifier/verifier_utils.py` from the OpenCode project for Metrics 1–3. Place any temporary scripts under {{repository_name}}/.opencode/tmp/scripts/.
 
 ## Input Parameters
 
@@ -168,7 +54,7 @@ Ensure all dependences are installed before analysis. Use for it one of these co
      - If both claim X and fragment Y contain natural language text: evaluate semantic overlap. The match is considered valid if the core meaning, subject, and key terminology align directly without fabricating new concepts (equivalent to high semantic similarity).
 3. Construct a `verdicts` list where each claim becomes a dictionary: `{"answer": "yes"}` if found in the codebase, or `{"answer": "no"}` if not.
 4. Invoke the `calculate_coverage_adjusted_fidelity` function from the `verifier_utils` tool, passing the constructed `verdicts` list and absolute path to MD documentation.
-5. Extract the returned `ratio` value and assign it to `MD_to_Code_Score`.
+5. Assign the numeric return value to `MD_to_Code_Score`.
 
 **Interpretation:**
 | Score Range | Status |
@@ -240,7 +126,7 @@ You are strictly forbidden from mentally parsing the codebase or guessing logica
    - **Verdict Logic:** Package X is considered "documented" (`yes`) ONLY if the MD explicitly describes the package's purpose AND covers its core components. If the package is completely missing, or if only a bare filepath/package name/code example is mentioned without explaining what the package does, it is undocumented (`no`).
 3. Construct a `verdicts` list containing one dictionary per package, e.g., `[{"answer": "yes"}, {"answer": "no"}]`.
 4. Invoke the `calculate_correct_verdicts_ratio` function from the `verifier_utils` tool, passing the constructed `verdicts` list.
-5. Extract the returned `ratio` value and assign it to `Code_to_MD_Score`.
+5. Assign the numeric return value to `Code_to_MD_Score`.
 
 **Interpretation:**
 | Score Range | Status |
@@ -264,7 +150,7 @@ You are strictly forbidden from mentally parsing the codebase or guessing logica
 3. Invoke the `calculate_f_quality_score` function from the `verifier_utils` tool.
    - Pass `MD_to_Code_Score` as the `md_to_code` argument.
    - Pass `Code_to_MD_Score` as the `code_to_md` argument.
-4. Extract the returned `f_score` value and assign it to `F_Quality_Score`.
+4. Assign the numeric return value to `F_Quality_Score`.
 
 **Properties:**
 - Uses F-beta score with beta=0.75 (slightly favoring precision/grounding over recall/completeness).
@@ -284,7 +170,7 @@ You are strictly forbidden from mentally parsing the codebase or guessing logica
 
 ## Metric 4: DUS Structural Coherence Score
 
-1. Resolve the current saved `document_path`, the target `repository_name`, and `../../agents/md_quality_metrics.py` (relative to this skill directory) to absolute paths.
+1. Resolve the current saved `document_path`, the target `repository_name`, and `.opencode/scripts/evaluate-dus/md_quality_metrics.py` (in the OpenCode project) to absolute paths.
 2. Launch a fresh child session through OpenCode's `subagent` tool with agent ID `evaluate-dus` (in OpenCode v1, use `task` with `subagent_type="evaluate-dus"`). Use the description `Evaluate DUS for the current document` and supply this prompt with the paths filled in:
    ```text
    Evaluate this saved document and return your complete DUS JSON.
@@ -428,4 +314,4 @@ STEP 13: Output the report
 
 ## Output Destination
 
-Output the quality report directly to stdout. 
+Return the complete Markdown quality report in your final response. 
