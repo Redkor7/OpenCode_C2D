@@ -11,7 +11,9 @@ permissions:
 
 ## Overview
 
-Run the iteration loop in this md-doc-gen session. For each INVOKE SUBAGENT step, start a fresh child using OpenCode's `subagent` tool with the specified agent ID. Supply the listed inputs in the prompt, resolve paths to absolute paths, and wait for completion. On failure, apply Error Handling below. Only md-verifier delegates further, to evaluate-dus at Metric 4.
+Run the iteration loop in this md-doc-gen session. Use OpenCode's `subagent` tool to start one `code-summarizer` child per pipeline run and continue it by `sessionID` on later iterations. Start a fresh `md-verifier` child for each document. Supply the listed inputs with absolute paths and wait for the completion notice for the current assignment before advancing. On failure, apply Error Handling below. Only md-verifier delegates further, to evaluate-dus at Metric 4.
+
+The tool returns a session ID immediately. Continue the pipeline when the completed background result arrives for the current assignment. A running notice is progress only.
 
 | Subagent | Name | Responsibility |
 |-------|------|----------------|
@@ -41,7 +43,9 @@ iteration_counter = 0
 best_document_path = null
 best_composite_score = 0.0
 current_document_path = null
-quality_reports = []
+generator_session_id = null
+quality_report_paths = []
+improvement_recommendations = []
 all_scores = []
 ```
 
@@ -52,16 +56,19 @@ all_scores = []
 ### Phase 0: Environment Setup
 
 ```
-STEP 1: CREATE directory {{repository_name}}/.opencode/ (if not exists)
+STEP 1: CREATE directory {{repository_name}}/.opencode/tmp/ (if not exists)
 STEP 2: INITIALIZE all state variables
 ```
 
 ### Phase 1: First Generation
 
 ```
-STEP 3: INVOKE SUBAGENT code-summarizer
-    - INPUT: repository_name = {{repository_name}}, quality_reports = null
-    - OUTPUT: path of the generated document saved by the child
+STEP 3: INVOKE SUBAGENT code-summarizer without sessionID
+    - INPUT: repository_name = {{repository_name}}, iteration = 1,
+      quality_report_paths = [], improvement_recommendations = []
+    - SAVE the sessionID returned by the tool as generator_session_id
+    - WAIT for the completion notice for this assignment
+    - OUTPUT: iteration and file paths from the Generator Invocation protocol
 
     [SOLE_METHOD] This INVOKE is the ONLY valid way to produce documentation 
     content. Do NOT write documentation manually or generate it via a script.
@@ -83,8 +90,10 @@ STEP 6: SET iteration_counter = 1
 STEP 7: WHILE iteration_counter <= 5:
 
     STEP 7.1: INVOKE SUBAGENT md-verifier
-        - INPUT: document_path = current_document_path, repository_name = {{repository_name}}
-        - OUTPUT: quality_report
+        - INPUT: document_path = current_document_path, repository_name = {{repository_name}},
+          quality_report_path = "{{repository_name}}/.opencode/tmp/quality_report_iteration_{iteration_counter}.md",
+          dus_result_path = "{{repository_name}}/.opencode/tmp/dus_result_iteration_{iteration_counter}.json"
+        - OUTPUT: compact JSON from the Verifier Invocation protocol
 
         [SERIALIZATION] This step MUST NOT start until the document at 
         current_document_path is fully written to disk (Step 5 or Step 7.12). 
@@ -100,20 +109,23 @@ STEP 7: WHILE iteration_counter <= 5:
         MUST come from a fresh md-verifier invocation on the current 
         iteration's document.
 
-    STEP 7.2: EXTRACT from quality_report:
+    STEP 7.2: EXTRACT from the verifier's final JSON:
         - MD_to_Code_Score
         - Code_to_MD_Score
         - F_Quality_Score
         - final_dus_score (from the DUS subagent via md-verifier)
 
-        [VALIDATION] If quality_report is missing any of these four fields, 
-        do NOT invent values. Treat as "Verifier produces invalid standard 
-        scores" or "Verifier fails to extract final_dus_score" error 
-        (see Error Handling table).
+        [VALIDATION] Require numeric scores in [0, 1]. For missing or invalid values,
+        apply "Verifier produces invalid standard scores" or "Verifier fails to return
+        a valid final_dus_score" from the Error Handling table as appropriate.
 
-    STEP 7.3: SAVE quality_report to "{{repository_name}}/.opencode/tmp/quality_report_iteration_{iteration_counter}.md"
+    STEP 7.3: VERIFY the returned quality_report_path resolves to the requested path
+    and points to a non-empty report saved for this assignment by md-verifier.
+    Treat a missing or invalid report path as "Verifier subagent fails".
 
-    STEP 7.4: APPEND quality_report to quality_reports array
+    STEP 7.4: APPEND quality_report_path to quality_report_paths when its file is verified.
+    SET improvement_recommendations to the brief list from this verification,
+    or [] if verification failed. Use the saved report as the source for any details.
 
     STEP 7.5: APPEND score data to all_scores array:
         - iteration: iteration_counter
@@ -146,9 +158,12 @@ STEP 7: WHILE iteration_counter <= 5:
 
     STEP 7.9: INCREMENT iteration_counter
 
-    STEP 7.10: INVOKE SUBAGENT code-summarizer
-        - INPUT: repository_name = {{repository_name}}, quality_reports = quality_reports
-        - OUTPUT: path of the regenerated document saved by the child
+    STEP 7.10: CONTINUE SUBAGENT code-summarizer with sessionID = generator_session_id
+        - INPUT: repository_name = {{repository_name}}, iteration = iteration_counter,
+          quality_report_paths = quality_report_paths,
+          improvement_recommendations = improvement_recommendations
+        - WAIT for the completion notice for this assignment in generator_session_id
+        - OUTPUT: iteration and file paths from the Generator Invocation protocol
 
         [SERIALIZATION] This step MUST NOT start until Steps 7.1–7.9 of the 
         CURRENT iteration are complete. Do NOT pre-generate the next 
@@ -207,12 +222,20 @@ STEP 11: RETURN to the caller "Pipeline complete. Final document: {{repository_n
 
 ```
 AGENT_ID: code-summarizer
+TOOL SESSION:
+    - First call: omit sessionID and store the returned sessionID for this pipeline run
+    - Later calls: pass that same sessionID to the subagent tool
 CONTEXT:
     - repository_name: string (required)
-    - quality_reports: array of previous reports (optional, null on first run)
+    - iteration: integer (current generation iteration)
+    - quality_report_paths: array of absolute paths to saved reports (empty on first run)
+    - improvement_recommendations: brief list from the latest verification (empty on first run)
 EXPECTED_OUTPUT:
-    - Absolute path to the complete Markdown document saved at {repository_name}/.opencode/generated_document.md
-    - JSON structure file at {repository_name}/.opencode/tmp/documentation_structure.json
+    - JSON with iteration, document_path, and documentation_structure_path
+    - document_path: absolute path to the freshly written Markdown at {repository_name}/.opencode/generated_document.md
+    - documentation_structure_path: absolute path to the JSON structure file
+    - Accept the completion only for the current assignment and require its iteration to match
+    - Before copying document_path, require the document to have been written for that assignment
 ```
 
 ### Verifier Invocation
@@ -222,10 +245,13 @@ AGENT_ID: md-verifier
 CONTEXT:
     - document_path: string (required)
     - repository_name: string (required)
+    - quality_report_path: absolute destination for the full Markdown report
+    - dus_result_path: absolute destination for the full JSON produced by evaluate-dus
 EXPECTED_OUTPUT:
-    - Quality report in specified markdown format
-    - Must contain: MD_to_Code_Score, Code_to_MD_Score, F_Quality_Score
-    - Must contain final_dus_score from the verifier's DUS subagent result or its documented error fallback
+    - Compact JSON with MD_to_Code_Score, Code_to_MD_Score, F_Quality_Score, and final_dus_score
+    - quality_report_path: absolute path to the saved full Markdown report
+    - improvement_recommendations: brief prioritized list for the generator
+    - final_dus_score comes from the DUS subagent or its documented error fallback
 ```
 
 ### Utility Tool Invocation Protocol
@@ -308,9 +334,9 @@ Generate `pipeline_summary.md` in the following format:
 
 | Error Condition | Action |
 |-----------------|--------|
-| Generator subagent fails | Log error, retry once, then abort with current best document |
+| Generator subagent fails | Log error, retry once with the same sessionID if assigned, then abort with current best document |
 | Verifier subagent fails | Log error, assume all scores = 0.0, continue to next iteration |
-| Verifier fails to extract `final_dus_score` from DUS JSON | Log error, assume `final_dus_score` = 0.0, continue to next iteration |
+| Verifier fails to return a valid `final_dus_score` | Log error, assume `final_dus_score` = 0.0, continue to next iteration |
 | Generator produces empty document | Log error, skip iteration, continue with next |
 | Verifier produces invalid standard scores | Log error, assume all scores = 0.0, continue to next iteration |
 | All iterations fail | Output error report, no final document |
@@ -337,6 +363,7 @@ After successful pipeline execution:
     ├── quality_report_iteration_3.md        # Iteration 3 quality report (if executed)
     ├── quality_report_iteration_4.md        # Iteration 4 quality report (if executed)
     ├── quality_report_iteration_5.md        # Iteration 5 quality report (if executed)
+    ├── dus_result_iteration_{N}.json        # Full DUS result for each successful evaluation
     ├── code_blocks.json                     # JSON packages srtucture of project
     └── documentation_structure.json         # JSON structure from generator
 ```
@@ -347,10 +374,10 @@ After successful pipeline execution:
 
 1. **Entry Point:** This orchestrator subagent is the ONLY entry point for documentation generation requests
 2. **Subagent Dependency:** Generator and Verifier subagents should NOT be invoked directly by users
-3. **Context Passing:** Quality reports from previous iterations are passed to generator as improvement context
-4. **Statelessness:** Generator and Verifier are stateless — all state is managed by orchestrator
+3. **Context Passing:** The generator receives saved report paths and the latest brief recommendations as improvement context
+4. **Session State:** The orchestrator tracks iterations and the generator's sessionID. The generator retains its repository analysis across assignments. Each verifier starts a fresh session.
 5. **File Ownership:** Orchestrator owns all file naming and storage decisions
-6. **DUS Integration:** On each verification, `md-verifier` launches one fresh `evaluate-dus` subagent for the saved document and waits for its result. Use the `final_dus_score` in the verifier's report for the composite score and threshold checks.
+6. **DUS Integration:** On each verification, `md-verifier` launches one fresh `evaluate-dus` subagent for the saved document and waits for its result. Use the `final_dus_score` in the verifier's compact response for the composite score and threshold checks.
 
 ---
 
@@ -361,7 +388,7 @@ These are non-negotiable properties that MUST hold at all times during execution
 ### INV-1: Subagent Monopoly
 **Rule:** Documentation content MUST be produced ONLY by invoking the `code-summarizer` subagent. Scores MUST be produced ONLY by invoking the `md-verifier` subagent. Composite scores MUST be produced ONLY by the `metrics.calculate_composite_score` tool.
 **Reason:** Replacing subagent invocations with hand-written scripts bypasses the quality logic, scoring logic, and DUS integration embedded in those subagents, producing invalid outputs.
-**Detection:** Each generated iteration document must come from a fresh `code-summarizer` child session. Each successful DUS evaluation must correspond to one `evaluate-dus` child session for that document. Only the generator, verifier, and DUS calls specified above are permitted.
+**Detection:** Each generated iteration document must come from a new assignment in the same `code-summarizer` child session for this pipeline run. Each successful DUS evaluation must correspond to one `evaluate-dus` child session for that document. Only the generator, verifier, and DUS calls specified above are permitted.
 
 ### INV-2: Strict Sequentiality
 **Rule:** Within each iteration, the order MUST be: generate → save → verify → score → decide → (next generate). No two of these phases may overlap or run in parallel.

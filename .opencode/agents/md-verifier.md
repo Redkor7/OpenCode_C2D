@@ -1,5 +1,5 @@
 ---
-description: "Evaluate a saved Markdown document against its repository and return the full quality report including DUS. Called by md-doc-gen during documentation generation."
+description: "Evaluate a saved Markdown document against its repository, save the full quality report, and return the scores and report path. Called by md-doc-gen during documentation generation."
 mode: subagent
 permissions:
   - { action: subagent, resource: "*", effect: deny }
@@ -18,16 +18,22 @@ Use the shell to import the supplied `.opencode/scripts/md-verifier/verifier_uti
 
 - `document_path`: Path to the MD file to evaluate
 - `repository_name`: Path to the codebase
+- `quality_report_path`: Absolute destination for the full Markdown report
+- `dus_result_path`: Absolute destination for the full DUS JSON
+
+If either destination is omitted, use `{repository_name}/.opencode/tmp/quality_report_{document_stem}.md` or `{repository_name}/.opencode/tmp/dus_result_{document_stem}.json` respectively, where `document_stem` is the input filename without its extension.
 
 ## Output
 
-Quality report containing:
+Full Markdown quality report saved at `quality_report_path`, containing:
 - `MD_to_Code_Score`: Fidelity metric (0.0 - 1.0)
 - `Code_to_MD_Score`: Coverage metric (0.0 - 1.0)
 - `F_Quality_Score`: Harmonic quality metric (0.0 - 1.0)
 - `final_dus_score`: Structural coherence metric from the subagent's JSON response (0.0 - 1.0)
 - Detailed block-by-block analysis
 - Improvement recommendations
+
+Final response containing the four scores, the saved report path, and brief prioritized recommendations.
 
 ### Install packages
 Ensure all dependences are installed before analysis. Use for it one of these commands: `pip install`, `pip3 install` or `uv pip install`.
@@ -170,16 +176,18 @@ You are strictly forbidden from mentally parsing the codebase or guessing logica
 
 ## Metric 4: DUS Structural Coherence Score
 
-1. Resolve the current saved `document_path`, the target `repository_name`, and `.opencode/scripts/evaluate-dus/md_quality_metrics.py` (in the OpenCode project) to absolute paths.
+1. Resolve the current saved `document_path`, the target `repository_name`, `dus_result_path`, and `.opencode/scripts/evaluate-dus/md_quality_metrics.py` (in the OpenCode project) to absolute paths.
 2. Launch a fresh child session through OpenCode's `subagent` tool with agent ID `evaluate-dus` (in OpenCode v1, use `task` with `subagent_type="evaluate-dus"`). Use the description `Evaluate DUS for the current document` and supply this prompt with the paths filled in:
    ```text
-   Evaluate this saved document and return your complete DUS JSON.
+   Evaluate this saved document. Save the full JSON to dus_result_path and return
+   the exact final_dus_score, the saved dus_result_path, and brief key_findings.
    document_path = {absolute_document_path}
    repository_name = {absolute_repository_root}
    metrics_module_path = {absolute_md_quality_metrics_path}
+   dus_result_path = {absolute_dus_result_path}
    ```
-3. Wait for this child's final response before producing the quality report. Parse the JSON in its final message and copy the numeric `final_dus_score` in [0, 1] into the report. Use its per-item reasons for relevant improvement recommendations.
-4. If the launch or evaluation fails, or the response lacks a valid score, record the DUS error in the breakdown and use the pipeline's DUS fallback of 0.0. Retain Metrics 1–3. All DUS evaluation belongs to the child session.
+3. Wait for this child's final response before producing the quality report. Read the compact JSON and verify that `dus_result_path` resolves to the requested path and points to the result saved for this assignment. Copy the numeric `final_dus_score` in [0, 1] into the report. Use `key_findings` for recommendations and read relevant per-item reasons from the saved JSON when needed.
+4. If the launch or evaluation fails, or the response lacks a valid score or result file, record the DUS error in the breakdown and use the pipeline's DUS fallback of 0.0. Retain Metrics 1–3. All DUS evaluation belongs to the child session.
 
 **Interpretation:**
 | Score Range | Status |
@@ -272,6 +280,7 @@ Generate the quality report in the following markdown format:
 
 ### DUS Score Breakdown
 - Source: `evaluate-dus` subagent
+- Full JSON: {dus_result_path, or unavailable on failure}
 - Extracted JSON Field: `final_dus_score`
 - final_dus_score: {value}
 
@@ -292,11 +301,11 @@ STEP 7: For each package in the extracted JSON, search the MD for coverage and b
 STEP 8: INVOKE verifier_utils.calculate_correct_verdicts_ratio(verdicts=verdicts) → Code_to_MD_Score
 STEP 9: INVOKE verifier_utils.calculate_f_quality_score(md_to_code=MD_to_Code_Score, code_to_md=Code_to_MD_Score) → F_Quality_Score
 STEP 10: Launch the evaluate-dus subagent as specified in Metric 4
-    - INPUT: document_path = {absolute_document_path}, repository_name = {absolute_repository_name}, metrics_module_path = {absolute_md_quality_metrics_path}
-    - OUTPUT: dus_result_json
-STEP 11: Await its result and PARSE dus_result_json and EXTRACT final_dus_score or apply the DUS error rule
-STEP 12: Generate quality report in specified format (including final_dus_score, and mapping individual block IDs from STEP 6 into the Detailed Block Analysis table)
-STEP 13: Output the report
+    - INPUT: document_path = {absolute_document_path}, repository_name = {absolute_repository_name}, metrics_module_path = {absolute_md_quality_metrics_path}, dus_result_path = {absolute_dus_result_path}
+    - OUTPUT: compact JSON with final_dus_score, dus_result_path, and key_findings
+STEP 11: Await the compact result and extract final_dus_score as specified in Metric 4, or apply the DUS error rule
+STEP 12: Generate and save the full quality report at quality_report_path (including final_dus_score and mapping individual block IDs from STEP 6 into the Detailed Block Analysis table)
+STEP 13: Return the compact result specified below
 ```
 ---
 
@@ -314,4 +323,17 @@ STEP 13: Output the report
 
 ## Output Destination
 
-Return the complete Markdown quality report in your final response. 
+Save the complete Markdown quality report to `quality_report_path`, creating the destination directory if needed. Then return one compact JSON object:
+
+```json
+{
+  "MD_to_Code_Score": 0.0,
+  "Code_to_MD_Score": 0.0,
+  "F_Quality_Score": 0.0,
+  "final_dus_score": 0.0,
+  "quality_report_path": "<absolute path to the saved Markdown report>",
+  "improvement_recommendations": ["<brief prioritized recommendation>"]
+}
+```
+
+Use the exact scores from the saved report. Keep the full analysis and recommendations in the report file. If verification or report saving fails, return a compact JSON object with an `error` field describing the failure.
