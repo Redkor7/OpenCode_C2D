@@ -73,12 +73,15 @@ def collect_tree(session_id, visited=None):
         print(f'Warning: session not marked succeeded: {session_id}', file=sys.stderr)
     if not contexts:
         print(f'Warning: no token messages: {session_id}', file=sys.stderr)
+    # Resuming a child changes its last activity but not its original position.
+    children = sorted(paginate('session.list', parentID=session_id),
+                      key=lambda child: child['time']['created'])
     return dict(session_id=session_id, agent=session.get('agent'),
                 duration_sec=duration,
                 total_input=totals['input']+totals['cache_read']+totals['cache_write'],
                 total_output=totals['output'],
                 peak_context=max(contexts, default=None), llm_steps=len(contexts),
-                children=[collect_tree(child['id'], visited) for child in paginate('session.list', parentID=session_id)])
+                children=[collect_tree(child['id'], visited) for child in children])
 
 
 def flatten_tree(node):
