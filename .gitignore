@@ -1,1 +1,4 @@
 .deepeval/
+test_project/
+__pycache__/
+benchmark/
